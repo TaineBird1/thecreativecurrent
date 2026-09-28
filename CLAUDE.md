@@ -30,10 +30,13 @@ src/pages/
 ├── Home/sections/          # Evolution (hero), Expertise (6 services), Process (6-step timeline),
 │                           # Current (CTA), Contact (intake form), Calendarbooking
 ├── AppointmentBooking/sections/   # Appointment (hero), Booking (contact cards), Faq (7-item)
-├── Pricing/sections/       # Pricing (real tiers: R6,000/R8,000/R15,000), Faq (11-item), Contact
+├── Pricing/sections/       # Pricing (3 tiers, no public amounts -- each has a "Contact Now" CTA
+│                           # instead of a price, see note below), Faq (11-item), Contact
 ├── Contact/sections/       # Hero, Inquiry (4-step form), SubmissionSuccessConfirmation
 └── AboutUs/sections/        # AboutHero (letter reveal), Mission
 ```
+
+**Pricing page has no public amounts**: `tiers` in `Pricing/sections/Pricing.tsx` only carries `name`/`audience`/`features`/`featured` — each card's price slot was replaced with a "Contact Now" button (`href="#pricing-get-in-touch"`, the anchor on `Pricing/sections/Contact.tsx`'s inline quote form) so nothing commits to a number publicly. When this changed, the same stale figures were scrubbed from everywhere else they'd been copied: `Pricing.tsx`'s SEO description, `TonyWidget.tsx`'s canned "Pricing" quick-reply, and `index.html`'s JSON-LD `priceRange` field (removed outright, not replaced — omitting it is valid schema.org and is what "not disclosed" actually means, unlike leaving a stale range for Google to show in search results).
 
 **Design tokens** (`src/index.css`, Tailwind v4 `@theme`): background `#000`, foreground `hsl(0 0% 95%)`, primary `#00D9FF`, accent `#D946EF`, chart-1/3/4 (cyan/pink/orange gradient). Fonts: Inter (substituted for the live site's "Google Sans", which isn't a real servable font), Georgia, JetBrains Mono.
 

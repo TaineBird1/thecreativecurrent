@@ -2,8 +2,6 @@ const tiers = [
   {
     name: "Basic",
     audience: "For new ventures",
-    price: "R4000",
-    terms: "Once off fee with a monthly retainer of R1000",
     features: [
       "Get your website up and running",
       "Basic SEO optimization",
@@ -11,14 +9,11 @@ const tiers = [
       "Mobile-first design",
       "One month of support",
     ],
-    cta: "Get Started",
     featured: false,
   },
   {
     name: "Advanced",
     audience: "For scaling brands",
-    price: "R8000",
-    terms: "Once off fee with a month retainer fee of R3000",
     features: [
       "Full website development",
       "Custom Landing Page",
@@ -28,14 +23,11 @@ const tiers = [
       "Three months of maintenance",
       "Priority email support",
     ],
-    cta: "Scale Your Presence",
     featured: true,
   },
   {
     name: "Premium",
     audience: "For established brands",
-    price: "R12000",
-    terms: "Once off fee with monthly retainer of R5000 a month",
     features: [
       "Bespoke web architecture",
       "Unlimited page templates",
@@ -44,7 +36,6 @@ const tiers = [
       "Ongoing strategic growth",
       "24/7 priority assistance",
     ],
-    cta: "Contact Sales",
     featured: false,
   },
 ];
@@ -79,14 +70,18 @@ export function Pricing() {
                   {tier.audience}
                 </p>
               </div>
-              <div className="mt-8 flex items-baseline gap-1">
-                <span className="font-sans text-5xl font-bold italic tracking-tight text-foreground md:text-6xl">
-                  {tier.price}
-                </span>
+              <div className="mt-8">
+                <a
+                  href="#pricing-get-in-touch"
+                  className={`flex h-14 w-full items-center justify-center rounded-lg px-6 font-sans text-sm font-semibold uppercase tracking-[0.2em] transition-colors ${
+                    tier.featured
+                      ? "bg-primary text-primary-foreground hover:bg-primary/90"
+                      : "border border-primary/30 bg-transparent text-foreground hover:bg-primary hover:text-primary-foreground"
+                  }`}
+                >
+                  Contact Now
+                </a>
               </div>
-              <p className="mt-2 font-sans text-xs uppercase tracking-[0.18em] text-muted-foreground">
-                {tier.terms}
-              </p>
               <div className="my-8 h-px w-full bg-border" />
               <ul className="flex-1 space-y-4">
                 {tier.features.map((feature) => (
@@ -95,18 +90,6 @@ export function Pricing() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-10">
-                <a
-                  href="#pricing-get-in-touch"
-                  className={`flex h-12 w-full items-center justify-center rounded-lg px-6 font-sans text-xs uppercase tracking-[0.2em] transition-colors ${
-                    tier.featured
-                      ? "bg-primary text-primary-foreground hover:bg-primary/90"
-                      : "border border-primary/30 bg-transparent text-foreground hover:bg-primary hover:text-primary-foreground"
-                  }`}
-                >
-                  {tier.cta}
-                </a>
-              </div>
             </div>
           </div>
         ))}
