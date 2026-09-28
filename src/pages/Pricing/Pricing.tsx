@@ -7,7 +7,7 @@ export function Pricing() {
   useSEO({
     title: "Pricing — Web Design Packages | The Creative Current",
     description:
-      "Transparent web design pricing for Durban businesses, from R6,000. Compare our packages and find the right fit for your business.",
+      "Web design packages for Durban businesses, tailored to your project. Compare our packages and contact us for a custom quote.",
   });
 
   return (

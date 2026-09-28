@@ -10,7 +10,7 @@ const quickReplies: { label: string; response: string }[] = [
   {
     label: "Pricing",
     response:
-      "Our plans start at R6,000 once-off (Basic) up to R15,000 (Premium), each with a monthly retainer for ongoing management. Check the Pricing page for full details.",
+      "Every project is quoted individually based on scope. Head to the Pricing page and hit Contact Now on the package that fits, and we'll get you a tailored quote.",
   },
   {
     label: "Time Frames",
