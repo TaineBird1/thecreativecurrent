@@ -1,3 +1,5 @@
+import type { NicheKey } from "./niches.js";
+
 export const prospectSources = ["places_api", "manual"] as const;
 export type ProspectSource = (typeof prospectSources)[number];
 
@@ -101,6 +103,28 @@ export type Prospect = {
   interested: boolean | null;
   /** Google Places photo_reference. Render via /api/prospects-search?ref=... */
   photo_reference: string | null;
+  // Guest house qualification inputs. Null until verified from the property's
+  // own listing -- Places cannot supply them. Everything derived from these
+  // (commission, tier, value ratio, grade) lives in src/lib/niches.ts and
+  // is deliberately not stored, so one assumption change moves every figure.
+  rooms: number | null;
+  sleeps: number | null;
+  nightly_rate: number | null;
+  /** Real occupancy as a fraction, from the owner. Null = use the assumption. */
+  occupancy: number | null;
+  /** Real share of bookings via OTA, from the owner. Null = use the assumption. */
+  ota_share: number | null;
+  // --- Multi-niche. See src/lib/niches.ts for what each track means. ---
+  niche: NicheKey;
+  /** Trade niches: what one job is worth, and how often they land. */
+  job_value: number | null;
+  jobs_per_month: number | null;
+  /** Lead-buying niches: what they already pay per lead. From THEM, not us. */
+  cost_per_lead: number | null;
+  leads_per_month: number | null;
+  /** Agency partners: their retail price and how much work they can feed. */
+  their_retail_price: number | null;
+  builds_per_month: number | null;
 };
 
 /**

@@ -1,0 +1,1078 @@
+id,business_name,category,phone,email,address,maps_url,place_id,source,status,draft_subject,draft_body,notes,sent_at,created_at,website,page_speed_score,reason,email_defect,followed_up_at,call_notes,last_called_at,call_attempts,reply_body,reply_received_at,reply_message_id,ai_suggested_reply,reply_sent_at,interested,photo_reference
+5,Bespoke Hair,hair salons,031 303 1074,chopperspike@hotmail.com,"Lion Match Office Park, 892 Umgeni Rd, Windermere, Durban, 4001, South Africa",https://maps.google.com/?cid=8788253960830688424,ChIJ09fkh2gH9x4RqJw7S2om9nk,places_api,new,,,,,Mon Aug 03 2026 11:25:43 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+6,STYLE BY RN,hair salons,074 235 9959,,"84 Dr A B Xuma St, Durban Central, Durban, 4000, South Africa",https://maps.google.com/?cid=12843320036612555401,ChIJjxwh7v2p9x4RicLyxoajPLI,places_api,new,,,,,Mon Aug 03 2026 11:25:53 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+7,Hair Sensation By Komesh,hair salons,031 309 3084,,"192 Lilian Ngoyi Rd, Windermere, Durban, 4001, South Africa",https://maps.google.com/?cid=13035131010872130618,ChIJsc8OTDP8AIsROjy2X5cW5rQ,places_api,new,,,,,Mon Aug 03 2026 11:25:56 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+8,Tessa's Hair Boutique,hair salons,084 764 3703,,"11 Stephens Ave, Dawncliffe, Westville, 3629, South Africa",https://maps.google.com/?cid=611920862103279824,ChIJifPUcR4B9x4R0BhRMMj6fQg,places_api,new,,,,,Mon Aug 03 2026 11:26:05 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+9,Rags Hair and Beauty,hair salons,031 201 9291,,"115 Musgrave Road Shop 115D Level 1, Pick n' Pay, Musgrave, Durban, 4001, South Africa",https://maps.google.com/?cid=3793321850304753309,ChIJD7DvL2QH9x4RnW4k_h-WpDQ,places_api,new,,,,,Mon Aug 03 2026 11:26:10 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+10,Terry Scott Hair Fashion,hair salons,031 572 6911,terryscott@insomnia.co.za,"Shop No.230,Upper Level, La Lucia Mall, La Lucia, Durban, 4051, South Africa",https://maps.google.com/?cid=5209882062989558655,ChIJH9PgOQ4G9x4RfwMsFiI4TUg,places_api,new,,,,,Mon Aug 03 2026 11:26:13 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+11,By his grace salon,hair salons,078 206 9988,,"113 Russell St, Durban Central, Durban, 4001, South Africa",https://maps.google.com/?cid=12045212221919896645,ChIJESK7x8Cp9x4RRaS6k7IwKac,places_api,new,,,,,Mon Aug 03 2026 11:26:15 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+12,Chrysalis Hair and Beauty,hair salons,067 068 7535,chrysalisdn@gmail.com,"Shop 52, Kensington Square, 53 Adelaide Tambo Dr, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=17651234155795006769,ChIJQaHJ51QG9x4RMUVnx_HH9fQ,places_api,new,,,,,Mon Aug 03 2026 11:26:19 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+13,durban best plumbers,plumbers,073 051 1615,,"10 cadley close, Hippo road NewLands East, Hippo Road, Durban, 4037, South Africa",https://maps.google.com/?cid=16472764357756098762,ChIJR6Adn6UB9x4RypjELOgDm-Q,places_api,new,,,,,Mon Aug 03 2026 11:39:26 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+14,Plumber near me Durban North Umhlanga,plumbers,063 788 9717,,"22 years in business, 27 Norrie Ave, Durban North, 4092, South Africa",https://maps.google.com/?cid=13096306903878690457,ChIJ4SwTz68H9x4RmWYv671tv7U,places_api,new,,,,,Mon Aug 03 2026 11:39:28 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+15,NJOMS LANDSCAPING SERVICES (Pty) Ltd,land scaping ,069 570 4918,,"15 Ballarat Rd, Sea View, Durban, 4094, South Africa",https://maps.google.com/?cid=4557836363369973214,ChIJH484tK2r9x4R3oUGJwawQD8,places_api,new,,,,,Mon Aug 03 2026 11:39:38 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+16,SHUMBA Garden Service and Tree felling,land scaping ,073 319 5575,,"9 Upton Pl, Montclair, Durban, 4061, South Africa",https://maps.google.com/?cid=15167968711422009462,ChIJj1DLLrmr9x4RdmCMAC5zf9I,places_api,new,,,,,Mon Aug 03 2026 11:39:39 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+17,Nk garden service and Tree felling,land scaping ,071 804 4840,,"124 Linnet Rd Yello Wood Park Yellowood, Yellowwood Park, Durban, 4011, South Africa",https://maps.google.com/?cid=4264395362006067363,ChIJpdCkiJWr9x4Ro-gx7vwsLjs,places_api,new,,,,,Mon Aug 03 2026 11:39:40 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+18,Garden Gurus Garden Service,land scaping ,079 529 9188,,"9 Dorrington Cres, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=2879851814078573025,ChIJlXwRuf4H9x4R4enqf_dJ9yc,places_api,new,,,,,Mon Aug 03 2026 11:39:41 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+19,Pro Electrical Maintenance (Pty) Ltd,electricians,074 269 1531,paulo@proelec.co.za,"6 Ellis Park Ln, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=14327424897058854481,ChIJqVai_nkH9x4RUdZHrwg91cY,places_api,new,,,,,Mon Aug 03 2026 13:20:55 GMT+0200 (South Africa Standard Time),http://www.proelec.co.za/,31,poor_website,,,,,0,,,,,,,
+20,Tom Finlay Electrical CC,electricians,031 205 3043,info@tomfinlayelectrical.co.za,"Glenwood Boys High School, 1 ZK Mathews Rd, Glenwood, Durban, 4001, South Africa",https://maps.google.com/?cid=12869383771232234304,ChIJiWXPvImp9x4RQGt54lo8mbI,places_api,sent,Quick look at Tom Finlay Electrical CC's online presence,"Hi there,
+
+I came across Tom Finlay Electrical CC and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Tom Finlay Electrical CC at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:42:44 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:36 GMT+0200 (South Africa Standard Time),http://www.tomfinlayelectrical.co.za/,39,poor_website,,,,,0,,,,,,,
+21,Durban Auto Electrical,electricians,031 332 3903,durbanauto@mweb.co.za,"86 S Beach Ave, Point, Durban, 4001, South Africa",https://maps.google.com/?cid=6785971776255377552,ChIJi1oVIrWp9x4RkECHe2CdLF4,places_api,sent,Quick look at Durban Auto Electrical's online presence,"Hi there,
+
+I came across Durban Auto Electrical and noticed you don't currently have a website for your electricians business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Durban Auto Electrical at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:42:44 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:37 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+22,Alpine Electrical Contractors,electricians,031 205 5575,alpineto@mweb.co.za,"7 Tunmer Rd, KwaKhangela, Durban, 4001, South Africa",https://maps.google.com/?cid=7745086304858822442,ChIJxWfODomp9x4RKlfag_USfGs,places_api,sent,Quick look at Alpine Electrical Contractors's online presence,"Hi there,
+
+I came across Alpine Electrical Contractors and noticed you don't currently have a website for your electricians business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Alpine Electrical Contractors at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:40:49 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:37 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+23,Voltex Electrical Wholesaler - Durban,electricians,031 310 7900,vpillay@voltex.co.za,"77/79 Williams Road, KwaKhangela, Durban, 4001, South Africa",https://maps.google.com/?cid=4741417645538737445,ChIJk5xkGpWp9x4RJf0aPjrmzEE,places_api,sent,Quick look at Voltex Electrical Wholesaler - Durban's online presence,"Hi there,
+
+I came across Voltex Electrical Wholesaler - Durban and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Voltex Electrical Wholesaler - Durban at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:39:02 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:38 GMT+0200 (South Africa Standard Time),https://www.voltex.co.za/,2,poor_website,,,,,0,,,,,,,
+24,Edwards Power Electrical Pty Ltd,electricians,082 858 5280,,"1415 Chris Hani Rd, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=15182883329822239806,ChIJw0iHCzIH9x4RPixBNPJvtNI,places_api,approved,Quick look at Edwards Power Electrical Pty Ltd's online presence,"Hi there,
+
+I came across Edwards Power Electrical Pty Ltd and noticed you don't currently have a website for your electricians business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Edwards Power Electrical Pty Ltd at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,,Mon Aug 03 2026 13:23:38 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+25,Electro City Durban,electricians,031 312 7777,Marketing@electro-city.co.za,"7 Willowfield Cres, Umgeni Business Park, Durban, 4002, South Africa",https://maps.google.com/?cid=11154241386810366891,ChIJJ_p8NrwH9x4Rq9vKj3HTy5o,places_api,sent,Quick look at Electro City Durban's online presence,"Hi there,
+
+I came across Electro City Durban and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Electro City Durban at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:40:55 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:38 GMT+0200 (South Africa Standard Time),http://www.electro-city.co.za/,27,poor_website,,,,,0,,,,,,,
+26,Ubuntu Electrical Services,electricians,076 396 4703,info@ubuntueservice.co.za,"25 Smiso Nkwanyana Rd, Morningside, Durban, 4051, South Africa",https://maps.google.com/?cid=3817736972506010976,ChIJB40cuwMH9x4RYJUYnIxT-zQ,places_api,sent,Quick look at Ubuntu Electrical Services's online presence,"Hi there,
+
+I came across Ubuntu Electrical Services and noticed you don't currently have a website for your electricians business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Ubuntu Electrical Services at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:46:07 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 13:23:38 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+27,Staybright Trading Electrical,electricians ,064 550 3832,staybrighttrading@gmail.com,"Edward rd &, Millar St, Sophiatown, Johannesburg, 2092, South Africa",https://maps.google.com/?cid=14321276901216054760,ChIJj8Wvt0kLlR4R6G392nZlv8Y,places_api,sent,Quick look at Staybright Trading Electrical's online presence,"Hi there,
+
+I came across Staybright Trading Electrical and noticed you don't currently have a website for your electricians  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Staybright Trading Electrical at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 14:43:40 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 16:21:39 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+28,Adam Electrical Services,electricians ,076 802 1369,,"185 Prairie St, Rosettenville, Johannesburg South, 2190, South Africa",https://maps.google.com/?cid=15930527362545872969,ChIJcYhxwQQPlR4RSfAvkTuaFN0,places_api,new,,,,,Mon Aug 03 2026 16:21:40 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+29,Riakona Electrical Solutions and Projects,electricians ,079 391 8482,riakonaelectrical@gmail.com,"323 Jeff Masemola St, Tshwane, Pretoria, 0002, South Africa",https://maps.google.com/?cid=2900591659180248734,ChIJl2wvgItjlR4Rnk7m-774QCg,places_api,new,,,,,Mon Aug 03 2026 16:21:40 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+30,Jungle Buddies Creche and Pre-Primary,pre schools ,074 235 4196,,"4 Fenton Road, Off Anton Lembede St, Durban Central, Durban, 4001, South Africa",https://maps.google.com/?cid=4760684742316781947,ChIJMdzge8ep9x4Re_FpyYxZEUI,places_api,new,,,,,Mon Aug 03 2026 16:22:53 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+31,Rainbowland Pre-School,pre schools ,031 465 4756,admin@rainbowland.co.za,"5 Perth Pl, Umbilo, Durban, 4001, South Africa",https://maps.google.com/?cid=15896042273056590066,ChIJ48K5VNKr9x4R8ogh_DkWmtw,places_api,sent,Quick look at Rainbowland Pre-School's online presence,"Hi there,
+
+I came across Rainbowland Pre-School and noticed you don't currently have a website for your pre schools  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Rainbowland Pre-School at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Mon Aug 03 2026 16:35:03 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 16:22:54 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+32,Headway Pre-Primary School,pre schools ,031 563 2288,headway@cybertrade.co.za,"149 Kenneth Kaunda Rd, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=2882033518338986587,ChIJDU1mglcG9x4RW1JdGzcK_yc,places_api,sent,Quick look at Headway Pre-Primary School's online presence,"Hi there,
+
+I came across Headway Pre-Primary School and noticed you don't currently have a website for your pre schools  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Headway Pre-Primary School at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:42:21 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 16:22:55 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+44,SHEPPY CONSTRUCTION COMPANY (PTY) LTD,small building compaines,078 590 8344,,"26 hignett Road Brighton Beach, bluff, Brighton Beach, Durban, 4052, South Africa",https://maps.google.com/?cid=13419561925989837707,ChIJocW3qEOv9x4Riyv7x3jcO7o,places_api,new,,,,,Mon Aug 03 2026 16:49:34 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+45,Scala Pharmacy,pharmacies ,031 307 3376,carescala@mweb.co.za,"81 Julius Nyerere St, Greyville, Durban, 4000, South Africa",https://maps.google.com/?cid=6475274060991259045,ChIJdQmKHOqp9x4RpWGvdHPL3Fk,places_api,sent,Quick look at Scala Pharmacy's online presence,"Hi there,
+
+I came across Scala Pharmacy and noticed you don't currently have a website for your pharmacies  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Scala Pharmacy at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:39:43 GMT+0200 (South Africa Standard Time),Mon Aug 03 2026 17:09:04 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+46,Blooming Bud Montessori Pre school and training College,pre schools ,083 600 2624,,"327 Quarry Rd E, Springfield, Durban, 4091, South Africa",https://maps.google.com/?cid=15319221245927174941,ChIJXXkdnaoH9x4RHTMb947OmNQ,places_api,approved,Quick look at Blooming Bud Montessori Pre school and training College's online presence,"Hi there,
+
+I came across Blooming Bud Montessori Pre school and training College and noticed you don't currently have a website for your pre schools  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Blooming Bud Montessori Pre school and training College at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,,Mon Aug 03 2026 17:15:40 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+55,Atlas Electrical & Plumbing PTY LTD,electricians,076 818 4450,,"176 Palm Rd, Chatsworth, Durban, 4092, South Africa",https://maps.google.com/?cid=17890616186618423825,ChIJfU40B82r9x4REao-GKI8SPg,places_api,approved,Quick look at Atlas Electrical & Plumbing PTY LTD's online presence,"Hi there,
+
+I came across Atlas Electrical & Plumbing PTY LTD and noticed you don't currently have a website for your electricians business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Atlas Electrical & Plumbing PTY LTD at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,,Tue Aug 04 2026 09:44:16 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+56,The Baking Pan,bakeries,031 207 3488,,"277 Sparks Rd, Overport, Durban, 4067, South Africa",https://maps.google.com/?cid=16364781632289711967,ChIJR0KWcrMA9x4RXyd3szBiG-M,places_api,approved,Quick look at The Baking Pan's online presence,"Hi there,
+
+I came across The Baking Pan and noticed you don't currently have a website for your bakeries business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to The Baking Pan at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,,Tue Aug 04 2026 09:44:35 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+57,Panbake Bakery,bakeries,031 579 1444,kush@panbake.co.za,"5 Cedarfield Cl, Umgeni Business Park, Durban, 4051, South Africa",https://maps.google.com/?cid=14439373177784769174,ChIJVXQcUA8B9x4Rlhoq8Wb1Ysg,places_api,sent,Quick look at Panbake Bakery's online presence,"Hi there,
+
+I came across Panbake Bakery and noticed you don't currently have a website for your bakeries business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Panbake Bakery at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:38:40 GMT+0200 (South Africa Standard Time),Tue Aug 04 2026 09:44:35 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+58,Home Baked,bakeries,082 880 6980,homebaked.durban@gmail.com,"175 uMhlanga Rocks Dr, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=833484380262321592,ChIJCcAGMmEG9x4RuE1fu6AhkQs,places_api,sent,Quick look at Home Baked's online presence,"Hi there,
+
+I came across Home Baked and noticed you don't currently have a website for your bakeries business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Home Baked at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:39:47 GMT+0200 (South Africa Standard Time),Tue Aug 04 2026 09:44:36 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+59,The Little Cake Company,bakeries,031 569 1356,orders@thelittlecakecompany.co.za,"1, 63 Columbine Pl, Glen Anil, Durban, 4051, South Africa",https://maps.google.com/?cid=10271244679512224619,ChIJ_10auSkE9x4Ra3Ny253Kio4,places_api,sent,Quick look at The Little Cake Company's online presence,"Hi there,
+
+I came across The Little Cake Company and noticed you don't currently have a website for your bakeries business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to The Little Cake Company at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:39:50 GMT+0200 (South Africa Standard Time),Tue Aug 04 2026 09:44:36 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+60,Gatvol coffee,coffee shops ,079 497 5819,natalie@gatvolcoffee.co.za,"30 Braemar Ave, La Lucia, Durban North, 4051, South Africa",https://maps.google.com/?cid=7374451895147348004,ChIJ5ZcNbYoH9x4RJMB2V-1QV2Y,places_api,sent,Quick look at Gatvol coffee's online presence,"Hi there,
+
+I came across Gatvol coffee and noticed you don't currently have a website for your coffee shops  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Gatvol coffee at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:39:53 GMT+0200 (South Africa Standard Time),Wed Aug 05 2026 19:27:14 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+61,Cafe Jiran,coffee shops ,031 332 4485,jiran@belairesuites.co.za,"Ground, Belaire Hotel Suites, 151 Snell Parade, North Beach, Durban, 4056, South Africa",https://maps.google.com/?cid=9450426183832445880,ChIJu4Jkliyo9x4RuCNiL4uoJoM,places_api,sent,Quick look at Cafe Jiran's online presence,"Hi there,
+
+I came across Cafe Jiran and noticed you don't currently have a website for your coffee shops  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Cafe Jiran at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:39:57 GMT+0200 (South Africa Standard Time),Wed Aug 05 2026 19:27:15 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+62,Kalki Collective & Coffee,coffee shops ,081 357 6703,,"162 Mahatma Gandhi Rd, Point, Durban, 4001, South Africa",https://maps.google.com/?cid=5460671761753933186,ChIJ3UK_Ff6p9x4RgoVZEgk0yEs,places_api,new,,,,,Wed Aug 05 2026 19:27:16 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+63,La Verdure Real Food Cafe,coffee shops ,031 764 1118,shay@la-verdure.co.za,"7 Old Main Rd, Clifton Park, Gillitts, 3610, South Africa",https://maps.google.com/?cid=492910660164165471,ChIJz_zVYvP79h4RX58WRaIr1wY,places_api,sent,Quick look at La Verdure Real Food Cafe's online presence,"Hi there,
+
+I came across La Verdure Real Food Cafe and noticed you don't currently have a website for your coffee shops  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to La Verdure Real Food Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:40:08 GMT+0200 (South Africa Standard Time),Wed Aug 05 2026 19:27:18 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+64,THE 777 COFFEE ROASTERY,coffee shops ,065 593 6130,,"City center, 66 Keerom St, Cape Town City Centre, Cape Town, 8000, South Africa",https://maps.google.com/?cid=18409874165538741152,ChIJ8WvEGgBnzB0RoNuTjAMDff8,places_api,new,,,,,Wed Aug 05 2026 20:06:50 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+65,Home of the Bean,coffee shops ,076 597 3623,,"Arts On Main, 264 Fox St, Maboneng, Johannesburg, 2043, South Africa",https://maps.google.com/?cid=16921227786236419512,ChIJ-4Xoxw0PlR4RuF0X4gRH1Oo,places_api,new,,,,,Wed Aug 05 2026 20:06:50 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+66,Secret Forest Café,coffee shops ,066 130 1671,oliviahedley@gmail.com,"Tokai forest, Sweet Valley, Cape Town, 7945, South Africa",https://maps.google.com/?cid=3309374704577455457,ChIJLUbIUkxDzB0RYaUAj8JC7S0,places_api,sent,Quick look at Secret Forest Café's online presence,"Hi there,
+
+I came across Secret Forest Café and noticed you don't currently have a website for your coffee shops  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Secret Forest Café at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:40:12 GMT+0200 (South Africa Standard Time),Wed Aug 05 2026 20:06:51 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+67,Molten Toffee.,coffee shops ,083 703 1162,,"45b Kloof St, Gardens, Cape Town, 8001, South Africa",https://maps.google.com/?cid=11558372060855209585,ChIJU3f4znFnzB0RcQ4ThSaWZ6A,places_api,new,,,,,Wed Aug 05 2026 20:06:52 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+68,Grind 4 Truth Coffee Shop,coffee shops ,021 433 4083,lookafrica@mweb.co.za,"Prestwich Memorial, 1 Somerset Rd, Green Point, Cape Town, 8005, South Africa",https://maps.google.com/?cid=7735458328939718627,ChIJ7WD2EmdnzB0R4-dJr13eWWs,places_api,sent,Quick look at Grind 4 Truth Coffee Shop's online presence,"Hi there,
+
+I came across Grind 4 Truth Coffee Shop and noticed you don't currently have a website for your coffee shops  business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Grind 4 Truth Coffee Shop at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Thu Aug 06 2026 08:40:15 GMT+0200 (South Africa Standard Time),Wed Aug 05 2026 20:06:52 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+69,Coffee Shop at 22 on Rockview (trades as Chatterbox Cafe),coffee shop,+27 (0)31 903-8081,,Amanzimtoti / Doonside,,,manual,new,,,DEAD DOMAIN - 22onrockview.co.za and www both fail DNS resolution as does the deep link. Site is gone but the business still advertises the domain - their Facebook page is literally NAMED '22onrockview.co.za'. Multi-tenant centre (cafe plus beauty spa hairstylist gift shops) so several tenants are affected | Source: https://www.sa-venues.com/things-to-do/kwazulunatal/coffee-shop-at-22-on-rockview/ | Research confidence: High - dead domain verified by researcher; lead had wrongly disqualified this on a search snippet,,Fri Aug 07 2026 09:18:55 GMT+0200 (South Africa Standard Time),,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+70,Maha Cafe,coffee shop,+27 82 817 2957,hello@mahacafe.co.za,Point Waterfront,,,manual,sent,Quick look at Maha Cafe's online presence,"Hi there,
+
+I came across Maha Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Maha Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",BROKEN - mahacafe.co.za 301-redirects off its own domain to thepointwaterfront.co.za/maha-cafe/ which returns HTTP 404. Their own domain now points at a dead page | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d19686800-Reviews-Maha_Cafe-Durban_KwaZulu_Natal.html | Research confidence: High - redirect-to-404 confirmed independently by lead,Fri Aug 07 2026 09:41:24 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:18:55 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+71,St Clements,coffee shop,031 202 2511,,Musgrave Berea,,,manual,new,,,DEAD SITE - their web address is a Google Business Profile site and Google shut that product down; the URL returns HTTP 404. Directory listings still push customers to it. One directory has given up and lists their Facebook page in the website field instead | Source: https://battleofthebeans.co.za/directory/listing/st-clements/ | Research confidence: High - read on the page,,Fri Aug 07 2026 09:18:56 GMT+0200 (South Africa Standard Time),,,poor_website,"the web address still listed for you returns a 404, so visitors who click it hit a dead page",,,,0,,,,,,,
+72,Sam Browns Coffee Shop (also trades as Sam's Homegrown Cafe),coffee shop,+27 (0)31 764 1134,,Kloof (Fields Shopping Centre 13 Old Main Road),,,manual,new,,,TWO BROKEN WEB ADDRESSES. sambrowns.co.za fails DNS resolution (ENOTFOUND) yet is still advertised in press coverage. sambrowns.comealive.co.za resolves but its SSL cert covers *.jnb2.host-h.net so HTTPS throws a full-page browser security warning - and it is a builder subdomain not a domain they own. Lead with the address not the name since they trade under two | Source: https://showme.co.za/durban/restaurant-guide/coffee-shops/ | Research confidence: MEDIUM - phone from showme.co.za which had a transposition error elsewhere; verify before dialling,,Fri Aug 07 2026 09:18:56 GMT+0200 (South Africa Standard Time),,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+73,La Verdure Real Food Cafe,coffee shop,+27 31 764 1118,shay@la-verdure.co.za,Gillitts,,,manual,sent,Quick look at La Verdure Real Food Cafe's online presence,"Hi there,
+
+I came across La Verdure Real Food Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to La Verdure Real Food Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",DEAD DOMAIN - their own business email is on la-verdure.co.za but that domain fails DNS resolution (ENOTFOUND). They clearly once had a site | Source: https://www.tripadvisor.com/Restaurant_Review-g3175036-d9864058-Reviews-La_Verdure_Real_Food_Cafe-Gillitts_Durban_KwaZulu_Natal.html | Research confidence: High - read on the page,Fri Aug 07 2026 09:41:23 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:18:57 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+74,Love Coffee,coffee shop,+27 31 312 1663,,Morningside,,,manual,new,,,lovecoffee.durban failed DNS resolution on both apex and www. CAVEAT - could not confirm whether the .durban gTLD resolves at all from the research environment so treat 'broken' as probable not certain. Worth one manual browser check before outreach | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d5849517-Reviews-Love_Coffee-Durban_KwaZulu_Natal.html | Research confidence: High on phone / website status probable not certain,,Fri Aug 07 2026 09:18:57 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+75,Antique Cafe,coffee shop,+27 81 444 1986,manager@antiquecafe.co.za,Morningside,,,manual,sent,Quick look at Antique Cafe's online presence,"Hi there,
+
+I came across Antique Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Antique Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated - basic HTML with minimal styling no copyright notice at all in the footer no viewport meta tag and hosted on a low-end 'Powered by HostFaddy' platform. Functional but visually unsophisticated | Source: https://www.antiquecafe.co.za/contact-us/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:41:22 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:18:57 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+76,Heidi's Cafe,coffee shop,031 467 2135 / 072 635 4071,info@heidiscafe.co.za,Bluff (Ansteys Beach Backpackers 477 Marine Dr),,,manual,sent,Quick look at Heidi's Cafe's online presence,"Hi there,
+
+I came across Heidi's Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Heidi's Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated early-2010s WordPress basic styling little mobile optimisation. Footer reads 2026 - an auto-generated future year meaning nobody has touched the template. SEPARATELY their old free Google Business Site (heidiscafe.business.site) is DEAD returning HTTP 404 yet directories still point customers at it - two defects to lead with | Source: https://heidiscafe.co.za/ | Research confidence: High - confirmed independently by two researchers,Fri Aug 07 2026 09:41:21 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:18:58 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+77,Savior Cafe,coffee shop,+27 76 252 3195,info@saviorbrand.co,Glenwood,,,manual,sent,Quick look at Savior Cafe's online presence,"Hi there,
+
+I came across Savior Cafe and noticed you don't currently have a website for your coffee shop business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Savior Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No cafe website. The domain in their email (saviorbrand.co) is a modern Shopify LEATHER GOODS store - and saviorbrand.co/pages/cafe returns 404 confirming it carries no cafe presence. The cafe's only web presence is a free wordpress.com subdomain holding a menu plus Facebook | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d10044388-Reviews-Savior_Cafe-Durban_KwaZulu_Natal.html | Research confidence: High - parent domain fetched and ruled out,Fri Aug 07 2026 09:41:20 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:18:58 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+78,Hush Coffee,coffee shop,079 214 3141,,Musgrave (246 Currie Road),,,manual,new,,,No website - name search plus a negative domain test on hushcoffee.co.za (ENOTFOUND). Strong organic social presence - TikTok Instagram and Facebook with multiple viral TikToks by other creators driving people to it - and nowhere for that attention to land | Source: https://battleofthebeans.co.za/directory/listing/hush-coffee/ | Research confidence: High - name search plus negative domain test,,Fri Aug 07 2026 09:18:58 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+79,Bean Hunters Coffee Shop,coffee shop,083 262 7556,,Queensburgh (17 Hopewell Road),,,manual,new,,,No website - name search plus a negative domain test on beanhunters.co.za (ENOTFOUND). Won a Best of Durban award for its milkshakes and has real destination features - kids play area bunny-feeding zone - that a site would sell far better than a Facebook feed | Source: https://www.ecr.co.za/east-coast-radios-things-to-do-kzn/east-coast-radio-food-lovers/bean-hunters-coffee-shop-queensburgh/ | Research confidence: High - name search plus negative domain test,,Fri Aug 07 2026 09:18:59 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+80,Strangers Coffee,coffee shop,072 057 3877,,Morningside (41 Milner Road),,,manual,new,,,No website - name search plus a negative domain test on strangerscoffee.co.za (ENOTFOUND). Actively markets itself as a laptop-friendly work spot with a book corner but has no site of its own to capture that traffic | Source: https://battleofthebeans.co.za/directory/listing/strangers-coffee/ | Research confidence: High - name search plus negative domain test,,Fri Aug 07 2026 09:18:59 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+81,Rioca Cafe,coffee shop,079 932 1404,,Kloof (Maytime Centre),,,manual,new,,,No website - name search plus a negative domain test on riocacafe.co.za (ENOTFOUND). Instagram and Facebook only. Separately rioca.co.za resolves but serves only a bare LiteSpeed directory-index page though it could NOT be confirmed that domain belongs to them. Pastries baked in-house hand-roasted coffee | Source: https://battleofthebeans.co.za/directory/listing/rioca-cafe/ | Research confidence: High - name search plus negative domain test,,Fri Aug 07 2026 09:19:00 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+82,The Coffee Tree,coffee shop,+27 83 794 5875,judd1976@icloud.com,Glenwood (Cato Road),,,manual,sent,Quick look at The Coffee Tree's online presence,"Hi there,
+
+I came across The Coffee Tree and noticed you don't currently have a website for your coffee shop business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to The Coffee Tree at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No own domain. Owner also runs Corner Cafe so a parent-brand site was checked for - neither business has one. Business contact is a personal iCloud address rather than a domain mailbox | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d6637635-Reviews-The_Coffee_Tree-Durban_KwaZulu_Natal.html | Research confidence: High - parent-brand check run,Fri Aug 07 2026 09:41:19 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:00 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+83,Only Coffee,coffee shop,+27 84 709 0438,helloonlycoffee@gmail.com,Point / uShaka Village Walk,,,manual,sent,Quick look at Only Coffee's online presence,"Hi there,
+
+I came across Only Coffee and noticed you don't currently have a website for your coffee shop business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Only Coffee at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No dedicated site. The uShaka tenant directory was fetched - Only Coffee is not listed there at all and that directory is a contact list not a host of tenant pages. Facebook and Instagram only. Contact is a Gmail address | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d23348371-Reviews-Only_Coffee-Durban_KwaZulu_Natal.html | Research confidence: High - landlord directory fetched and ruled out,Fri Aug 07 2026 09:41:18 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:00 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+84,Beti & Co,coffee shop,083 564 0622,,Westville Dawncliffe (39 Maryvale Road),,,manual,new,,,No website. Facebook and Instagram only; directory website field empty. NOTE - betiandco.co.za resolves to a bare 'Reserved for betiandco.co.za' holding page but it could NOT be confirmed that this domain belongs to them; treat as unrelated unless verified | Source: https://battleofthebeans.co.za/directory/listing/beti-co/ | Research confidence: High - name search plus domain test,,Fri Aug 07 2026 09:19:01 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+85,Pegasus Cafe,coffee shop,084 315 7170,,Bluff (899 Bluff Road),,,manual,new,,,No website - name search plus a negative domain test on pegasuscafe.co.za (ENOTFOUND). Facebook page only. Runs a delivery service announced solely through Facebook posts with no online menu anywhere | Source: https://battleofthebeans.co.za/directory/listing/pegasus-cafe/ | Research confidence: High - name search plus negative domain test,,Fri Aug 07 2026 09:19:01 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+86,Mayfair Cafe,coffee shop,+27 31 563 2599,themayfaircafe.mackeurtan@gmail.com,Durban North (Mackeurtan Ave),,,manual,sent,Quick look at Mayfair Cafe's online presence,"Hi there,
+
+I came across Mayfair Cafe and noticed you don't currently have a website for your coffee shop business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Mayfair Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No own domain. Facebook page plus directory listings only and the business contact is a Gmail address. WEAKEST-EVIDENCE PAIR - rests on a name search alone with no fetchable counter-evidence though not attached to any hotel mall or estate | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d7247957-Reviews-Mayfair_Cafe-Durban_KwaZulu_Natal.html | Research confidence: High on contact / no-website rests on name search alone,Fri Aug 07 2026 09:41:16 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:01 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+87,Georgiannas Coffee,coffee shop,+27 71 754 4464,,Glenashley Durban North,,,manual,new,,,No own domain. Presence is Facebook Instagram and delivery platforms (Uber Eats Mr D) only. WEAKEST-EVIDENCE PAIR - rests on a name search alone with no fetchable counter-evidence though not attached to any hotel mall or estate | Source: https://www.tripadvisor.com/Restaurant_Review-g17795337-d25365234-Reviews-Georgiannas_Coffee-Glenashley_Durban_KwaZulu_Natal.html | Research confidence: High on contact / no-website rests on name search alone,,Fri Aug 07 2026 09:19:02 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+88,The Talkhouse Cafe,coffee shop,+27 31 266 0452,,Westville,,,manual,new,,,Westville Mall tenant so landlord-site risk applies. Name search returned only Facebook EatOut and TripAdvisor with no own domain - but westvillemall.co.za returns HTTP 403 to automated fetch so it could NOT be confirmed whether the mall hosts a dedicated tenant page. NEEDS A MANUAL BROWSER CHECK before outreach | WEBSITE STATUS UNVERIFIED - confirm in a browser before contacting. | Source: https://www.tripadvisor.com/Restaurant_Review-g312595-d7995601-Reviews-The_Talkhouse_Cafe-Durban_KwaZulu_Natal.html | Research confidence: High on phone / website status UNVERIFIED,,Fri Aug 07 2026 09:19:02 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+89,Tag Cafe,coffee shop,+27 83 661 2262,info@tagcafe.co.za,Queensburgh (341 Stella Road),,,manual,sent,Quick look at Tag Cafe's online presence,"Hi there,
+
+I came across Tag Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Tag Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",BORDERLINE - weakest coffee lead on the sheet. WordPress site that IS modern and responsive so it fails the usual disqualifier. Only observable defect is a stale footer reading 2023 - three years out of date. A maintenance/refresh pitch not a rebuild pitch. Drop if you want a clean sheet | Source: https://tagcafe.co.za/contact-us/ | Research confidence: High on data / marginal qualifier,Fri Aug 07 2026 09:41:15 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:02 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+90,Turtle Cafe,coffee shop,,,Westville (38 Pitlochry Rd),,,manual,new,,,BROKEN AND LEAKING - homepage serves a blank Hostinger default setup page ('upload your files or install WordPress') so hosting is paid for but no site is installed. Worse the still-indexed menu page turtlecafe.co.za/menu/ now 301-redirects OFFSHORE to leterrazzo.fr a French restaurant. Domain is simultaneously empty and sending its traffic abroad. Cafe is trading (active Instagram Mr D Food listing) | Source: https://www.turtlecafe.co.za/ | Research confidence: High on site defect / PHONE NOT VERIFIED - snippet only,,Fri Aug 07 2026 09:19:03 GMT+0200 (South Africa Standard Time),,,poor_website,your domain currently forwards somewhere else entirely rather than to your own site,,,,0,,,,,,,
+91,Fig Tree Coffee,coffee shop,+27 82 269 5767,figtreecoffee@gmail.com,Umgeni Park Durban North (63 Anthony Rd at Grace Family Church),,,manual,sent,Quick look at Fig Tree Coffee's online presence,"Hi there,
+
+I came across Fig Tree Coffee and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Fig Tree Coffee at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No real website - a FREE wordpress.com subdomain on a default theme with minimal customisation no copyright year no post dates and a dead Instagram embed reading 'No Instagram images were found'. Effectively abandoned as a site while the business trades normal weekday hours. Runs off a free Gmail. Owner contact given as Kyle | Source: https://figtreecoffeeatgrace.wordpress.com/ | Research confidence: High - read on the page,Fri Aug 07 2026 09:41:15 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:03 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+92,HOT Coffee Bar,coffee shop,+27 71 191 7889,,Musgrave / Overport (25 Overport Dr),,,manual,new,,,No website. VERIFICATION RUN - name+suburb search returned only Instagram and Facebook with no domain of any kind. Specialty-grade coffee and toasties Tue-Sat cell number only. Exactly the owner-operator profile to target | Source: https://thebranchlocator.com/list-of-best-coffee-shops-in-durban/ | Research confidence: High - verification search run,,Fri Aug 07 2026 09:19:04 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+93,CityRoast,coffee shop,+27 83 809 0117,,Windermere / Berea (52 Florida Rd),,,manual,new,,,No website. VERIFICATION RUN - only TripAdvisor heycafes and africabz listings surfaced no own domain. Notable because CityRoast sits ON Florida Road Durban's premier cafe strip competing directly with Starbucks Seattle Coffee and vida e caffe which all have full websites | Source: https://thebranchlocator.com/list-of-best-coffee-shops-in-durban/ | Research confidence: High - verification search run,,Fri Aug 07 2026 09:19:04 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+94,Welcome Chair Coffee Shop,coffee shop,+27 31 201 2800,,Musgrave Centre Berea (Shop 107 115 Musgrave Rd),,,manual,new,,,No website. VERIFICATION RUN - Dining-Out TripAdvisor Brabys and Yep listings surfaced several of which explicitly invite the owner to 'add a website' to their profile which is a direct signal none exists. Landline only. Sits inside a major shopping centre so it has footfall but no online presence | Source: https://thebranchlocator.com/list-of-best-coffee-shops-in-durban/ | Research confidence: High - verification search run,,Fri Aug 07 2026 09:19:04 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+95,Cafe 682,coffee shop,+27 31 205 2241,,Umbilo (682 Umbilo Rd),,,manual,new,,,No website. VERIFICATION RUN - only a Yep directory listing and generic cafe indexes surfaced. No domain AND no social presence either which is unusual and makes them a clean slate. Landline only | Source: https://thebranchlocator.com/list-of-best-coffee-shops-in-durban/ | Research confidence: High - verification search run,,Fri Aug 07 2026 09:19:05 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+96,Charlie's Coffee Shop,coffee shop,+27 82 891 7088,,Morningside,,,manual,new,,,No website. VERIFICATION RUN TWICE - name+suburb search found no dedicated site (only a linked Facebook page) and the Hotspots directory listing was fetched showing the website field empty. CAVEAT - two sources disagree on the street address (465 Innes Rd vs 148 Montpelier Rd both Morningside). Phone is consistent across sources. Confirm the address on the call | Source: https://thebranchlocator.com/list-of-best-coffee-shops-in-durban/ | Research confidence: MEDIUM - address conflict between sources,,Fri Aug 07 2026 09:19:05 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+97,Jurgens Plumbers,plumber,031 573 1147,info@jurgensplumbers.co.za,Durban North (157 Adelaide Tambo Drive),,,manual,sent,Quick look at Jurgens Plumbers's online presence,"Hi there,
+
+I came across Jurgens Plumbers and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Jurgens Plumbers at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",DEAD DOMAIN - IOPSA profile advertises jurgensplumbersandcontractors.com but it fails DNS resolution (NXDOMAIN with and without www). Anyone clicking through from the IOPSA directory hits nothing | Source: https://iopsa.org.za/plumbers_list/jurgens-plumbers/ | Research confidence: High - confirmed independently by lead and researcher,Fri Aug 07 2026 09:41:14 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:06 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+98,Brenlin Plumbing Contractors,plumber,031 201 1537,kelvin@brenlin.co.za,Glenwood (40 Esther Roberts Road),,,manual,sent,Quick look at Brenlin Plumbing Contractors's online presence,"Hi there,
+
+I came across Brenlin Plumbing Contractors and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Brenlin Plumbing Contractors at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",DEAD DOMAIN - brenlin.co.za fails DNS resolution on both bare and www (NXDOMAIN); it has lapsed and no replacement surfaced. constructionconnection still marks their website as 'Available' which is stale | Source: https://www.localbiznetwork.com/south-africa/durban/brenlin-plumbing-contractors | Research confidence: High - phone and address added on re-verification,Fri Aug 07 2026 09:41:12 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:06 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+99,Thembalamanguse Holdings,plumber,031 565 1061 / 061 890 8989,admin@tlholdings.co.za,Avoca Hills Durban North (181 Avoca Hills Dr),,,manual,sent,Quick look at Thembalamanguse Holdings's online presence,"Hi there,
+
+I came across Thembalamanguse Holdings and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Thembalamanguse Holdings at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Domain serves a bare Apache 'Index of /' directory listing containing only a cgi-bin/ folder last modified 2019-07-26 - a domain bought and never built on | Source: https://iopsa.org.za/plumbers_list/thembalamanguse-holdings/ | Research confidence: High - re-verified by lead,Fri Aug 07 2026 09:41:11 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:06 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+100,Fluschwell Plumbers,plumber,031 205 2132,fluschwell@mweb.co.za,Congella,,,manual,sent,Quick look at Fluschwell Plumbers's online presence,"Hi there,
+
+I came across Fluschwell Plumbers and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Fluschwell Plumbers at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",CORRECTED - fluschwellplumbers.co.za DOES exist and is advertised on directory listings but it resolves to 41.149.121.56 and REFUSES the connection on port 443 (ECONNREFUSED). The domain is paid for and pointed somewhere but nothing is served | Source: https://www.thinklocal.co.za/biz/fluschwell-plumbers-durban | Research confidence: High - corrected on re-verification,Fri Aug 07 2026 09:41:10 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:07 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+101,Berea Plumbers CC,plumber,031 539 1119,info@bplumbers.co.za,Glenwood,,,manual,sent,Quick look at Berea Plumbers CC's online presence,"Hi there,
+
+I came across Berea Plumbers CC and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Berea Plumbers CC at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",CORRECTED - the live site is bereaplumbers.co.za (dated design no responsive indication no copyright year footer credits 'Creative Rush'). Their OLD domain bplumbers.co.za still returns HTTP 500 - so the domain they publish on IOPSA is dead while the working site sits elsewhere. IOPSA lists 031 561 3356 and rishen@bplumbers.co.za instead | Source: https://bereaplumbers.co.za/contact-us/ | Research confidence: High - corrected on re-verification; phone here is off their live site,Fri Aug 07 2026 09:41:02 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:07 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+102,Dave McDougall Plumbing CC,plumber,084 206 7511,info@daveplumbing.co.za,Pinetown,,,manual,sent,Quick look at Dave McDougall Plumbing CC's online presence,"Hi there,
+
+I came across Dave McDougall Plumbing CC and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Dave McDougall Plumbing CC at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Neglected WordPress 2018. VISIBLY BROKEN - the site header misspells its own business name as 'Dave McDouga Plumbing' while the footer spells it correctly; the click-to-call link is malformed so the phone button does not work; email sits on a different domain from the site | Source: https://davemcdougallplumbing.co.za/contact-us/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:58 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:07 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+103,Plumbers Durban,plumber,031 100 1950,,Durban North / Durban South / Outer West,,,manual,new,,,Badly outdated - footer reads 2014 twelve years stale. NO viewport meta tag so no mobile responsiveness. Fixed-width layout image banners instead of content blocks clipart graphics and still links to Google+ which shut down in 2019 | Source: http://www.plumbersdurban.com/north/ | Research confidence: High - read on the site itself,,Fri Aug 07 2026 09:19:08 GMT+0200 (South Africa Standard Time),,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+104,Click a Plumber Durban,plumber,084 502 4254,,Gillitts / Kloof / Hillcrest / Waterfall / Westville,,,manual,new,,,No real website - the entire web presence is a free Google Sites page with the default template and no custom domain. Has a proper street address so this is an established operator with zero web investment | Source: https://sites.google.com/view/plumberdurban/home | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:08 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+105,Hi-Tec Plumbing,plumber,031 763 2427 / 083 580 9091,admin@hitecplumbing.co.za,Upper Highway - Hillcrest / Kloof,,,manual,sent,Quick look at Hi-Tec Plumbing's online presence,"Hi there,
+
+I came across Hi-Tec Plumbing and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Hi-Tec Plumbing at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Fully operational but neglected. Footer reads 2018 - eight years stale. Layout navigation and styling are early-to-mid 2010s with no contemporary responsive polish | Source: https://www.hitecplumbing.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:55 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:09 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+106,eThekwini Plumbers,plumber,031 266 5373,info@ethekwiniplumbers.co.za,Westville,,,manual,sent,Quick look at eThekwini Plumbers's online presence,"Hi there,
+
+I came across eThekwini Plumbers and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to eThekwini Plumbers at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated WordPress footer 2018 - eight years stale. Mid-2010s aesthetic. Still advertises a FAX number. Genuinely credentialed (IOPSA PIRB CIDB KZN Treasury) so the business is solid and only the site is behind | Source: https://www.ethekwiniplumbers.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:52 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:09 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+107,Zipp Plumbers CC,plumber,031 266 1396 / 083 233 1539,admin@zipplumbers.co.za,Westville (17A Burlington Drive),,,manual,sent,Quick look at Zipp Plumbers CC's online presence,"Hi there,
+
+I came across Zipp Plumbers CC and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Zipp Plumbers CC at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",NO mobile viewport meta tag and no responsive framework - will not render usably on a phone. Dated 2018-era WordPress template. NOTE - one researcher called this modern; lead re-checked the raw HTML twice and confirmed the viewport tag is absent | Source: https://iopsa.org.za/plumbers_list/zipp-plumbers-cc/ | Research confidence: High - re-verified twice by lead,Fri Aug 07 2026 09:40:49 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:10 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+108,Dewe Drop Trading,plumber,083 392 0817,stacey@dewedrop.co.za,Durban North (4 Rosebery Avenue),,,manual,sent,Quick look at Dewe Drop Trading's online presence,"Hi there,
+
+I came across Dewe Drop Trading and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Dewe Drop Trading at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated template with NO mobile viewport meta tag. Phone number is published as an IMAGE file (tel_number.png) so it is invisible to search engines and not tap-to-call. IOPSA website field was blank but the site does exist | Source: https://iopsa.org.za/plumbers_list/dewe-drop-trading/ | Research confidence: High - phone from IOPSA / site assessed by lead,Fri Aug 07 2026 09:40:44 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:10 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+109,Academy Plumbers,plumber,065 310 1967 / 031 316 5393,,Umhlanga (serves Verulam Tongaat Phoenix Pinetown Westville Hillcrest Durban North),,,manual,new,,,Dated WordPress/Elementor build copyright 2019 - seven years stale. Basic styling generic stock photography no modern interactive elements. No email published anywhere on the site - phone and WhatsApp only | Source: https://www.academyplumbers.co.za/ | Research confidence: High - read on the site itself,,Fri Aug 07 2026 09:19:10 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+110,Detect a Leak,plumber,031 942 7274 / 086 100 5325,admin@detectaleak.co.za,Durban (also serves Gauteng),,,manual,sent,Quick look at Detect a Leak's online presence,"Hi there,
+
+I came across Detect a Leak and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Detect a Leak at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated basic layout with only partial responsiveness. Footer copyright reads 2023 - three years stale. Site carries its own warning about others trading fraudulently on their name - a stronger web presence is a real business need not just cosmetic | Source: https://www.detectaleak.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:38 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:11 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+111,Plumbing Excellence,plumber,+27 31 837 2513,info@plumbingexcellence.co.za,Reservoir Hills / North Central (serves Chatsworth Phoenix KwaMashu Umlazi Bluff Umbilo),,,manual,sent,Quick look at Plumbing Excellence's online presence,"Hi there,
+
+I came across Plumbing Excellence and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Plumbing Excellence at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated WordPress running the old Revslider plugin copyright 2021. Standard template no modern visual or interactive elements beyond a quote form. Accredited (IOPSA/PIRB/BEE) with a real street address - good business tired site | Source: https://plumbingexcellence.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:34 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:11 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+112,Auxilliary Plumbers,plumber,072 542 5577,auxilliaryplumbers786@gmail.com,Bluff / Queensburgh / Umbilo / Bellair / Northdene,,,manual,sent,Quick look at Auxilliary Plumbers's online presence,"Hi there,
+
+I came across Auxilliary Plumbers and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Auxilliary Plumbers at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated WordPress on the old Graphene Themes framework early-to-mid 2010s typography and layout. Runs off a free Gmail address despite owning the domain - classic sign the web presence was set up once and left | Source: https://www.auxilliaryplumbers.co.za/bluff-plumber/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:40:29 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:12 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+113,Plumbflow Durban,plumber,068 295 7629,plumbflow3@gmail.com,Durban North / Phoenix / Verulam / Tongaat / Chatsworth / Westville / Pinetown,,,manual,sent,Quick look at Plumbflow Durban's online presence,"Hi there,
+
+I came across Plumbflow Durban and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Plumbflow Durban at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",WEAKEST PLUMBER QUALIFIER - basic WordPress no modern typography or animation standard contact form and gallery. Trades off a free Gmail rather than a domain email. Site is functional with click-to-call and WhatsApp just plain and cheaply built | Source: https://www.plumbflowdurban.co.za/ | Research confidence: High on data / marginal qualifier,Fri Aug 07 2026 09:40:25 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:12 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+114,MDN Plumbers and Builders,plumber,+27 31 262 6938,mdn3@telkomsa.net,Westville,,,manual,sent,Quick look at MDN Plumbers and Builders's online presence,"Hi there,
+
+I came across MDN Plumbers and Builders and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to MDN Plumbers and Builders at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",CHECK RUN - searched name+suburb; no own domain surfaced. Their Facebook page was fetched and displays no website link phone or email. Presence is Facebook plus third-party directories only. Contact runs through a legacy telkomsa.net ISP mailbox | Source: https://iopsa.org.za/plumbers_list/mdn-plumbers-and-builders/ | Research confidence: High - re-verified on correction pass,Fri Aug 07 2026 09:39:52 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:12 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+115,Durban Plumbers & Builders,plumber,+27 31 269 1621,dbnplumbers@gmail.com,Clare Estate (57 O'Flaherty Road),,,manual,sent,Quick look at Durban Plumbers & Builders's online presence,"Hi there,
+
+I came across Durban Plumbers & Builders and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Durban Plumbers & Builders at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No website. Primary contact is a gmail.com address despite trading under a strong exact-match name that would carry a domain well | Source: https://iopsa.org.za/plumbers_list/durban-plumbers-builders/ | Research confidence: High - no-website status confirmed by search by lead,Fri Aug 07 2026 09:39:49 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:13 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+116,PlumbCare,plumber,+27 31 764 3674,plumbcare@mweb.co.za,Gillitts (53 Weaver Avenue),,,manual,sent,Quick look at PlumbCare's online presence,"Hi there,
+
+I came across PlumbCare and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to PlumbCare at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No website. Contact is an mweb.co.za ISP mailbox rather than a business domain | Source: https://iopsa.org.za/plumbers_list/plumbcare/ | Research confidence: High - no-website status confirmed by search by lead,Fri Aug 07 2026 09:39:46 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:13 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+117,B & S Plumbers & Hardware Supplies,plumber,+27 31 368 7293,b.splumbers@telkomsa.net,Red Hill Durban North,,,manual,sent,Quick look at B & S Plumbers & Hardware Supplies's online presence,"Hi there,
+
+I came across B & S Plumbers & Hardware Supplies and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to B & S Plumbers & Hardware Supplies at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",CHECK RUN - searched name+suburb; no own domain surfaced only aggregator listings. The fixfind page fetched states no own website. Contact is a telkomsa.net ISP mailbox. Full trading name is longer than the 'B&S Plumbers' shown on other directories | Source: https://fixfind.co.za/plumbers/b-s-plumbers-hardware-supplies/ | Research confidence: High - phone and full name added on re-verification,Fri Aug 07 2026 09:39:42 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:13 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+118,Koopman Plumbers,plumber,031 208 8753,,Sydenham (74 Walmer Ave),,,manual,new,,,No website. Appears in two separate directories with no web address in either. Landline only with a real street address | Source: https://www.thinklocal.co.za/biz/koopman-plumbers-durban | Research confidence: High - confirmed on two independent pages,,Fri Aug 07 2026 09:19:14 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+119,Jabez Plumbers & Projects,plumber,083 747 7204,sugennidoo8@gmail.com,Chatsworth,,,manual,sent,Quick look at Jabez Plumbers & Projects's online presence,"Hi there,
+
+I came across Jabez Plumbers & Projects and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Jabez Plumbers & Projects at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No website - directory listings explicitly show 'Website URL: None listed'. Runs entirely off a personal Gmail address which is the strongest single tell of an owner-operator with no web presence. Contact person Sugen Nidoo | Source: https://www.directory101.co.za/contr/plumbing-related/plumbing/jabez-plumbers-projects_i926 | Research confidence: High - confirmed on two independent pages,Fri Aug 07 2026 09:39:39 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:14 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+120,Dlangamandla Civils and Maintenance,plumber,+27 67 739 6649,,Glenwood / Berea (246 ZK Matthews Road),,,manual,new,,,CHECK RUN - searched name+suburb; no own domain surfaced at all. The only result for the business was its kznplumbers.co.za profile which itself lists no website. PIRB-registered per the directory | Source: https://www.kznplumbers.co.za/plumber/dlangamandla-civils-and-maintenance | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:15 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+121,Westville Plumbers,plumber,+27 62 230 1993,cjcrnin@cybersmart.co.za,Westville (3 University Rd),,,manual,sent,Quick look at Westville Plumbers's online presence,"Hi there,
+
+I came across Westville Plumbers and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Westville Plumbers at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No website listed. Uses a cybersmart.co.za ISP mailbox rather than a business domain. CAVEAT - a separate legacy directory lists a same-named 'Westville Plumbers' with different contacts (031 266 4352 / westvilleplumbers@gmail.com). The two records were NOT merged; confirm identity on the call | Source: https://fixfind.co.za/plumbers/westville-plumbers/ | Research confidence: High on data / possible duplicate identity,Fri Aug 07 2026 09:39:33 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:15 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+122,Legend Plumbing and General Building Maintenance,plumber,021 703 6075,info@legendplumbing.co.za,Ottery / Turfhall Estate (1 Newmarket Street),,,manual,sent,Quick look at Legend Plumbing and General Building Maintenance's online presence,"Hi there,
+
+I came across Legend Plumbing and General Building Maintenance and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Legend Plumbing and General Building Maintenance at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Domain resolves but serves only a holding page reading 'Website to go live soon'. No content no contact details no navigation. Effectively no website despite advertising the domain | Source: https://iopsa.org.za/plumbers_list/legend-plumbing-and-general-building-maintenance/ | Research confidence: High - re-verified by lead on IOPSA page,Fri Aug 07 2026 09:39:30 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:15 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+123,Likhaya Plumbing,plumber,021 224 0297,likhayaplumbing@gmail.com,Northern Suburbs / Bernadeo Heights (211 Burten Crescent),,,manual,sent,Quick look at Likhaya Plumbing's online presence,"Hi there,
+
+I came across Likhaya Plumbing and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Likhaya Plumbing at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Domain serves a bare LiteSpeed auto-index directory listing not a website. No design no content no contact details. Uses a gmail.com address as primary contact | Source: https://iopsa.org.za/plumbers_list/likhaya-plumbing/ | Research confidence: High - re-verified by lead on IOPSA page,Fri Aug 07 2026 09:39:26 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:16 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+124,Handy Hubby,plumber,021 712 2715,info@handyhubby.co.za,Diep River,,,manual,sent,Quick look at Handy Hubby's online presence,"Hi there,
+
+I came across Handy Hubby and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Handy Hubby at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",WordPress on off-the-shelf 'SKT Handyman Pro' stock theme with stock photography. Footer reads 'Copyright 2021' - five years stale and not actively maintained | Source: https://iopsa.org.za/plumbers_list/handy-hubby/ | Research confidence: High - read on the page,Fri Aug 07 2026 09:39:23 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:16 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+125,Crown Plumbing Services (Pty) Ltd,plumber,021 276 2602,chris@crownplumbing.co.za,Newlands,,,manual,sent,Quick look at Crown Plumbing Services (Pty) Ltd's online presence,"Hi there,
+
+I came across Crown Plumbing Services (Pty) Ltd and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Crown Plumbing Services (Pty) Ltd at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",IOPSA profile lists phone email and street address but leaves the website field empty. Fetching crownplumbing.co.za returned an empty page with no content | Source: https://iopsa.org.za/plumbers_list/crown-plumbing-services-pty-ltd/ | Research confidence: High - read on the page,Fri Aug 07 2026 09:39:20 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:16 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+126,All Plumbing and Drainage,plumber,021 782 4400,all.plumb.drain@telkomsa.net,Simon's Town / Glencairn Heights,,,manual,sent,Quick look at All Plumbing and Drainage's online presence,"Hi there,
+
+I came across All Plumbing and Drainage and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to All Plumbing and Drainage at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",IOPSA profile has no website field at all. Contact email is on the legacy telkomsa.net ISP domain indicating no owned web presence | Source: https://iopsa.org.za/plumbers_list/all-plumbing-and-drainage/ | Research confidence: High - read on the page,Fri Aug 07 2026 09:39:15 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:17 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+127,Plumbers Cape Town,plumber,021 300 7899,,Athlone Industria,,,manual,new,,,Dated early-to-mid 2010s design. Site header still references 'Tree Feller' services while all body content is plumbing - a recycled template never properly rebranded. No footer copyright year | Source: https://cape-town.infoisinfo.co.za/card/plumbers-cape-town/352929 | Research confidence: High - 10-digit number re-confirmed on the company's own website,,Fri Aug 07 2026 09:19:17 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+128,Wynberg Plumbing Works (Pty) Ltd,plumber,021 761 1861 / 082 444 7963 (after hours 082 450 7008 / 076 619 5325),bookings@wynbergplumbing.com,Wynberg,,,manual,sent,Quick look at Wynberg Plumbing Works (Pty) Ltd's online presence,"Hi there,
+
+I came across Wynberg Plumbing Works (Pty) Ltd and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Wynberg Plumbing Works (Pty) Ltd at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Stale WordPress: footer reads (c) 2022 - four years out of date. Free off-the-shelf 'Ashe Theme by WP Royal' template; muted styling; no contemporary polish | Source: https://wynbergplumbing.com/contact-us/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:39:12 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:18 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+129,HB Plumbing cc (HB Loodgieters),plumber,082 333 8666 / 082 895 8757,info@hbplumbing.co.za,Durbanville Uitzicht (also Bellville Brackenfell),,,manual,sent,Quick look at HB Plumbing cc (HB Loodgieters)'s online presence,"Hi there,
+
+I came across HB Plumbing cc (HB Loodgieters) and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to HB Plumbing cc (HB Loodgieters) at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated fixed-width layout; generic stock photography; almost no interactive elements. Footer credits 'Designed and hosted by Agri24' and reads (c) 1997-2025. Email domain does not match site domain - patched-together setup | Source: https://www.hbloodgieters.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:39:08 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:18 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+130,B Prinsloo Plumbing,plumber,083 925 9673 / 082 950 7994 (WhatsApp),admin@bprinslooplumbing.co.za,Northern Suburbs / Helderberg / Southern Suburbs,,,manual,sent,Quick look at B Prinsloo Plumbing's online presence,"Hi there,
+
+I came across B Prinsloo Plumbing and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to B Prinsloo Plumbing at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated WordPress mid-2010s look: stock imagery; weak visual hierarchy; plain contact forms; no copyright year. 37-year family business and content IS maintained - owner engages with the site but design is well behind | Source: https://bprinslooplumbing.co.za/plumbers-cape-town/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:39:04 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:18 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+131,Cape Town Handyman On Call,plumber,0814192906,info@capehandymanoncall.co.za,Kraaifontein (also Bellville Durbanville Goodwood Somerset West),,,manual,sent,Quick look at Cape Town Handyman On Call's online presence,"Hi there,
+
+I came across Cape Town Handyman On Call and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Cape Town Handyman On Call at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Dated basic WordPress template early-to-mid 2010s styling. Logo is a GIF dated 2016. Footer copyright has no year. Plain list of suburb text links - no hero no real imagery minimal mobile optimisation | Source: https://www.capehandymanoncall.co.za/suburbs/kraaifontein/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:39:00 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:19 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+132,Fast Fix Plumbers Bellville,plumber,021-010-1310,,Bellville,,,manual,new,,,WordPress template site; no mobile viewport meta tag; thin content; generic multi-suburb doorway pages | Source: https://www.plumbersbellville.co.za/ | Research confidence: High - phone read on page,,Fri Aug 07 2026 09:19:19 GMT+0200 (South Africa Standard Time),,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+133,Plumbing Services Kuils River and Brackenfell,plumber,082 084 8362,,Kuils River / Brackenfell,,,manual,new,,,Facebook page only. Business name is literally the phone number - owner-operator with zero web presence. Same operator runs a second FB page for Durbanville/Kraaifontein with the identical number | Source: https://www.facebook.com/people/Plumbing-Services-Kuils-River-and-Brackenfell-082-084-8362/100059689385717/ | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:19 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+134,Plumbing Service Milnerton and Table View,plumber,0769710198,,Milnerton / Table View,,,manual,new,,,Facebook page only; no website link. Page name is the phone number itself | Source: https://www.facebook.com/people/Plumbing-Service-Milnerton-and-Table-view-0769710198/61578584064069/ | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:20 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+135,Brackenfell Plumbing Solutions,plumber,0820714611,,Brackenfell,,,manual,new,,,Facebook page only. Trades entirely off the FB page and the cell number in its page title | Source: https://www.facebook.com/p/Brackenfell-Plumbing-Solutions-0820714611-100077046819277/ | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:20 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+136,Plumber in Khayelitsha,plumber,069 348 1344,,Khayelitsha,,,manual,new,,,Facebook page only. Page name is the cell number - no branded identity at all | Source: https://www.facebook.com/p/Plumber-in-Khayelitsha-069-348-1344-100091946035052/ | Research confidence: High - read on the page,,Fri Aug 07 2026 09:19:21 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+137,Cape's Pride Plumbing,plumber,,luke@prideplumbing.co.za,Cape Town (suburb not listed),,,manual,sent,Quick look at Cape's Pride Plumbing's online presence,"Hi there,
+
+I came across Cape's Pride Plumbing and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Cape's Pride Plumbing at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Domain returns a hosting 'suspended account' page - site is offline and disabled by the host | Source: https://iopsa.org.za/plumbers_list/capes-pride-plumbing/ | Research confidence: High on email+site / no phone on listing,Fri Aug 07 2026 09:38:56 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:21 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+138,A-Call-Away Plumbing & Electrical,plumber,,info@acallaway.co.za,Cape Town (suburb not listed),,,manual,sent,Quick look at A-Call-Away Plumbing & Electrical's online presence,"Hi there,
+
+I came across A-Call-Away Plumbing & Electrical and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to A-Call-Away Plumbing & Electrical at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Listing shows an @acallaway.co.za email but the domain does not resolve at all (DNS NXDOMAIN) - the domain has lapsed. Phone hidden behind a 'VIEW NUMBER' JS click | Source: https://constructionconnection.co.za/dc408/dd158/plumbing-repairs/renovations-in-cape-town.html | Research confidence: High on email+site / phone not exposed,Fri Aug 07 2026 09:38:53 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:21 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+139,Waterloo Plumbing,plumber,,waterloo@waterloo.co.za,Cape Town (suburb not listed),,,manual,sent,Quick look at Waterloo Plumbing's online presence,"Hi there,
+
+I came across Waterloo Plumbing and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Waterloo Plumbing at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Broken over HTTPS - domain points at Squarespace but the SSL certificate does not cover waterloo.co.za so browsers show a security warning and block the page. Misconfigured/abandoned | Source: https://constructionconnection.co.za/dc408/dd158/plumbing-repairs/renovations-in-cape-town.html | Research confidence: High on email+site / phone not exposed,Fri Aug 07 2026 09:38:47 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:22 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+140,Kamies Plumbing Services,plumber,,kamiesplumbing@vodamail.co.za,Cape Town (suburb not listed),,,manual,sent,Quick look at Kamies Plumbing Services's online presence,"Hi there,
+
+I came across Kamies Plumbing Services and noticed you don't currently have a website for your plumber business — which likely means people searching nearby are landing on a competitor's site instead of yours.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Kamies Plumbing Services at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",No website field on listing. Primary contact is a legacy vodamail.co.za mobile-ISP address signalling no owned domain. Phone hidden behind a 'VIEW NUMBER' JS click | Source: https://constructionconnection.co.za/dc408/dd158/plumbing-repairs/renovations-in-cape-town.html | Research confidence: High on email / phone not exposed,Fri Aug 07 2026 09:38:36 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:22 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+141,Biermann Plumbers CC (Biermann Loodgieters),plumber,,,Bellville (22 Wemmershoek Rd),,,manual,new,,,Free Yola website-builder subdomain (biermannloodgieters.yolasite.com) - not a real domain | Source: https://cape-town.infoisinfo.co.za/card/biermann-plumbers-cc/210486 | Research confidence: Business+site High / phone NOT verified - see notes,,Fri Aug 07 2026 09:19:22 GMT+0200 (South Africa Standard Time),,,poor_website,"it's sitting on a free hosting subdomain rather than a domain of your own, which makes it harder to find and easier to forget",,,,0,,,,,,,
+142,Pipe Surgeon,plumber,,,Parow,,,manual,new,,,Website returns HTTP 500 Internal Server Error - site is broken/down | Source: https://pipesurgeon.co.za/parow-plumbers/ | Research confidence: Broken site High / phone NOT verified,,Fri Aug 07 2026 09:19:23 GMT+0200 (South Africa Standard Time),,,poor_website,it's returning a server error instead of loading,,,,0,,,,,,,
+143,Alfonsos Plumbing,plumber,,,Glenhaven Bellville (12 Glenhaven Ave),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/alfonsos-plumbing/214045 | Research confidence: Business+address High / phone NOT verified,,Fri Aug 07 2026 09:19:23 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+144,A1 Plumbing,plumber,,,Bellville Ext 28 (77 Malibu St),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/a1-plumbing/213610 | Research confidence: Business+address High / phone NOT verified,,Fri Aug 07 2026 09:19:24 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+145,Ambassador Plumbing,plumber,,,Bellville,,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/ambassador-plumbing/487774 | Research confidence: Business+address High / phone NOT verified,,Fri Aug 07 2026 09:19:24 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+146,Snell Plumbing,plumber,,,Bellville (2 Ruben St Thalman),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/snell-plumbing/310909 | Research confidence: Business+address High / no phone listed,,Fri Aug 07 2026 09:19:24 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+147,Mrs Plumber,plumber,,,Bellville (28 Seventh Avenue),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/mrs-plumber/666082 | Research confidence: Business+address High / no phone listed,,Fri Aug 07 2026 09:19:25 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+148,Bermoncha Loodgieters,plumber,,,Bellville (46 Peperdruif St),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/bermoncha-loodgieters/722250 | Research confidence: Business+address High / no phone listed,,Fri Aug 07 2026 09:19:25 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+149,K And S Plumbing Contractors,plumber,,,Bellville (15 Fourie Street),,,manual,new,,,Source: https://cape-town.infoisinfo.co.za/card/k-and-s-plumbing-contractors/487731 | Research confidence: Business+address High / no phone listed,,Fri Aug 07 2026 09:19:26 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+150,Coffee Rock Roasters,coffee shop,+27 84 499 6279,,Brackenfell (Protea Hoogte),,,manual,new,,,DEAD DOMAIN - coffeerock.co.za and www.coffeerock.co.za both fail DNS resolution (ENOTFOUND). Directory listings still advertise the URL so customers who click it hit nothing. Roastery selling beans retail and in bulk - clear e-commerce need | Source: https://www.tripadvisor.com/Restaurant_Review-g4007388-d9983548-Reviews-Coffee_Rock_Roasters-Brackenfell_Western_Cape.html | Research confidence: High - phone read on page,,Fri Aug 07 2026 09:19:26 GMT+0200 (South Africa Standard Time),,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+151,The Stag & Maiden Cafe,coffee shop,+27 71 219 9445,,Fish Hoek,,,manual,new,,,DEAD DOMAIN - www.stagcoffee.co.za fails DNS resolution (ENOTFOUND). Directory listings still reference the URL. TripAdvisor listing shows no website at all | Source: https://www.tripadvisor.co.za/Restaurant_Review-g635515-d12557424-Reviews-The_Stag_Maiden_Cafe-Fish_Hoek_Western_Cape.html | Research confidence: High - phone read on page,,Fri Aug 07 2026 09:19:26 GMT+0200 (South Africa Standard Time),,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+152,Reach Cafe,coffee shop,061 549 1922,info@reachcafe.co.za,Table View,,,manual,sent,Quick look at Reach Cafe's online presence,"Hi there,
+
+I came across Reach Cafe and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Reach Cafe at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Thin dated site. NO mobile viewport meta tag so it will not render properly on phones. Navigation is only five product pages - no menu no about no proper contact page and /contact returns 404. Homepage headline is still a COVID-era 'now delivering' message | Source: https://www.reachcafe.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:38:28 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:27 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+153,Bread Milk and Honey,coffee shop,083 669 9798,bmhspin10@gmail.com,Somerset West (formerly 10 Spin Street City Bowl),,,manual,sent,Quick look at Bread Milk and Honey's online presence,"Hi there,
+
+I came across Bread Milk and Honey and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Bread Milk and Honey at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",Legacy custom ASP platform (.asp URLs); NO responsive viewport meta tag; loading-GIF preloader; no footer copyright; contact is a Gmail address not a domain mailbox; site still reflects an old relocation - stale and unmaintained | Source: https://breadmilkhoney.co.za/ | Research confidence: High - read on the site itself,Fri Aug 07 2026 09:38:23 GMT+0200 (South Africa Standard Time),Fri Aug 07 2026 09:19:27 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+154,Cherry On The Top Coffee Shop,coffee shop,+27 21 946 4194,,Bellville (23 Northumberland Road),,,manual,new,,,No own domain - presence is a Facebook page plus third-party directory/review listings only. Website status independently re-verified | Source: https://www.tripadvisor.com/Restaurant_Review-g312656-d5849688-Reviews-Cherry_On_The_Top_Coffee_Shop-Bellville_Western_Cape.html | Research confidence: High - phone and address re-read on the page by lead,,Fri Aug 07 2026 09:19:27 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+155,Cafe Delicieux,coffee shop,+27 (0)21 913-0153,,Welgemoed Bellville (Shop 6 The Forum Jip de Jager Dr),,,manual,new,,,No own domain. LANDLORD RISK CLEARED - welgemoedforum.co.za was fetched and the cafe appears nowhere on it. Established cafe doing breakfasts high teas catering picnic hampers and venue hire with nowhere to present them. FLAG - its absence from the centre's current tenant list may mean it has MOVED OR CLOSED; phone-check before outreach | Source: https://www.sa-venues.com/things-to-do/westerncape/cafe-delicieux/ | Research confidence: High - landlord site fetched and ruled out / trading status unconfirmed,,Fri Aug 07 2026 09:19:28 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+156,Department of Coffee,coffee shop,+27 (0)78 316-2918 (also +27 78 086-0093 / +27 73 300-9519),,Khayelitsha (158 Ntlazane Street),,,manual,new,,,No official website - RE-VERIFIED: departmentofcoffee.co.za fails DNS and no dedicated site surfaced only press and directory coverage. Facebook and Twitter only. Listing shows three owner mobiles rather than a business line. NOTE - a Gmail address circulated in search snippets was NOT verified on any fetched page so the email cell is deliberately blank | Source: https://www.sa-venues.com/things-to-do/westerncape/department-of-coffee/ | Research confidence: High - domain tested; phones read on fetched page,,Fri Aug 07 2026 09:19:28 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+157,Kalk Bay Expresso,coffee shop,+27 (0)21 788-8843,,Kalk Bay (False Bay coast),,,manual,new,,,No website. Facebook and Instagram only plus directory listings. Highly photogenic venue - a restored 1914 Blue Train carriage beside Kalk Bay station - with no site to convert that visual appeal | Source: https://www.sa-venues.com/things-to-do/westerncape/kalk-bay-expresso/ | Research confidence: High - phone read on page,,Fri Aug 07 2026 09:19:29 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+158,Suzie's Coffee Shop (aka Suzies Huis Restaurant),coffee shop,+27 (0)21 903-3105,,Kuils River (27 Joubert Street),,,manual,new,,,No website. GUESTHOUSE RISK CLEARED - all three trading names checked (Suzie's Coffee Shop / Suzies Huis / Suzies Huis Restaurant & B&B); every presence is a third-party booking platform (TravelGround LekkeSlaap Booking.com SafariNow Afristay) plus a free directory subdomain. No own domain under any name. CAUTION - TripAdvisor lists a different number (+27 66 095 5438) so confirm which line is live | Source: https://www.sa-venues.com/things-to-do/westerncape/suzies-coffee-shop/ | Research confidence: High - all trading names checked; confirmed by three researchers,,Fri Aug 07 2026 09:19:29 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+159,Cafeen,coffee shop,+27 (0)21 674-6209,,Harfield Village Claremont,,,manual,new,,,No dedicated website - RE-VERIFIED with a domain-oriented query (the stronger phrasing that caught the Manna Epicure miss). Only EatOut AFKTravel and the sa-venues blog. Markets itself as a work-friendly WiFi spot - exactly the kind of place that needs a site | Source: https://www.sa-venues.com/things-to-do/westerncape/chill-out-at-cafeen/ | Research confidence: High - re-verified with domain-oriented query,,Fri Aug 07 2026 09:19:29 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+160,Big Bay Cafe,coffee shop,+27 (0)21 554-2434,,Big Bay Bloubergstrand (Seaside Village Centre),,,manual,new,,,No own domain. LANDLORD RISK CLEARED - the centre's own site seasidevillageshoppingcentre.co.za fails DNS on both apex and www so it cannot be hosting the cafe. Busy seaside-centre cafe | Source: https://www.sa-venues.com/things-to-do/westerncape/the-daily-coffee-cafe-blouberg/ | Research confidence: High - landlord site tested and ruled out; name and phone re-verified by lead,,Fri Aug 07 2026 09:19:30 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+161,Loco Lounge,coffee shop,+27 (0)21 671-6054,,Harfield Village Claremont,,,manual,new,,,Listed only on sa-venues TripAdvisor Zomato and NearbyZA with no own website found - BUT this rests on the weaker name+'official website' query style that was proven unreliable when it missed mannaepicure.com. NEEDS ONE DOMAIN-ORIENTED SEARCH before outreach | WEBSITE STATUS UNVERIFIED - confirm in a browser before contacting. | Source: https://www.sa-venues.com/things-to-do/westerncape/loco-lounge/ | Research confidence: High on phone / website status UNVERIFIED,,Fri Aug 07 2026 09:19:30 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+162,Red Sofa Cafe,coffee shop,+27 (0)21 461-7274,,Vredehoek,,,manual,new,,,UNASSESSED - redsofacafe.co.za returns HTTP 403 on both apex and www to automated fetch. Needs a manual eyeball in a browser before you rank it | Source: https://www.sa-venues.com/things-to-do/westerncape/red-sofa-cafe/ | Research confidence: High on phone / website quality NOT assessed,,Fri Aug 07 2026 09:19:31 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+163,Manna Epicure,coffee shop,+27 (0)21 426-2413,,Gardens (Kloof Street),,,manual,new,,,NOT A NO-WEBSITE LEAD - previously listed here in error. mannaepicure.com DOES exist with a full indexed page structure (home menus about). The original search missed it because the query phrasing biased toward review sites. Build quality UNASSESSED - the domain returns 403 to automated fetch. Do not pitch this as a no-website business | Source: https://www.sa-venues.com/things-to-do/westerncape/coffee-and-lunch-at-manna-epicure/ | Research confidence: CORRECTED - has a website; quality unassessed,,Fri Aug 07 2026 09:19:31 GMT+0200 (South Africa Standard Time),,,poor_website,,,,,0,,,,,,,
+164,Electricians in Umhlanga,electricians,067 035 8019,,"21 Aurora Dr, Umhlanga, Durban, 4001, South Africa",https://maps.google.com/?cid=17320896124749635485,ChIJL1PKT6AF9x4RnV8kY0EvYPA,places_api,new,,,No domain of their own -- the site is a free google.com subdomain.,,Sat Aug 08 2026 07:27:56 GMT+0200 (South Africa Standard Time),https://sites.google.com/electriciansindurban.com/electriciansindurban/home,,poor_website,"it's sitting on a free hosting subdomain rather than a domain of your own, which makes it harder to find and easier to forget",,,,0,,,,,,,
+165,Berea Auto Electrical CC,electricians,031 579 4721,,"109 Chris Hani Rd, Briardene, Durban North, 4051, South Africa",https://maps.google.com/?cid=15382347051946051956,ChIJoQASwR8H9x4RdIkFAyUTedU,places_api,new,,,,,Sat Aug 08 2026 07:27:57 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+166,Springfield Park Electrical,electricians,031 579 5177,,"Shop 8, 17 Palmfield Rd, Springfield Park, Durban, 4001, South Africa",https://maps.google.com/?cid=9007694594614118250,ChIJR76nJAEH9x4RakcuTYLCAX0,places_api,new,,,"Returns HTTP 403 -- the site is broken, not merely dated.",,Sat Aug 08 2026 07:27:57 GMT+0200 (South Africa Standard Time),https://www.brabys.com/za/kwazulu-natal/durban/springfield-park/electrical-insulation-materials/springfield-park-electrical-cc,,poor_website,it's returning an error (HTTP 403) instead of loading,,,,0,,,,,,,
+167,Sprouts Pre Primary,pre schools ,067 256 7149,,"3 Radar Dr, Athlone, Durban North, 4051, South Africa",https://maps.google.com/?cid=9860812367527716172,ChIJAZWnWNcH9x4RTKVEe5qk2Ig,places_api,new,,,HTTPS certificate does not cover this domain -- every browser blocks the page with a security warning.,,Sat Aug 08 2026 07:28:07 GMT+0200 (South Africa Standard Time),https://sprouts-pre-school.co.za/,,poor_website,"its security certificate doesn't match the domain, so browsers block the page with a warning before anyone can see it",,,,0,,,,,,,
+168,Patisserie de Paris,bakeries ,011 326 0913,info@patisseriedeparis.co.za,"9 Mackay Ave, Blairgowrie, Johannesburg, 2194, South Africa",https://maps.google.com/?cid=4251330161431290705,ChIJd3tB56t0lR4RUSME30HC_zo,places_api,sent,Something's wrong with Patisserie de Paris's website,"Hi there,
+
+I came across Patisserie de Paris and went to look at your website — the domain is live but still shows a placeholder page rather than an actual site. I don't think that's doing you any favours with people trying to find you.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Patisserie de Paris at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za","Serves a placeholder page, not a website (matched ""coming soon"") -- hosting is paid for but nothing is built on it.",Sat Aug 08 2026 11:06:10 GMT+0200 (South Africa Standard Time),Sat Aug 08 2026 07:28:16 GMT+0200 (South Africa Standard Time),http://www.patisseriedeparis.co.za/,,poor_website,the domain is live but still shows a placeholder page rather than an actual site,,,,0,,,,,,,
+169,Jason Bakery,bakeries ,021 433 0538,orders@jasonbakery.com,"83 Main Rd, Green Point, Cape Town, 8005, South Africa",https://maps.google.com/?cid=3002058405734194735,ChIJkQCIw0VnzB0RLx7D5DZ0qSk,places_api,sent,Something's wrong with Jason Bakery's website,"Hi there,
+
+I came across Jason Bakery and went to look at your website — the domain is live but still shows a placeholder page rather than an actual site. I don't think that's doing you any favours with people trying to find you.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Jason Bakery at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za","Serves a placeholder page, not a website (matched ""coming soon"") -- hosting is paid for but nothing is built on it.",Sat Aug 08 2026 10:48:30 GMT+0200 (South Africa Standard Time),Sat Aug 08 2026 07:28:17 GMT+0200 (South Africa Standard Time),http://www.jasonbakery.com/,,poor_website,the domain is live but still shows a placeholder page rather than an actual site,,,,0,,,,,,,
+170,Not Bread Alone,bakeries ,011 888 8764,,"286 Acacia Rd, Cresta, Randburg, 2194, South Africa",https://maps.google.com/?cid=16018791491049326458,ChIJM9Mku8x0lR4ReocLa_0tTt4,places_api,new,,,,,Sat Aug 08 2026 07:28:17 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+171,Nhlanhla Bakeries,bakeries ,011 264 1063,,"1764 S Africa Blvd, Far East Bank, Sandton, 2090, South Africa",https://maps.google.com/?cid=5008249974500022871,ChIJ5zeZCmVtlR4RV9puJNHggEU,places_api,new,,,,,Sat Aug 08 2026 07:28:18 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+172,The Patisserie,bakeries ,011 268 0022,,"The Courtyard Illovo, 30 Rudd Rd, Illovo, Sandton, 2196, South Africa",https://maps.google.com/?cid=7908998555480826986,ChIJm7eq_8IMlR4RaiSDVEhowm0,places_api,new,,,,,Sat Aug 08 2026 07:28:18 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+173,Wembley Bakery,bakeries ,021 697 1434,,"23 Belgravia Rd, Belgravia, Cape Town, 7764, South Africa",https://maps.google.com/?cid=13085794054169214180,ChIJNedIxKxczB0R5LysWlwUmrU,places_api,new,,,Redirects to https://www.wembley.co.za/confectioners/ which returns HTTP 404 -- their own domain now points at a dead page.,,Sat Aug 08 2026 07:28:18 GMT+0200 (South Africa Standard Time),https://wembley.co.za/confectioners/,,poor_website,"your domain currently forwards to a page that no longer exists, so visitors who click through end up on an error",,,,0,,,,,,,
+174,Constantia Electrical,electricians ,083 334 2377,,"12 Sussex Rd, Wynberg, Cape Town, 7800, South Africa",https://maps.google.com/?cid=17578307160734716359,ChIJDTAPKP1CzB0Rx1FMlDqx8vM,places_api,new,,,No domain of their own -- the site is a free wixsite.com subdomain.,,Sat Aug 08 2026 07:28:27 GMT+0200 (South Africa Standard Time),https://constelec.wixsite.com/website,,poor_website,"it's sitting on a free hosting subdomain rather than a domain of your own, which makes it harder to find and easier to forget",,,,0,,,,,,,
+175,U B Electrical,electricians ,072 392 2961,,"25 Archibald Ave, Mulbarton, Johannesburg, 2059, South Africa",https://maps.google.com/?cid=1023154608098564924,ChIJKQwh6J4FlR4RPNsE9rH5Mg4,places_api,new,,,No mobile viewport meta tag -- the page renders at desktop width on a phone.,,Sat Aug 08 2026 07:28:27 GMT+0200 (South Africa Standard Time),http://www.ubelectrical.co.za/,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+176,Skyline Coffee Durban,coffee shops ,083 258 0074,,"155 Gordon Rd, Windermere, Berea, 4001, South Africa",https://maps.google.com/?cid=5714449809723545494,ChIJW8C0ENAH9x4RltdeU9PNTU8,places_api,new,,,HTTPS certificate does not cover this domain -- every browser blocks the page with a security warning.,,Sat Aug 08 2026 07:28:38 GMT+0200 (South Africa Standard Time),http://www.skylinecoffee.co.za/,,poor_website,"its security certificate doesn't match the domain, so browsers block the page with a warning before anyone can see it",,,,0,,,,,,,
+177,Love Coffee - Windemere,coffee shops ,076 401 2160,,"484 Lilian Ngoyi Rd, Morningside, Durban, 4001, South Africa",https://maps.google.com/?cid=4752834263439636897,ChIJd_yrEnIH9x4RofmfvJR19UE,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:28:38 GMT+0200 (South Africa Standard Time),http://www.lovecoffee.durban/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+178,Heidi's Cafe,coffee shops ,063 555 0661,,"Ansteys Beach Backpackers 477 Marine Drive, Entrance From, Foreshore Dr, Bluff, Durban, 4052, South Africa",https://maps.google.com/?cid=10183302920162218158,ChIJuazYkabFCwERrpB3bA1cUo0,places_api,new,,,,,Sat Aug 08 2026 07:28:39 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+179,Chowdown Smith street,coffee shops ,065 733 0077,,"320 Anton Lembede St, Cbd, Durban, 4001, South Africa",https://maps.google.com/?cid=10052461704365299326,ChIJeUN4wJ2p9x4Rflbp7qiEgYs,places_api,new,,,,,Sat Aug 08 2026 07:28:39 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+180,Yield Coffee BAR.,coffee shop,082 427 1001,,"Shop 1, cnr 4th avenue &, 8th St, Linden, Randburg, 2195, South Africa",https://maps.google.com/?cid=12994188696399615156,ChIJK6jS8jgLlR4RtJRL8cWhVLQ,places_api,new,,,,,Sat Aug 08 2026 07:28:48 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+181,Roasties88 Coffee shop,coffee shop,083 500 3893,,"83 Bram Fischer Dr, Blairgowrie, Johannesburg, 2194, South Africa",https://maps.google.com/?cid=10186689730069921279,ChIJ9eYR2TN1lR4R__3vjVZkXo0,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:28:49 GMT+0200 (South Africa Standard Time),http://roasties88.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+182,Seattle Coffee Co,coffee shop,011 792 8138,,"Rabie St, Fontainebleau, Johannesburg, 2032, South Africa",https://maps.google.com/?cid=1191885895937165761,ChIJnbivVfCeQgERwQkiUOhtihA,places_api,new,,,,,Sat Aug 08 2026 07:28:49 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+183,Opium Coffee,coffee shop,083 311 8666,,"59 6th St, Linden, Randburg, 2104, South Africa",https://maps.google.com/?cid=2553034257776297584,ChIJK6cyYwALlR4RcMYogiEzbiM,places_api,new,,,,,Sat Aug 08 2026 07:28:50 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+184,Croft & co,coffee shop,082 693 2077,,"66 Tyrone Ave, Parkview, Randburg, 2193, South Africa",https://maps.google.com/?cid=12703436616817922473,ChIJH2UOdUInaAERqVEfHEysS7A,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:28:50 GMT+0200 (South Africa Standard Time),http://www.croftandco.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+185,Plumber Done Right Ferndale,plumber,011 088 5417,,"1st floor, 292 Surrey Ave, Ferndale, Randburg, 2194, South Africa",https://maps.google.com/?cid=1902439923395832996,ChIJ7T0dXtp1lR4RpKyH4AfTZho,places_api,new,,,,,Sat Aug 08 2026 07:28:59 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+186,Northriding Plumbers,plumber,062 092 3243,,"I26, 56 Northumberland Ave, Northriding, Randburg, 3221, South Africa",https://maps.google.com/?cid=14916121509084043833,ChIJc-pSHfZ3lR4ROZqEx3u1AM8,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:28:59 GMT+0200 (South Africa Standard Time),https://ww.northriding-plumbers.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+187,Seattle Coffee Company,coffee shop,011 764 5081,,"Ruhamah Dr, Helderkruin, Roodepoort, 1724, South Africa",https://maps.google.com/?cid=6932719736657295593,ChIJD659ALmflR4R6TjMjt73NWA,places_api,new,,,,,Sat Aug 08 2026 07:29:08 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+188,Palet Coffee Shop,coffee shop,011 672 3821,,"368 Ontdekkers Rd, Florida, Johannesburg, 1709, South Africa",https://maps.google.com/?cid=17788795939000503225,ChIJS9e8HyKglR4RuUsJTqh_3vY,places_api,new,,,,,Sat Aug 08 2026 07:29:08 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+189,Cafe Luxe,coffee shop,076 279 6049,,"36 Mimosa St, Helderkruin, Johannesburg, 1724, South Africa",https://maps.google.com/?cid=1411483398183463852,ChIJMREdGVyflR4RrCsWG6yYlhM,places_api,new,,,,,Sat Aug 08 2026 07:29:09 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+190,Fournos Little Falls,coffee shop,011 475 7484,,"Shop 4, Lifestyle Crossing, Nic Diederichs Rd, Wilgeheuwel, Roodepoort, 1724, South Africa",https://maps.google.com/?cid=2838106564670159966,ChIJXfAQH-uflR4RXnzeNeL6Yic,places_api,new,,,"Returns HTTP 403 -- the site is broken, not merely dated.",,Sat Aug 08 2026 07:29:09 GMT+0200 (South Africa Standard Time),https://www.fournos.co.za/find-us/?utm_source=google_maps&utm_medium=organic&utm_campaign=little-falls,,poor_website,it's returning an error (HTTP 403) instead of loading,,,,0,,,,,,,
+191,Constantia Bakery.,coffee shop,011 672 7545,,"Shop 1, Constantia Centre, 2455 Albertina Sisulu Rd, Florida, Roodepoort, 1709, South Africa",https://maps.google.com/?cid=9293340181125545738,ChIJq0vLk2KglR4RCj_aEKiT-IA,places_api,new,,,,,Sat Aug 08 2026 07:29:09 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+192,Harvest Cafe,coffee shop,082 377 9029,,"54 Dryf Ave, Ruimsig, Roodepoort, 1734, South Africa",https://maps.google.com/?cid=4371038610057823888,ChIJ3ywv5o6elR4RkIYDBHUMqTw,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:10 GMT+0200 (South Africa Standard Time),http://www.alceart.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+193,CLEAR BLUE PLUMBING,plumber,072 426 0645,,"13 Moller St, Witpoortjie, Roodepoort, 1724, South Africa",https://maps.google.com/?cid=12156190106401447758,ChIJPV0kOjyZlR4RTh8t2n52s6g,places_api,new,,,,,Sat Aug 08 2026 07:29:19 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+194,R&A Plumbing Services,plumber,083 458 8485,,"11 Bauhinia Ave, Weltevredenpark, Roodepoort, 1709, South Africa",https://maps.google.com/?cid=10830415656889827574,ChIJmerizrl1lR4R9kC_bqhdTZY,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:19 GMT+0200 (South Africa Standard Time),http://www.raplumbingservices.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+195,Plumbers coza,plumber,071 607 8000,,"unit 14, Old Trafford, 1 Rupee Rd, Strubens Valley, Roodepoort, 1735, South Africa",https://maps.google.com/?cid=2351249617196065582,ChIJLyYxLxCflR4RLqM-wxFRoSA,places_api,new,,,,,Sat Aug 08 2026 07:29:20 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+196,Plumbers Market,plumber,079 561 9191,,"75 Main Reef Rd, Princess, Roodepoort, 1730, South Africa",https://maps.google.com/?cid=5599220586292870094,ChIJs7t-DWqflR4RznsKEXVttE0,places_api,new,,,,,Sat Aug 08 2026 07:29:20 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+197,REX - PLUMBERS & HANDYMAN SERVICES,plumber,079 962 7110,,"17 Frangipani Ave, Roodekrans, Roodepoort, 1724, South Africa",https://maps.google.com/?cid=8962614857253415614,ChIJ2_U0a9-elR4Rvmo6CbqaYXw,places_api,new,,,,,Sat Aug 08 2026 07:29:21 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+198,Cafe D'oro,coffee shop,082 858 3487,,"14 8th Ave, Northmead, Benoni, 1560, South Africa",https://maps.google.com/?cid=8974559162035722550,ChIJGceBBQA9lR4RNtndNAIKjHw,places_api,new,,,,,Sat Aug 08 2026 07:29:30 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+199,The Coffee Shop Benoni,coffee shop,076 573 1258,,"169 Pretoria Rd, Rynfield, Benoni, 1514, South Africa",https://maps.google.com/?cid=16435730532779866301,ChIJCbwRkXc9lR4Rvbhi3tZxF-Q,places_api,new,,,No mobile viewport meta tag -- the page renders at desktop width on a phone.,,Sat Aug 08 2026 07:29:30 GMT+0200 (South Africa Standard Time),https://mobile.facebook.com/The-Coffee-Shop-109832321578478/,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+200,Urban Driftwood Coffee and Deli,coffee shop,060 555 2004,,"3 Webb St, Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=7076741843475936256,ChIJkzwjd2k9lR4RALSGYzajNWI,places_api,new,,,,,Sat Aug 08 2026 07:29:31 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+201,Café Mirosta,coffee shop,011 425 6682,,"corner 14th avenue, and, Northmead Square, O'Reilly Merry St, Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=10463019547161667609,ChIJV7nfsr89lR4RGSiKutccNJE,places_api,new,,,,,Sat Aug 08 2026 07:29:31 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+202,The Yard Cafe,coffee shop,082 442 3104,,"322 Nature Rd, Sesfontein AH, Benoni, 1501, South Africa",https://maps.google.com/?cid=7967029499950919149,ChIJT5n-9Bo_lR4R7e2hex6TkG4,places_api,new,,,,,Sat Aug 08 2026 07:29:31 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+203,Home Ground Coffee Shop,coffee shop,072 600 7516,,"1 Brodigan St, Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=12571603715401115902,ChIJFciZ4wY9lR4R_uh20fhOd64,places_api,new,,,,,Sat Aug 08 2026 07:29:32 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+204,Volla Cafe Coffee Roastery,coffee shop,011 849 2888,,"259 Uys St, Rynfield, Benoni, 1514, South Africa",https://maps.google.com/?cid=135563744116618868,ChIJZfYkYeQ9lR4RdDZ-zIGe4QE,places_api,new,,,,,Sat Aug 08 2026 07:29:32 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+205,Azulejo Café,coffee shop,072 643 9671,,"109 Fifth Ave Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=13885463039293638801,ChIJZUD6oNY9lR4Rkcjp3hATs8A,places_api,new,,,"Serves a placeholder page, not a website (matched ""reserved for"") -- hosting is paid for but nothing is built on it.",,Sat Aug 08 2026 07:29:32 GMT+0200 (South Africa Standard Time),https://www.azulejo.co.za/,,poor_website,the domain is live but still shows a placeholder page rather than an actual site,,,,0,,,,,,,
+206,Ekurhuleni Plumbing & Civils,plumber,078 800 7020,,"4 Curtis St, Rynfield, Benoni, 1501, South Africa",https://maps.google.com/?cid=8235895796264083635,ChIJB-96LUU9lR4RsyB0T5fHS3I,places_api,new,,,HTTPS certificate does not cover this domain -- every browser blocks the page with a security warning.,,Sat Aug 08 2026 07:29:42 GMT+0200 (South Africa Standard Time),http://www.ekurhuleniplumbing.co.za/,,poor_website,"its security certificate doesn't match the domain, so browsers block the page with a warning before anyone can see it",,,,0,,,,,,,
+207,Precision Plumbing East Rand,plumber,061 587 7976,,"23 Phoenix Ave, Morehill, Benoni, 1501, South Africa",https://maps.google.com/?cid=14665104153352166122,ChIJf293kiw9lR4R6lqpRofqhMs,places_api,new,,,,,Sat Aug 08 2026 07:29:42 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+208,Dow Jones Plumbing,plumber,082 689 1487,,"28 Golden Dr, Morehill, Benoni, 1501, South Africa",https://maps.google.com/?cid=13363574832950941725,ChIJtWjcyJI9lR4RHRhk34H0dLk,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:42 GMT+0200 (South Africa Standard Time),https://www.dowjonesplumbing.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+209,Arthurs Plumbers,plumber,082 449 9484,,"10 Dingler St, Rynfield, Benoni, 1501, South Africa",https://maps.google.com/?cid=4422264236097692638,ChIJ95Za1sE9lR4R3mOEf-QJXz0,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:42 GMT+0200 (South Africa Standard Time),http://www.arthursplumbers.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+210,Big Red Plumbing Services,plumber,082 716 0690,,"13 Rynfield Cl, Benoni, 1501, South Africa",https://maps.google.com/?cid=8584408475104647406,ChIJy1Q6ltE_lR4R7hh3pQbyIXc,places_api,new,,,,,Sat Aug 08 2026 07:29:43 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+211,Leak Fix Plumbers,plumber,081 028 9821,,"104 Sagefield, Lakefield, Benoni, 1501, South Africa",https://maps.google.com/?cid=3960676310712056292,ChIJScmu5Bhlf6sR5PlLuh4m9zY,places_api,new,,,,,Sat Aug 08 2026 07:29:43 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+212,Pipe Vibe Plumbing & Leak Detection,plumber,081 028 9821,,"10 Summer Way, Lakefield, Benoni, 1501, South Africa",https://maps.google.com/?cid=6474204325978165317,ChIJrZIYWxU9lR4RRdA5XYj-2Fk,places_api,new,,,,,Sat Aug 08 2026 07:29:43 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+213,Mainstream Plumbing CC,plumber,082 619 1431,,"5 Walmsley St, Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=10177090919784564562,ChIJSQoD9uw9lR4RUsecYEVKPI0,places_api,new,,,,,Sat Aug 08 2026 07:29:43 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+214,SB Solutions Plumbing,plumber,079 868 7650,,"6072 Memela St, Benoni, 1520, South Africa",https://maps.google.com/?cid=10589775109074522945,ChIJfzHSz5k7lR4RQROpy1pw9pI,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:44 GMT+0200 (South Africa Standard Time),http://www.sbsolutionsenterprise.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+215,FAST FIX PLUMBING AND PROJECTS,plumber,067 018 4000,,"10253 UMTHINI Street Daveyton Mayfield Johannesburg, Shangrila, Benoni, 1520, South Africa",https://maps.google.com/?cid=6964795678805896268,ChIJHWY5i-47lR4RTKxm0MTsp2A,places_api,new,,,,,Sat Aug 08 2026 07:29:44 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+216,Ken Harrison Reliable Plumbers,plumber,081 282 7765,,"4 Eva Rd, Fairleads, Benoni, 1501, South Africa",https://maps.google.com/?cid=16469295320462280746,ChIJMRy2LIo-lR4RKkgo_dWwjuQ,places_api,new,,,,,Sat Aug 08 2026 07:29:45 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+217,Taks Electrical and Plumbing,plumber,064 340 7871,,"19 Ampthill Ave, Benoni, Johannesburg, 1501, South Africa",https://maps.google.com/?cid=8926306347495136379,ChIJhdb2pAg9lR4RexzDVlSc4Hs,places_api,new,,,Domain does not resolve (DNS lookup failed) -- the domain has lapsed or was never pointed anywhere.,,Sat Aug 08 2026 07:29:45 GMT+0200 (South Africa Standard Time),https://takselectricalplumbing.co.za/,,poor_website,"the domain it runs on no longer resolves, so anyone clicking through from Google or a directory listing lands on nothing at all",,,,0,,,,,,,
+218,Boksburg Plumber,plumber,072 112 9402,,"96 Landau St, Morehill, Benoni, 1501, South Africa",https://maps.google.com/?cid=5470037785897743542,ChIJT-1Hk0QRlR4RtjRmgGJ66Us,places_api,new,,,,,Sat Aug 08 2026 07:29:45 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+219,NEW ERA ELECTRICAL,electricians,031 579 1368,,"53 Ebonyfield Ave, Umgeni Business Park, Durban, 4051, South Africa",https://maps.google.com/?cid=15990499140940953343,ChIJuc_qHycH9x4R_3b5VD-q6d0,places_api,new,,,"Returns HTTP 403 -- the site is broken, not merely dated.",,Sun Aug 09 2026 07:27:57 GMT+0200 (South Africa Standard Time),https://www.brabys.com/za/kwazulu-natal/durban/springfield-park/electrical-industrial/new-era-electrical,,poor_website,it's returning an error (HTTP 403) instead of loading,,,,0,,,,,,,
+220,Saleh's Bakery,bakeries ,071 178 1203,,"146 Beyers Naudé Drive North East Service Rd, Franklin Roosevelt Park, Johannesburg, 2195, South Africa",https://maps.google.com/?cid=8010200256533576111,ChIJz85VLfwLlR4RrzlthrHyKW8,places_api,new,,,,,Sun Aug 09 2026 07:28:16 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+221,Miche Bakehouse,bakeries ,082 533 7557,,"Meander Square, 1 Sapore St, Nottingham Road, 3280, South Africa",https://maps.google.com/?cid=5793995637241724415,ChIJJ--6k6_58x4R_730i1VoaFA,places_api,new,,,,,Sun Aug 09 2026 07:28:17 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+222,MERGE COFFEE,coffee shops ,068 068 7288,,"45 Hinton Place, Virginia, Virginia United Football Club, Durban North, Durban North, Durban, 4051, South Africa",https://maps.google.com/?cid=13224577918237937130,ChIJhcdpt6EH9x4R6g0MwYwjh7c,places_api,new,,,HTTPS certificate has expired -- every browser shows a full-page security warning before the site can be seen.,,Sun Aug 09 2026 07:28:36 GMT+0200 (South Africa Standard Time),https://www.mergecoffee.co.za/,,poor_website,"its security certificate has expired, so browsers now show a full-screen security warning before anyone can reach the page",,,,0,,,,,,,
+223,Carbon Cafe,coffee shop,076 222 7266,,"Shop 6 55 3rd Avenue, Corner 7th St, Linden, Johannesburg, 2195, South Africa",https://maps.google.com/?cid=3252453215842182579,ChIJofRPgk4LlR4Rs6XZsvcIIy0,places_api,new,,,,,Sun Aug 09 2026 07:28:45 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+224,The Argentinean,coffee shop,011 888 9759,,"Cnr 4th Avenue and, 7th St, Linden, Randburg, 2195, South Africa",https://maps.google.com/?cid=16892809463400615369,ChIJAcPV3T4LlR4Ryc1ZfLRQb-o,places_api,new,,,No mobile viewport meta tag -- the page renders at desktop width on a phone.,,Sun Aug 09 2026 07:28:46 GMT+0200 (South Africa Standard Time),https://m.facebook.com/TheArgentineanBakeryCafe/,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+225,The Fig Leaf Coffee Bar,coffee shop,072 272 9173,,"38 N Rand Rd, Hughes, Boksburg, 1464, South Africa",https://maps.google.com/?cid=14104348683074834280,ChIJ23eZ-HwXlR4RaI_sMma2vMM,places_api,new,,,,,Sun Aug 09 2026 07:29:24 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+226,Dinkel Bakery,bakeries ,061 250 7997,,"13 Newport St, Gardens, Cape Town, 8001, South Africa",https://maps.google.com/?cid=9474549399573857758,ChIJr7SPsgxnzB0R3oV9CHtcfIM,places_api,new,,,,,Mon Aug 10 2026 07:28:17 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+227,Momtaz Plumbing,plumber,074 101 0553,,"57 Waterhouse Rd, Brentwood, Benoni, 1500, South Africa",https://maps.google.com/?cid=9947931492888446415,ChIJC9FAUdo9lR4Rz4WJg_wmDoo,places_api,new,,,,,Mon Aug 10 2026 07:29:34 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+228,Woodstock Bakery,bakeries ,074 797 7324,,"15 Brickfield Rd, Woodstock, Cape Town, 7925, South Africa",https://maps.google.com/?cid=2220309683591821709,ChIJ6941caFdzB0RjbnZveQf0B4,places_api,new,,,No mobile viewport meta tag -- the page renders at desktop width on a phone.,,Tue Aug 11 2026 07:32:30 GMT+0200 (South Africa Standard Time),https://www.facebook.com/woodstockbakerysa/,,poor_website,"it isn't set up for mobile, so on a phone it loads at full desktop width and visitors have to pinch and zoom to read anything",,,,0,,,,,,,
+229,Izzie's coffee shop,coffee shop,010 140 1513,,"33 Rabie St, Fontainebleau, Randburg, 2194, South Africa",https://maps.google.com/?cid=2103291668408514790,ChIJfy9hjcR0lR4R5jiH8qBkMB0,places_api,new,,,,,Tue Aug 11 2026 07:32:59 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,
+230,Platō Coffee - Northcliff,coffee shop,083 440 6430,john@blanksupplies.co,"Mountain View Shopping Centre, Shop G03 Corner of 14th Avenue, and, Weltevreden Rd, Northcliff, Johannesburg, 2195, South Africa",https://maps.google.com/?cid=9312854832549371611,ChIJram8vTELlR4R257i6iDoPYE,places_api,sent,Quick look at Platō Coffee - Northcliff's online presence,"Hi there,
+
+I came across Platō Coffee - Northcliff and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Platō Coffee - Northcliff at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Tue Aug 11 2026 08:57:12 GMT+0200 (South Africa Standard Time),Tue Aug 11 2026 07:33:17 GMT+0200 (South Africa Standard Time),https://plato.coffee/,41,poor_website,,,,,0,,,,,,,
+231,Platō Coffee - Benoni,coffee shop,,john@blanksupplies.co,"Cosmopolitan Lifestyle Centre, 15 Fourteenth Ave, Northmead, Benoni, 1501, South Africa",https://maps.google.com/?cid=16610340631164323590,ChIJRZJXvxQ9lR4RBofJdszIg-Y,places_api,sent,Quick look at Platō Coffee - Benoni's online presence,"Hi there,
+
+I came across Platō Coffee - Benoni and had a look at your website — it looks like it could be working a lot harder for you. A few quick fixes to speed and mobile-friendliness could mean a lot more people actually stick around when they land on it.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Platō Coffee - Benoni at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za",,Tue Aug 11 2026 08:57:11 GMT+0200 (South Africa Standard Time),Tue Aug 11 2026 07:33:36 GMT+0200 (South Africa Standard Time),https://plato.coffee/,41,poor_website,,,,,0,,,,,,,
+233,Happy Smurfs Academy,pre schools ,064 516 0913,webmaster@happysmurfsacademy.com,"56 Clark Rd, Glenwood, Durban, 4083, South Africa",https://maps.google.com/?cid=16881317060177131733,ChIJi_l3Enyp9x4R1XiZ2Gx8Ruo,places_api,sent,Something's wrong with Happy Smurfs Academy's website,"Hi there,
+
+I came across Happy Smurfs Academy and went to look at your website — the domain is live but still shows a placeholder page rather than an actual site. I don't think that's doing you any favours with people trying to find you.
+
+I run The Creative Current, a Durban-based web design and management agency. We build and manage websites for local businesses so you don't have to think about it again — hosting, updates, and all.
+
+Would you be open to a quick call this week? I can show you a couple of ideas specific to Happy Smurfs Academy at no cost.
+
+Best,
+The Creative Current
+thecreativecurrent01@gmail.com
++27 61 478 5459
+https://thecreativecurrent.co.za","Serves a placeholder page, not a website (matched ""account suspended"") -- hosting is paid for but nothing is built on it.",Thu Aug 13 2026 08:20:33 GMT+0200 (South Africa Standard Time),Thu Aug 13 2026 07:43:32 GMT+0200 (South Africa Standard Time),https://www.happysmurfsacademy.com/,,poor_website,the domain is live but still shows a placeholder page rather than an actual site,,,,0,,,,,,,AWCwydhXzci6hcMKFZhjwhzrtOsFL76iebNfrxpZQr02FXugLIeDqzCGn4y-JQEnUdsO6T7fuIWs8QxaAIoBjX8kLxZNdIojVFEhN6doiqLB5-dWUm5mQrHEbWGx0Wh72Wo3muM6CJR5fs9ZylwlZ-AtRWwGu-S3yDzAzo2pFihtq--rzPBZIp_7pe6myz85bqql4eEeMXRdBqSaVXpJm0r5LbFaqaHuqe20fMijcqYb4a2aQgZP2Gb8JEGIfqV_8vj8-0wgix_5LH1tBFPN4gCr1653rptXzfe2iiW5s-BlAIb427IhBv-AuC1CELVqYfJUustVi7uklIraPzhYpYIBFSFcbVxivacHtj-__tGs-SGE5UT_auzHnH8iWu1tD94w7kaK-6g0sxo9Vpk3pzpVm6Al7Zs8ItkVQy3_WqQNkrING1Wv
+234,Yamuna Plumbing and civils Randburg,plumber,064 048 4622,,"344 Kent Ave, Ferndale, Randburg, 2191, South Africa",https://maps.google.com/?cid=9775694618207753022,ChIJv2SqBAB1lR4RPpP4HnY-qoc,places_api,new,,,"Returns HTTP 500 -- the site is broken, not merely dated.",,Thu Aug 13 2026 07:44:19 GMT+0200 (South Africa Standard Time),https://www.yamuna.co.za/,,poor_website,it's returning an error (HTTP 500) instead of loading,,,,0,,,,,,,AWCwydjmvnzKhNJI7C_j7mvHJNMrDt6Qxlsdk0QgL7fK9aHM4wcf66bAk-Dhqs_6wIMyBFFzlneV4Shp7La7_J7tGbHYboyo_9X_NJdte3K7KTnQCTh7F-VelECXrSEV6Kpty8BFgymRH0fApKplFUFS6PsvRgYGWYP3OZpEwks-qRu2BWH9mwKq49dXCCJhZzJ1pMBfJi2tQrxaY55VqNklR-lhNzxi6bmASsV4uIvhoiClg2qxvDPAE3U5i1mcV4DVX8UyZAu8574MW1S6HT7SHX7M6gRof_dhNSnAljCy7gMoeKwC0SPIqlrPmtf-xiz62wmlPzNh8Rz1VPEe9hBlwMTa8QPIRozkuvViFeqxiqozxvFNCrLypNBmHtcyjmJUtb7XnQw6oX0FGOjxgbFoCuCy_d2dFDRPfewooV-lsHIVO-oOfGn9PBIz7KpCPqG2
+235,The Movement Studio @Roamwork,Pilates Studios,083 463 0109,info@roamwork.co.za,"50 Harrington St, District Six, Cape Town, 7925, South Africa",https://maps.google.com/?cid=11362979163970588613,ChIJsd_ulrZnzB0Rxc-hklhpsZ0,places_api,new,,,,,Thu Aug 13 2026 10:35:43 GMT+0200 (South Africa Standard Time),https://roam.work/the-movement-studio/,,poor_website,,,,,0,,,,,,,AWCwydiQBLF-Ms4722bRXL0UKyvgPsArsIr3lG9YZ1_aLy6quPD3-ALFa-A2hrZWCMVCnxTbUYxhkrZn7yf2XJ5tiiHoK4Fu-FJ97kyZG6-q-tXbBZfMm5tKYCHg0S6cOjkyhEVqKEg1RhM0HRv5dlIHHBVTHk7z48MGLCJHhSPeGFF4N_OEnBl_FiShGgJaocEgYSRJW_jpYv9gH1YFqSuHhs_RRl7G3U3_VjlTve4RR56UdgGX89jVwjbvYRkKmBdufyakrzr54c6oJMXRoUEZjL9XAzrf8_RezsHGfx-ckebuag2K8FASfKzSFqQ1o31thGGh4bQ0FO2LmWNDDzfEqnmRplAqw9U1x3v_Yz_JDwbDu-1X_9maP3YXd6gnf4llZ22mfAaA2errDcOyZN2hyTCgXxUSQ1ba7BkTrJqoszkHic7PhesVZ6ZQXxEyqD05
+236,Die Brotstube,bakeries ,012 803 2883,,"Corner of Rossouw St &, Natalie Ave, Murrayfield, Pretoria, 0184, South Africa",https://maps.google.com/?cid=17879433851441932408,ChIJg88WFdRflR4ReGhKzFuCIPg,places_api,new,,,"Returns HTTP 530 -- the site is broken, not merely dated.",,Fri Aug 14 2026 07:43:42 GMT+0200 (South Africa Standard Time),https://www.eatout.co.za/venue/die-brotstube/,,poor_website,it's returning an error (HTTP 530) instead of loading,,,,0,,,,,,,AWCwydj8s4VAItVMi5sGUkuxJmU-NQQLyRBYNlQuoXVwF4zcd7WdVArvrvIMf8dM3XpH-J6xm3rdIFaDZekHCqHKDEfTnEUZHdmXaWeeZYfKrAsEZypTORX4LzbsfNgkQo4IIKNNfZgCrhg-d_yiCkhYc0P-VH3TItm4ZO_2oU9Bc7BZrJN44sql-fWB6H9aEotBAMLMOoKAMr41pqxFVDH8E9xb1nzRK2Ss4-avQPDzUujawXcnfB5NMOenNx0hMCgCBtoBblnBUXkBtFQtY0fTZ_Ijn0BCocgsBUd4cTMzOG5-3ByfRyhqUM33ZcLJpOMYbR4jdxIQ31wqS1F6Dm_FN57Yg6yDMDxxdG4oRpynjIFAxA3NSFAMvvcf19e_Hmu-ueJX-X7asMrUaQz8xzIGbAhDFQ_mww1yKX7-A4-1rLyvRY_d
+237,Welcome Chair Coffee Shop,coffee shops ,071 655 2612,,"Musgrave, Durban, 4001, South Africa",https://maps.google.com/?cid=15894475846509877207,ChIJl4C4zPyp9x4R11c_4pGFlNw,places_api,new,,,,,Fri Aug 14 2026 09:05:54 GMT+0200 (South Africa Standard Time),,,no_website,,,,,0,,,,,,,AWCwydhzFA6W0q8lbLicQRppkB-0OgyWnvj8QHN2HATrTicN24as31behutD_KdDINMpPSie3vyMCOJ2txllAcJ-QIfOyYiMZTNhFFyY3p4Yb5J6jAH5kv4ogaPK4rAlhRx75GmjCfLJ0YjIdu_W0fcQBWSZ9fzFpBr9AXyz1Inqwmo7ZJHcX4YUc6h7KQpRFoV5DOXGEn4c21okE80MKV53W5_whD5E5O5WhbKBxqtMky_WNrCRJkYCqY19K8h432pmKEA1BDRWCOETCaExivs9RZP9c_2mPpvD3uq5RDgQL4I30KHiLxX0KAnLxDnz65m9vPtwBn6IO8HnTBQbIRcz5zevDifBglKir0NNZd0HQimtt4T4yX_fxtJGoXIcEAGfeJVIyby8YjjD5ZtFzumCxiGjks9mEfVorTouvk1uma6QT3kpPECTIZhQ-00sSL7Y

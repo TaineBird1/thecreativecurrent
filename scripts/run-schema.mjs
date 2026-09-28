@@ -1,9 +1,28 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import postgres from "postgres";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// Load .env.local when the variable is not already in the environment.
+// Without this, postgres() gets undefined and silently falls back to
+// localhost:5432 -- which fails with ECONNREFUSED and looks like Supabase
+// is down rather than like a missing environment variable.
+if (!process.env.POSTGRES_URL_NON_POOLING) {
+  const envPath = path.join(__dirname, "..", ".env.local");
+  if (existsSync(envPath)) {
+    for (const line of readFileSync(envPath, "utf8").split(/\r?\n/)) {
+      const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+      if (!m || process.env[m[1]]) continue;
+      process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
+    }
+  }
+}
+if (!process.env.POSTGRES_URL_NON_POOLING) {
+  console.error("POSTGRES_URL_NON_POOLING is not set, and .env.local did not supply it.");
+  process.exit(1);
+}
+
 const sql = postgres(process.env.POSTGRES_URL_NON_POOLING, { prepare: false });
 
 const schema = readFileSync(path.join(__dirname, "..", "sql", "schema.sql"), "utf8");

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "../../lib/supabaseClient";
 import { StatusBadge } from "../../components/StatusBadge";
+import { NicheMetrics } from "./NicheMetrics";
 import { IconChevronDown, IconThumbsDown, IconThumbsUp } from "./icons";
 import { FOLLOW_UP_AFTER_DAYS, prospectStatusTone, type Prospect, type ProspectDraftApiResponse, type ProspectSendApiResponse } from "../../lib/prospects";
 
@@ -157,6 +158,7 @@ export function ProspectCard({ prospect, onChange }: { prospect: Prospect; onCha
           <p className="mt-0.5 truncate text-xs text-muted-foreground">
             {prospect.category || "—"} {prospect.address ? `· ${prospect.address}` : ""}
           </p>
+          <NicheMetrics prospect={prospect} />
         </div>
       </div>
 

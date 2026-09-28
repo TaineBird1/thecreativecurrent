@@ -1,0 +1,464 @@
+[
+ {
+  "business_name": "Fairway Guest House",
+  "area": "Durban North",
+  "rooms": 14,
+  "sleeps": 30,
+  "nightly_rate": 2100
+ },
+ {
+  "business_name": "La Perle",
+  "area": "Ballito",
+  "rooms": 14,
+  "sleeps": 28,
+  "nightly_rate": 1976
+ },
+ {
+  "business_name": "Goble Palms Guest House",
+  "area": "Morningside",
+  "rooms": 17,
+  "sleeps": 34,
+  "nightly_rate": 1615
+ },
+ {
+  "business_name": "Sandals Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 9,
+  "sleeps": 18,
+  "nightly_rate": 3000
+ },
+ {
+  "business_name": "Five Burnham Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 8,
+  "sleeps": 18,
+  "nightly_rate": 2980
+ },
+ {
+  "business_name": "Kangelani Lodge",
+  "area": "Assagay",
+  "rooms": 12,
+  "sleeps": 32,
+  "nightly_rate": 1840
+ },
+ {
+  "business_name": "Bentley on the Beach",
+  "area": "Glenashley",
+  "rooms": 8,
+  "sleeps": 18,
+  "nightly_rate": 2580
+ },
+ {
+  "business_name": "The St. James On Venice",
+  "area": "Morningside",
+  "rooms": 15,
+  "sleeps": 30,
+  "nightly_rate": 1330
+ },
+ {
+  "business_name": "Westville B&B and Conference Centre",
+  "area": "Westville",
+  "rooms": 12,
+  "sleeps": 29,
+  "nightly_rate": 1590
+ },
+ {
+  "business_name": "Ocean Vista Boutique Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 7,
+  "sleeps": 14,
+  "nightly_rate": 2650
+ },
+ {
+  "business_name": "Caza Beach Guest House",
+  "area": "La Lucia",
+  "rooms": 7,
+  "sleeps": 24,
+  "nightly_rate": 2530
+ },
+ {
+  "business_name": "Alante Lodge",
+  "area": "Amanzimtoti",
+  "rooms": 14,
+  "sleeps": 32,
+  "nightly_rate": 1250
+ },
+ {
+  "business_name": "Burnham House B&B",
+  "area": "Umhlanga",
+  "rooms": 6,
+  "sleeps": 19,
+  "nightly_rate": 2800
+ },
+ {
+  "business_name": "Beachwood Boutique Hotel",
+  "area": "Ballito",
+  "rooms": 8,
+  "sleeps": 18,
+  "nightly_rate": 2019
+ },
+ {
+  "business_name": "Warrens Guest House",
+  "area": "Hillcrest",
+  "rooms": 9,
+  "sleeps": 24,
+  "nightly_rate": 1780
+ },
+ {
+  "business_name": "Forest Manor Guesthouse",
+  "area": "Umhlanga Rocks",
+  "rooms": 7,
+  "sleeps": 16,
+  "nightly_rate": 2245
+ },
+ {
+  "business_name": "Sica's the Loft",
+  "area": "Berea",
+  "rooms": 10,
+  "sleeps": 20,
+  "nightly_rate": 1500
+ },
+ {
+  "business_name": "Le Bezz Guesthouse",
+  "area": "Ballito",
+  "rooms": 12,
+  "sleeps": 24,
+  "nightly_rate": 1235
+ },
+ {
+  "business_name": "African Sands B&B",
+  "area": "Amanzimtoti",
+  "rooms": 11,
+  "sleeps": 25,
+  "nightly_rate": 1320
+ },
+ {
+  "business_name": "Silver Oaks Boutique Hotel",
+  "area": "Morningside",
+  "rooms": 11,
+  "sleeps": 21,
+  "nightly_rate": 1311
+ },
+ {
+  "business_name": "uShaka Manor Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 8,
+  "sleeps": 19,
+  "nightly_rate": 1800
+ },
+ {
+  "business_name": "Centre Court B&B",
+  "area": "Durban North",
+  "rooms": 9,
+  "sleeps": 22,
+  "nightly_rate": 1500
+ },
+ {
+  "business_name": "Kings Guest House",
+  "area": "Westville",
+  "rooms": 7,
+  "sleeps": 14,
+  "nightly_rate": 1900
+ },
+ {
+  "business_name": "The Concierge Boutique Bungalows",
+  "area": "Greyville",
+  "rooms": 12,
+  "sleeps": 24,
+  "nightly_rate": 1100
+ },
+ {
+  "business_name": "Valley Villa",
+  "area": "Ballito",
+  "rooms": 7,
+  "sleeps": 17,
+  "nightly_rate": 1881
+ },
+ {
+  "business_name": "Addis Bed and Breakfast",
+  "area": "Umhlanga Rocks",
+  "rooms": 10,
+  "sleeps": 24,
+  "nightly_rate": 1300
+ },
+ {
+  "business_name": "Dolphin Point B&B",
+  "area": "Amanzimtoti",
+  "rooms": 10,
+  "sleeps": 28,
+  "nightly_rate": 1300
+ },
+ {
+  "business_name": "Flamingo Lodge",
+  "area": "Umhlanga Rocks",
+  "rooms": 8,
+  "sleeps": 25,
+  "nightly_rate": 1600
+ },
+ {
+  "business_name": "La Loggia Bed & Breakfast",
+  "area": "Umhlanga Rocks",
+  "rooms": 8,
+  "sleeps": 25,
+  "nightly_rate": 1600
+ },
+ {
+  "business_name": "Zimbali View Eco Guesthouse",
+  "area": "Ballito",
+  "rooms": 7,
+  "sleeps": 14,
+  "nightly_rate": 1767
+ },
+ {
+  "business_name": "Sica's Musgrave",
+  "area": "Musgrave",
+  "rooms": 10,
+  "sleeps": 20,
+  "nightly_rate": 1200
+ },
+ {
+  "business_name": "Holland House",
+  "area": "Berea",
+  "rooms": 10,
+  "sleeps": 27,
+  "nightly_rate": 1188
+ },
+ {
+  "business_name": "African Oyster",
+  "area": "Umhlanga Rocks",
+  "rooms": 9,
+  "sleeps": 20,
+  "nightly_rate": 1300
+ },
+ {
+  "business_name": "Nkosazana Guest House",
+  "area": "Glenmore",
+  "rooms": 8,
+  "sleeps": 17,
+  "nightly_rate": 1450
+ },
+ {
+  "business_name": "Jay and Bee Guest House",
+  "area": "Westville",
+  "rooms": 9,
+  "sleeps": 20,
+  "nightly_rate": 1288
+ },
+ {
+  "business_name": "Singatha Guesthouse",
+  "area": "Morningside",
+  "rooms": 10,
+  "sleeps": 20,
+  "nightly_rate": 1140
+ },
+ {
+  "business_name": "Beside Still Waters Boutique Hotel",
+  "area": "La Lucia",
+  "rooms": 10,
+  "sleeps": 30,
+  "nightly_rate": 1120
+ },
+ {
+  "business_name": "At Dom's B&B",
+  "area": "Ballito",
+  "rooms": 6,
+  "sleeps": 15,
+  "nightly_rate": 1834
+ },
+ {
+  "business_name": "Valley Lodge",
+  "area": "Hillcrest",
+  "rooms": 6,
+  "sleeps": 15,
+  "nightly_rate": 1790
+ },
+ {
+  "business_name": "Churchill House",
+  "area": "Gillitts",
+  "rooms": 7,
+  "sleeps": 25,
+  "nightly_rate": 1500
+ },
+ {
+  "business_name": "Roseland House",
+  "area": "Glenwood",
+  "rooms": 12,
+  "sleeps": 24,
+  "nightly_rate": 855
+ },
+ {
+  "business_name": "Sanchia Luxury Guesthouse",
+  "area": "Glenashley",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 1700
+ },
+ {
+  "business_name": "Balmoral Guest House",
+  "area": "Durban North",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 1700
+ },
+ {
+  "business_name": "Chartwell Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 7,
+  "sleeps": 20,
+  "nightly_rate": 1400
+ },
+ {
+  "business_name": "All Seasons Guesthouse",
+  "area": "Bluff",
+  "rooms": 6,
+  "sleeps": 14,
+  "nightly_rate": 1615
+ },
+ {
+  "business_name": "Ezulwini Guesthouse",
+  "area": "Ballito",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 1600
+ },
+ {
+  "business_name": "Mackaya Bella Guest House",
+  "area": "Glenwood",
+  "rooms": 7,
+  "sleeps": 14,
+  "nightly_rate": 1330
+ },
+ {
+  "business_name": "Crooked Tree Cottage",
+  "area": "Umhlanga Rocks",
+  "rooms": 7,
+  "sleeps": 19,
+  "nightly_rate": 1300
+ },
+ {
+  "business_name": "Brackens Guest House",
+  "area": "Hillcrest",
+  "rooms": 7,
+  "sleeps": 17,
+  "nightly_rate": 1300
+ },
+ {
+  "business_name": "Boma Lodge",
+  "area": "Durban North",
+  "rooms": 10,
+  "sleeps": 20,
+  "nightly_rate": 900
+ },
+ {
+  "business_name": "Beach Retreat Guest House",
+  "area": "Amanzimtoti",
+  "rooms": 9,
+  "sleeps": 20,
+  "nightly_rate": 950
+ },
+ {
+  "business_name": "The Tides Inn",
+  "area": "Bluff",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 1416
+ },
+ {
+  "business_name": "Ridgeview Lodge",
+  "area": "Berea",
+  "rooms": 8,
+  "sleeps": 18,
+  "nightly_rate": 1000
+ },
+ {
+  "business_name": "Amazing Seaviews",
+  "area": "Amanzimtoti",
+  "rooms": 8,
+  "sleeps": 16,
+  "nightly_rate": 980
+ },
+ {
+  "business_name": "Anchor's Rest Guest House",
+  "area": "Umhlanga Rocks",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 1275
+ },
+ {
+  "business_name": "Madeline Grove B&B",
+  "area": "Morningside",
+  "rooms": 9,
+  "sleeps": 26,
+  "nightly_rate": 808
+ },
+ {
+  "business_name": "Queensburgh B&B and Self Catering",
+  "area": "Queensburgh",
+  "rooms": 6,
+  "sleeps": 19,
+  "nightly_rate": 1200
+ },
+ {
+  "business_name": "Whale's Tale",
+  "area": "Bluff",
+  "rooms": 7,
+  "sleeps": 22,
+  "nightly_rate": 1010
+ },
+ {
+  "business_name": "Coweys Corner",
+  "area": "Berea",
+  "rooms": 6,
+  "sleeps": 16,
+  "nightly_rate": 1140
+ },
+ {
+  "business_name": "Flintstones Guest House Durban",
+  "area": "Durban North",
+  "rooms": 7,
+  "sleeps": 24,
+  "nightly_rate": 966
+ },
+ {
+  "business_name": "Blue Waves Lodge",
+  "area": "Umhlanga",
+  "rooms": 8,
+  "sleeps": 18,
+  "nightly_rate": 795
+ },
+ {
+  "business_name": "Bali on the Ridge B&B",
+  "area": "Glenwood",
+  "rooms": 10,
+  "sleeps": 26,
+  "nightly_rate": 618
+ },
+ {
+  "business_name": "Buckleigh Guesthouse",
+  "area": "Durban North",
+  "rooms": 9,
+  "sleeps": 22,
+  "nightly_rate": 665
+ },
+ {
+  "business_name": "Acorn B&B",
+  "area": "Berea",
+  "rooms": 6,
+  "sleeps": 12,
+  "nightly_rate": 950
+ },
+ {
+  "business_name": "The View Umgeni Park",
+  "area": "Umgeni Park",
+  "rooms": 8,
+  "sleeps": 16,
+  "nightly_rate": 500
+ },
+ {
+  "business_name": "Kingston Place Guesthouse",
+  "area": "Umhlanga Rocks",
+  "rooms": 8,
+  "sleeps": 21,
+  "nightly_rate": null
+ }
+]

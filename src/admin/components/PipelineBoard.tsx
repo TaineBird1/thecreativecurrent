@@ -3,6 +3,8 @@ import { supabase } from "../../lib/supabaseClient";
 import { ProspectCard } from "./ProspectCard";
 import { IconSearch, IconThumbsUp } from "./icons";
 import type { Prospect, ProspectStatus } from "../../lib/prospects";
+import { nicheKeys, NICHES } from "../../lib/niches";
+import { economicsFor } from "./NicheMetrics";
 
 // Call-queue statuses (new-with-no-draft, no_answer, callback) live in the
 // separate Call List page (AdminOutreachCalls.tsx) -- this board mirrors the
@@ -45,6 +47,8 @@ const DROPPABLE_STATUSES = new Set<ProspectStatus>(["new", "drafted", "approved"
 export function PipelineBoard({ prospects, onChange }: { prospects: Prospect[]; onChange: () => void }) {
   const [query, setQuery] = useState("");
   const [onlyInterested, setOnlyInterested] = useState(false);
+  const [byCommission, setByCommission] = useState(false);
+  const [nicheFilter, setNicheFilter] = useState<string>("all");
   const [dragOverStatus, setDragOverStatus] = useState<ProspectStatus | null>(null);
 
   async function handleDrop(status: ProspectStatus, e: DragEvent) {
@@ -60,12 +64,25 @@ export function PipelineBoard({ prospects, onChange }: { prospects: Prospect[]; 
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return prospects.filter((p) => {
+    const rows = prospects.filter((p) => {
+      if (nicheFilter !== "all" && p.niche !== nicheFilter) return false;
       if (onlyInterested && p.interested !== true) return false;
       if (q && !p.business_name.toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [prospects, query, onlyInterested]);
+    if (!byCommission) return rows;
+    // Biggest monthly value first, whatever shape that value takes for the
+    // niche. Anything not yet scoreable sorts last rather than as a zero --
+    // unqualified is not the same as worthless.
+    return [...rows].sort((a, b) => {
+      const ea = economicsFor(a);
+      const eb = economicsFor(b);
+      if (!ea && !eb) return 0;
+      if (!ea) return 1;
+      if (!eb) return -1;
+      return eb.monthlyValue - ea.monthlyValue;
+    });
+  }, [prospects, query, onlyInterested, byCommission, nicheFilter]);
 
   const isFiltering = query.trim() !== "" || onlyInterested;
 
@@ -81,6 +98,19 @@ export function PipelineBoard({ prospects, onChange }: { prospects: Prospect[]; 
             className="h-9 w-full rounded-lg border border-border bg-background pl-9 pr-3 text-sm text-foreground outline-none focus:border-primary"
           />
         </div>
+        <select
+          value={nicheFilter}
+          onChange={(e) => setNicheFilter(e.target.value)}
+          title="Filter the board to one track"
+          className="h-9 rounded-lg border border-border bg-background px-2.5 text-xs font-medium text-foreground outline-none focus:border-primary"
+        >
+          <option value="all">All niches</option>
+          {nicheKeys.map((k) => (
+            <option key={k} value={k}>
+              {NICHES[k].chip}
+            </option>
+          ))}
+        </select>
         <button
           type="button"
           onClick={() => setOnlyInterested((v) => !v)}
@@ -93,6 +123,19 @@ export function PipelineBoard({ prospects, onChange }: { prospects: Prospect[]; 
         >
           <IconThumbsUp className="h-3.5 w-3.5" />
           Interested only
+        </button>
+        <button
+          type="button"
+          onClick={() => setByCommission((v) => !v)}
+          aria-pressed={byCommission}
+          title="Sort each column by estimated monthly value, biggest first — whatever that means for the niche"
+          className={`flex h-9 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium transition-colors ${
+            byCommission
+              ? "border-primary/40 bg-primary/10 text-primary"
+              : "border-border text-muted-foreground hover:border-primary/40 hover:text-primary"
+          }`}
+        >
+          Sort by value
         </button>
         {isFiltering && (
           <span className="text-xs text-muted-foreground">

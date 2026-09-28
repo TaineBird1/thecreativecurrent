@@ -419,3 +419,81 @@ DROP POLICY IF EXISTS invoices_select ON invoices;
 CREATE POLICY invoices_select ON invoices FOR SELECT USING (is_admin());
 DROP POLICY IF EXISTS invoices_update ON invoices;
 CREATE POLICY invoices_update ON invoices FOR UPDATE USING (is_admin());
+
+-- Guest house niche: the three qualification inputs, stored. Everything else
+-- the pipeline shows about a property's worth -- commission pool, care plan
+-- tier, saving, value ratio, grade -- is DERIVED from these in
+-- src/lib/guesthouse.ts rather than stored, so an assumption changes in one
+-- place and every card, sort and report moves with it. Storing the derived
+-- figures would let a stale commission number outlive the rate it came from.
+--
+-- All nullable: prospects discovered through the Places API cannot have them
+-- (Google returns phone, address, website and price level, never room counts),
+-- and non-accommodation rows never will.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS rooms INTEGER;
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS sleeps INTEGER;
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS nightly_rate NUMERIC(10,2);
+
+-- A room count is either verified from the property's own listing or absent.
+-- A guessed one produces a confident, wrong commission estimate, which is
+-- worse than a blank card.
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_rooms_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_rooms_check
+  CHECK (rooms IS NULL OR rooms > 0);
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_nightly_rate_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_nightly_rate_check
+  CHECK (nightly_rate IS NULL OR nightly_rate > 0);
+
+-- The two figures that decide whether a guest house prospect is real. Both
+-- come from the OWNER, not from us -- the model in src/lib/guesthouse.ts
+-- falls back to conservative assumptions when they are null, and uses these
+-- the moment they are filled in. Stored as fractions (0.42 = 42%).
+--
+-- Added after the original model was checked against Stats SA P6410, which
+-- measures guest-house occupancy at 22-24% against the 50% first assumed.
+-- The fix is not a better guess; it is asking.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS occupancy NUMERIC(4,3);
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS ota_share NUMERIC(4,3);
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_occupancy_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_occupancy_check
+  CHECK (occupancy IS NULL OR (occupancy > 0 AND occupancy <= 1));
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_ota_share_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_ota_share_check
+  CHECK (ota_share IS NULL OR (ota_share > 0 AND ota_share <= 1));
+
+-- Multi-niche. The business is no longer guest-house-only: it runs four tracks
+-- (guest_house, borehole, solar_ci, agency_partner) and each one leaks money in
+-- a different shape, so each needs different inputs. See src/lib/niches.ts --
+-- that file is the authority on what each niche means and how it is priced.
+--
+-- Defaults to 'guest_house' so every existing row stays correct without a
+-- backfill; the 66 Durban properties already loaded ARE guest houses.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS niche TEXT NOT NULL DEFAULT 'guest_house';
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_niche_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_niche_check
+  CHECK (niche IN ('guest_house','borehole','solar_ci','agency_partner'));
+
+-- Trade niches (borehole, solar): what one job is worth and how often they land.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS job_value NUMERIC(12,2);
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS jobs_per_month NUMERIC(6,2);
+
+-- Lead-buying niches (solar C&I): what they already pay per lead, and how many.
+-- This is the number the whole pitch is priced against, so it comes from THEM.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS cost_per_lead NUMERIC(10,2);
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS leads_per_month NUMERIC(6,2);
+
+-- Agency partners: their retail price per site and how much work they can feed.
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS their_retail_price NUMERIC(12,2);
+ALTER TABLE prospects ADD COLUMN IF NOT EXISTS builds_per_month NUMERIC(6,2);
+
+ALTER TABLE prospects DROP CONSTRAINT IF EXISTS prospects_positive_numbers_check;
+ALTER TABLE prospects ADD CONSTRAINT prospects_positive_numbers_check CHECK (
+  (job_value          IS NULL OR job_value          > 0) AND
+  (jobs_per_month     IS NULL OR jobs_per_month     > 0) AND
+  (cost_per_lead      IS NULL OR cost_per_lead      > 0) AND
+  (leads_per_month    IS NULL OR leads_per_month    > 0) AND
+  (their_retail_price IS NULL OR their_retail_price > 0) AND
+  (builds_per_month   IS NULL OR builds_per_month   > 0)
+);
+
+CREATE INDEX IF NOT EXISTS prospects_niche_idx ON prospects (niche);
