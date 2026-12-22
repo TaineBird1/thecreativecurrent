@@ -14,7 +14,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
         numeral: "II.",
         question: "Do you provide ongoing website management?",
         answer:
-          "Yes. We offer comprehensive maintenance packages that include security monitoring, performance optimization, regular content updates, and technical support to ensure your digital presence remains current and effective.",
+          "Yes. Monthly care plans cover updates, security monitoring, uptime checks, and backups, with Growth Care and Partner Retainer adding priority edits, reporting, and ongoing development. We keep your digital presence current and effective after launch.",
       },
       {
         numeral: "III.",
@@ -71,13 +71,13 @@ const categories: { title: string; items: AccordionItem[] }[] = [
         numeral: "IX.",
         question: "How is pricing structured?",
         answer:
-          "We provide transparent, fixed-fee proposals based on the scope of your project. After an initial consultation, we outline all deliverables, timelines, and costs so there are no surprises. We believe in clear value for every investment.",
+          "Website packages start from R12,500 once-off for Basic, R28,000 for Advanced, and R55,000 for Premium. After an initial consultation, we confirm a fixed-fee proposal based on scope, with deliverables, timelines, and costs outlined so there are no surprises.",
       },
       {
         numeral: "X.",
         question: "Do you offer payment plans?",
         answer:
-          "For larger projects, we offer a milestone-based payment schedule. This typically includes an initial deposit to secure your spot, followed by payments at key delivery stages. We are happy to discuss flexible arrangements for long-term partnerships.",
+          "Project fees follow 50/25/25 milestone payments: a 50% deposit to kick off, 25% at staging sign-off, and 25% before launch. International projects are quoted in local currency on consultation.",
       },
       {
         numeral: "XI.",
