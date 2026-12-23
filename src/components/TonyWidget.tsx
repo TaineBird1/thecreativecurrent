@@ -10,7 +10,7 @@ const quickReplies: { label: string; response: string }[] = [
   {
     label: "Pricing",
     response:
-      "Every project is quoted individually based on scope. Head to the Pricing page and hit Contact Now on the package that fits, and we'll get you a tailored quote.",
+      "Website packages start from R12,500 once-off, with monthly care from R950. Head to the Pricing page to compare packages and retainers, then Contact Now for a tailored quote.",
   },
   {
     label: "Time Frames",

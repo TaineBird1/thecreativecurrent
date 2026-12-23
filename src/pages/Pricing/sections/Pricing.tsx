@@ -2,18 +2,20 @@ const tiers = [
   {
     name: "Basic",
     audience: "For new ventures",
+    price: "R12,500",
     features: [
       "Get your website up and running",
       "Basic SEO optimization",
       "Contact form integration",
       "Mobile-first design",
-      "One month of support",
+      "90 days of post-launch support",
     ],
     featured: false,
   },
   {
     name: "Advanced",
     audience: "For scaling brands",
+    price: "R28,000",
     features: [
       "Full website development",
       "Custom Landing Page",
@@ -28,6 +30,7 @@ const tiers = [
   {
     name: "Premium",
     audience: "For established brands",
+    price: "R55,000",
     features: [
       "Bespoke web architecture",
       "Unlimited page templates",
@@ -71,6 +74,17 @@ export function Pricing() {
                 </p>
               </div>
               <div className="mt-8">
+                <p className="font-sans text-[0.7rem] uppercase tracking-[0.2em] text-muted-foreground">
+                  Starting from
+                </p>
+                <p className="mt-2 font-sans text-4xl font-bold italic tracking-tight text-foreground md:text-5xl">
+                  {tier.price}
+                </p>
+                <p className="mt-2 font-sans text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                  Once-off
+                </p>
+              </div>
+              <div className="mt-8">
                 <a
                   href="#pricing-get-in-touch"
                   className={`flex h-14 w-full items-center justify-center rounded-lg px-6 font-sans text-sm font-semibold uppercase tracking-[0.2em] transition-colors ${
@@ -107,6 +121,17 @@ export function Pricing() {
       <p className="mx-auto mt-20 max-w-2xl text-center font-sans text-base italic text-muted-foreground md:mt-24 md:text-lg">
         All packages include a complimentary strategy session to align with your business goals.
       </p>
+
+      <div className="mx-auto mt-12 max-w-3xl rounded-lg border border-border/40 bg-card px-6 py-8 text-center md:mt-16 md:px-10">
+        <p className="font-mono text-xs uppercase tracking-[0.25em] text-primary">— Payment Terms</p>
+        <p className="mt-4 font-sans text-base leading-relaxed text-foreground md:text-lg">
+          Project fees follow 50/25/25 milestone payments: 50% deposit to kick off, 25% at staging
+          sign-off, and 25% before launch.
+        </p>
+        <p className="mt-3 font-sans text-sm leading-relaxed text-muted-foreground md:text-base">
+          International projects are quoted in local currency on consultation.
+        </p>
+      </div>
     </section>
   );
 }
