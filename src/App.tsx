@@ -48,11 +48,6 @@ const AdminActivity = lazy(() => import("./admin/AdminActivity").then((m) => ({ 
 const AdminInvoicing = lazy(() => import("./admin/AdminInvoicing").then((m) => ({ default: m.AdminInvoicing })));
 const AdminStaff = lazy(() => import("./admin/AdminStaff").then((m) => ({ default: m.AdminStaff })));
 const Invoice = lazy(() => import("./pages/Invoice/Invoice").then((m) => ({ default: m.Invoice })));
-const SandtonAestheticStudio = lazy(() =>
-  import("./pages/Demo/SandtonAestheticStudio/SandtonAestheticStudio").then((m) => ({
-    default: m.SandtonAestheticStudio,
-  }))
-);
 
 function MarketingSite() {
   return (
@@ -107,8 +102,6 @@ function App() {
               An invoice is a document a customer opens from an email link, not a
               page inside either app shell. */}
           <Route path="/invoice/:id" element={<Invoice />} />
-          {/* Unlisted client concept preview -- no marketing Header/Footer, noindex. */}
-          <Route path="/demo/sandton-aesthetic-studio" element={<SandtonAestheticStudio />} />
           <Route path="/*" element={<MarketingSite />} />
         </Routes>
       </Suspense>
