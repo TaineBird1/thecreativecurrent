@@ -72,9 +72,9 @@ function MarketingSite() {
   );
 }
 
-function App() {
+export function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <Ga4RouteTracker />
       <PostHogRouteTracker />
@@ -109,6 +109,14 @@ function App() {
           <Route path="/*" element={<MarketingSite />} />
         </Routes>
       </Suspense>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppRoutes />
     </BrowserRouter>
   );
 }
