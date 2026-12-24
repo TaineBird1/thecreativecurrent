@@ -5,13 +5,10 @@ import { Current } from "./sections/Current";
 import { Contact } from "./sections/Contact";
 import { Calendarbooking } from "./sections/Calendarbooking";
 import { useSEO } from "../../lib/seo";
+import { PAGE_SEO } from "../../lib/seoMeta";
 
 export function Home() {
-  useSEO({
-    title: "The Creative Current — Web Design & Management, Durban",
-    description:
-      "The Creative Current builds and manages websites for Durban businesses — web design, hosting, and ongoing support so you never have to think about your website again.",
-  });
+  useSEO(PAGE_SEO["/"]);
 
   return (
     <>

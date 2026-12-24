@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { canonicalUrl, type PageSeo } from "./seoMeta";
 
 function setMetaTag(attr: "name" | "property", key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
@@ -20,20 +21,21 @@ function setCanonical(href: string) {
   el.setAttribute("href", href);
 }
 
-type SEOOptions = {
-  title: string;
-  description: string;
-  noindex?: boolean;
-};
+function applySEO({ title, description, noindex = false }: PageSeo, pathname: string) {
+  const canonical = canonicalUrl(pathname);
+  document.title = title;
+  setMetaTag("name", "description", description);
+  setMetaTag("name", "robots", noindex ? "noindex, nofollow" : "index, follow");
+  setMetaTag("property", "og:title", title);
+  setMetaTag("property", "og:description", description);
+  setMetaTag("property", "og:url", canonical);
+  setMetaTag("name", "twitter:title", title);
+  setMetaTag("name", "twitter:description", description);
+  setCanonical(canonical);
+}
 
-export function useSEO({ title, description, noindex = false }: SEOOptions) {
+export function useSEO({ title, description, noindex = false }: PageSeo) {
   useEffect(() => {
-    document.title = title;
-    setMetaTag("name", "description", description);
-    setMetaTag("name", "robots", noindex ? "noindex, nofollow" : "index, follow");
-    setMetaTag("property", "og:title", title);
-    setMetaTag("property", "og:description", description);
-    setMetaTag("property", "og:url", window.location.href);
-    setCanonical(`${window.location.origin}${window.location.pathname}`);
+    applySEO({ title, description, noindex }, window.location.pathname);
   }, [title, description, noindex]);
 }

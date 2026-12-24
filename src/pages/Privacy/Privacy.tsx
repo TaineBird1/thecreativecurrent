@@ -1,12 +1,10 @@
 import { LegalLayout, LegalSection } from "../../components/LegalLayout";
 import { siteInfo } from "../../data/nav";
 import { useSEO } from "../../lib/seo";
+import { PAGE_SEO } from "../../lib/seoMeta";
 
 export function Privacy() {
-  useSEO({
-    title: "Privacy Policy | The Creative Current",
-    description: "How The Creative Current collects, uses, and protects your personal information, in line with POPIA.",
-  });
+  useSEO(PAGE_SEO["/privacy"]);
 
   return (
     <LegalLayout
