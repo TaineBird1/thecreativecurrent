@@ -11,6 +11,7 @@ import { Privacy } from "./pages/Privacy/Privacy";
 import { Terms } from "./pages/Terms/Terms";
 import { NotFound } from "./pages/NotFound/NotFound";
 import { ScrollToTop } from "./components/ScrollToTop";
+import { Ga4RouteTracker } from "./components/Ga4RouteTracker";
 
 const AuthLayout = lazy(() => import("./AuthApp"));
 const PortalLogin = lazy(() => import("./portal/PortalLogin").then((m) => ({ default: m.PortalLogin })));
@@ -74,6 +75,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <Ga4RouteTracker />
       <Suspense fallback={null}>
         <Routes>
           <Route element={<AuthLayout />}>
