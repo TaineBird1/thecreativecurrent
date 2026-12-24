@@ -1,5 +1,6 @@
 import posthog from "posthog-js";
 import type { CaptureResult, Properties } from "posthog-js";
+import { shouldEnableProductionAnalytics } from "./productionAnalytics";
 
 const POSTHOG_KEY = import.meta.env.VITE_POSTHOG_KEY;
 const POSTHOG_HOST = import.meta.env.VITE_POSTHOG_HOST;
@@ -75,10 +76,12 @@ export function sanitizedPageUrl(): string {
 
 /**
  * Start PostHog when both Vite env vars are present. Missing config is a
- * no-op so local builds without the key still succeed.
+ * no-op so local builds without the key still succeed. Also skipped off
+ * the live production hostnames and in automated browsers.
  */
 export function initPostHog(): void {
   if (initialized) return;
+  if (!shouldEnableProductionAnalytics()) return;
   if (!POSTHOG_KEY || !POSTHOG_HOST) return;
 
   posthog.init(POSTHOG_KEY, {
