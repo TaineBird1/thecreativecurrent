@@ -39,6 +39,21 @@
       rel="stylesheet"
     />
     <title>The Creative Current — Web Design & Management, Durban</title>
+    <!-- Google tag (gtag.js) — GA4. Measurement ID defaults to G-ZFKZE3V96V;
+         override at build time with VITE_GA_MEASUREMENT_ID. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=__GA_MEASUREMENT_ID__"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '__GA_MEASUREMENT_ID__', {
+        page_location: (function () {
+          var url = new URL(window.location.href);
+          url.searchParams.delete('t');
+          return url.toString();
+        })()
+      });
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
