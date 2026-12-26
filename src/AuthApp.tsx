@@ -1,5 +1,5 @@
 import { Outlet } from "react-router-dom";
-import { AuthProvider } from "./lib/auth";
+import { AuthProvider } from "./components/AuthProvider";
 
 export default function AuthLayout() {
   return (

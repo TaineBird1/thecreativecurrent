@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import { capturePostHogPageview } from "../lib/posthog";
 
 /**
- * PostHog's automatic pageview only covers the first load. This app is a
+ * PostHog's automatic pageviews are disabled. This app is a
  * client-side router, so send a $pageview when the path changes. Invoice
  * view tokens are stripped from `$current_url` so they never reach PostHog.
  */

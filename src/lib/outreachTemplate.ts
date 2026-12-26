@@ -54,7 +54,7 @@ Best,
 The Creative Current
 ${siteInfo.email}
 ${siteInfo.phone}
-https://thecreativecurrent.co.za`;
+https://www.thecreativecurrent.co.za/`;
 
   return { subject, body };
 }
@@ -123,7 +123,7 @@ Best,
 The Creative Current
 ${siteInfo.email}
 ${siteInfo.phone}
-https://thecreativecurrent.co.za`;
+https://www.thecreativecurrent.co.za/`;
 
   return { subject, body };
 }

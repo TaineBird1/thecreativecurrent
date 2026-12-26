@@ -1,4 +1,5 @@
 import { useInViewport } from "../../../hooks/useInViewport";
+import { websiteProjectTimeline } from "../../../data/siteCopy";
 import processDiscovery from "../../../assets/site/process-discovery.webp";
 import processVisualStrategy from "../../../assets/site/process-visual-strategy.webp";
 import processDevelopment from "../../../assets/site/process-development.webp";
@@ -13,7 +14,6 @@ const stages = [
     tagline: "Defining your digital goals",
     description:
       "We start by diving deep into your brand identity, target audience, and business objectives to ensure every line of code serves your growth.",
-    duration: "Avg. 1–2 weeks",
     image: processDiscovery,
     alt: "Strategic planning session for web development",
   },
@@ -23,7 +23,6 @@ const stages = [
     tagline: "Crafting the aesthetic",
     description:
       "Our designers translate your vision into high-fidelity wireframes and mood boards, establishing a unique visual language that resonates with your users.",
-    duration: "Avg. 2–3 weeks",
     image: processVisualStrategy,
     alt: "Modern web design mood board and UI concepts",
   },
@@ -33,7 +32,6 @@ const stages = [
     tagline: "Building the foundation",
     description:
       "We engineer robust, scalable websites using modern frameworks, ensuring lightning-fast performance and seamless responsiveness across all devices.",
-    duration: "Avg. 3–5 weeks",
     image: processDevelopment,
     alt: "Clean code editor and responsive web development",
   },
@@ -43,7 +41,6 @@ const stages = [
     tagline: "Refining the narrative",
     description:
       "We curate and optimize your digital assets, ensuring your messaging is clear, compelling, and perfectly aligned with your brand's voice.",
-    duration: "Avg. 4–6 weeks",
     image: processContent,
     alt: "Content management and digital asset optimization",
   },
@@ -53,7 +50,6 @@ const stages = [
     tagline: "Testing for perfection",
     description:
       "Before launch, we conduct rigorous testing to ensure every interaction is flawless, secure, and optimized for the best possible user experience.",
-    duration: "Avg. 2–4 weeks",
     image: processQa,
     alt: "Performance testing and quality assurance dashboard",
   },
@@ -63,7 +59,6 @@ const stages = [
     tagline: "Going live with impact",
     description:
       "We deploy your site and provide ongoing management, ensuring your digital presence remains current, secure, and ready to scale with your business.",
-    duration: "Avg. 1 week",
     image: processLaunch,
     alt: "Successful website launch and growth analytics",
   },
@@ -94,9 +89,6 @@ function Step({ stage, index }: { stage: (typeof stages)[number]; index: number 
             <img src={stage.image} alt={stage.alt} loading="lazy" className="aspect-[4/3] w-full object-cover" />
           </div>
           <p className="font-sans leading-relaxed text-muted-foreground">{stage.description}</p>
-          <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-muted-foreground">
-            <span>{stage.duration}</span>
-          </div>
         </div>
       </div>
 
@@ -162,6 +154,7 @@ export function Process() {
             <br />
             <span className="italic text-muted-foreground">to digital reality.</span>
           </h2>
+          <p className="mt-5 text-muted-foreground">{websiteProjectTimeline}</p>
         </div>
 
         <div className="relative">

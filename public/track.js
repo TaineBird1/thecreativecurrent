@@ -24,7 +24,7 @@
         localStorage.setItem(STORAGE_KEY, id);
       }
       return id;
-    } catch (e) {
+    } catch {
       return uuid();
     }
   }

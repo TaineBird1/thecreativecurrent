@@ -1,4 +1,5 @@
 import { Accordion, type AccordionItem } from "../../../components/Accordion";
+import { websiteProjectTimeline } from "../../../data/siteCopy";
 
 const categories: { title: string; items: AccordionItem[] }[] = [
   {
@@ -47,8 +48,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         numeral: "VI.",
         question: "How long does a typical project take?",
-        answer:
-          "A standard custom website project typically spans six to twelve weeks. This includes discovery, design, development, and quality assurance. We provide a detailed project roadmap at the start so you know exactly what to expect at every milestone.",
+        answer: `${websiteProjectTimeline} We provide a detailed project roadmap at the start so you know what to expect at each milestone.`,
       },
       {
         numeral: "VII.",

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { siteInfo } from "../data/nav";
+import { websiteProjectTimeline } from "../data/siteCopy";
 
 const quickReplies: { label: string; response: string }[] = [
   {
@@ -14,8 +15,7 @@ const quickReplies: { label: string; response: string }[] = [
   },
   {
     label: "Time Frames",
-    response:
-      "A standard project typically takes 6–12 weeks from discovery to launch, depending on scope.",
+    response: websiteProjectTimeline,
   },
   {
     label: "FAQs",

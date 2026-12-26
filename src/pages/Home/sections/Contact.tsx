@@ -1,12 +1,13 @@
 import { useState, type FormEvent } from "react";
 import { siteInfo } from "../../../data/nav";
+import { humanApprovedDrafts } from "../../../data/siteCopy";
 import { useLeadSubmit } from "../../../hooks/useLeadSubmit";
 
 const nextSteps = [
   {
     number: "01",
     title: "Human-led review",
-    description: "We don't use automated bots. Your project brief is reviewed by our lead designers.",
+    description: humanApprovedDrafts,
   },
   {
     number: "02",

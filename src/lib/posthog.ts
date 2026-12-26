@@ -106,3 +106,8 @@ export function capturePostHogPageview(pathname: string): void {
     $current_url: sanitizedPageUrl(),
   });
 }
+
+export function capturePostHogEvent(name: string, properties: Properties): void {
+  if (!initialized) return;
+  posthog.capture(name, properties);
+}

@@ -17,6 +17,14 @@ export const PAGE_SEO = {
     description:
       "Web design packages for Durban businesses from R12,500 once-off, plus monthly care from R950. Compare packages, retainers, and payment terms.",
   },
+  "/ai-teams/hospitality": {
+    title: "AI Teams for Hospitality | The Creative Current",
+    description: "Turnkey AI subscriptions for hospitality businesses. Qualify guest enquiries, prepare estimates and approve every email and WhatsApp draft.",
+  },
+  "/ai-teams/trades": {
+    title: "AI Teams for Trades | The Creative Current",
+    description: "Turnkey AI subscriptions for trades businesses. Qualify jobs, prepare quotes and approve every email and WhatsApp draft.",
+  },
   "/appointment-booking": {
     title: "Book a Consultation | The Creative Current",
     description:

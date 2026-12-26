@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useLeadSubmit } from "../../../hooks/useLeadSubmit";
 import { SubmissionSuccessConfirmation } from "./SubmissionSuccessConfirmation";
-import { InquiryCalendar, formatDateValue, parseDateValue } from "./InquiryCalendar";
+import { InquiryCalendar } from "./InquiryCalendar";
 import type { LeadSource } from "../../../lib/leads";
 
 const steps = ["Service", "Schedule", "Details", "Confirm"];
@@ -40,6 +40,17 @@ const services = [
       </>
     ),
   },
+  {
+    value: "AI Team Discovery Call",
+    title: "AI Team Discovery Call",
+    description: "Discuss an AI Team for your hospitality or trades business.",
+    icon: (
+      <>
+        <path d="M4 5h16v11H9l-5 4z" />
+        <path d="M8 9h8M8 12h5" />
+      </>
+    ),
+  },
 ];
 
 type FormState = {
@@ -66,6 +77,21 @@ const initialState: FormState = {
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_PATTERN = /^[0-9+\s()-]{7,20}$/;
+
+// Use local calendar dates to avoid shifts near midnight.
+function formatDateValue(date: Date): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function parseDateValue(value: string): Date | undefined {
+  if (!value) return undefined;
+  const [year, month, day] = value.split("-").map(Number);
+  if (!year || !month || !day) return undefined;
+  return new Date(year, month - 1, day);
+}
 
 export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
   const [step, setStep] = useState(0);
