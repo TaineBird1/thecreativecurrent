@@ -8,37 +8,39 @@ export type PageSeo = {
 
 export const PAGE_SEO = {
   "/": {
-    title: "The Creative Current — Web Design & Management, Durban",
+    title: "Websites & Managed AI Agents | The Creative Current",
     description:
-      "The Creative Current builds and manages websites for Durban businesses — web design, hosting, and ongoing support so you never have to think about your website again.",
+      "High-converting websites and Managed AI Agents, built as your dedicated AI Team. For businesses in South Africa, the UK and beyond. AI Teams from R4,500/mo.",
   },
   "/pricing": {
-    title: "Pricing — Web Design Packages | The Creative Current",
+    title: "Pricing: AI Teams & Websites | The Creative Current",
     description:
-      "Web design packages for Durban businesses from R12,500 once-off, plus monthly care from R950. Compare packages, retainers, and payment terms.",
+      "AI Teams from R4,500, £500 or $650 a month. Websites from R12,500 once-off, with care plans from R950/mo. Compare every package and its terms.",
   },
   "/ai-teams/hospitality": {
-    title: "AI Teams for Hospitality | The Creative Current",
-    description: "Turnkey AI subscriptions for hospitality businesses. Qualify guest enquiries, prepare estimates and approve every email and WhatsApp draft.",
+    title: "AI Agents for Hospitality | The Creative Current",
+    description:
+      "A managed AI Team for guest houses, lodges and travel operators. Qualify enquiries 24/7, prepare quotes and approve every email and WhatsApp before it sends.",
   },
   "/ai-teams/trades": {
-    title: "AI Teams for Trades | The Creative Current",
-    description: "Turnkey AI subscriptions for trades businesses. Qualify jobs, prepare quotes and approve every email and WhatsApp draft.",
+    title: "AI Agents for Trades & Solar | The Creative Current",
+    description:
+      "A managed AI Team for solar installers, plumbers, electricians and contractors. Qualify jobs 24/7, prepare quotes and approve every follow-up before it sends.",
   },
   "/appointment-booking": {
-    title: "Book a Consultation | The Creative Current",
+    title: "Book a 15-Min Discovery Call | The Creative Current",
     description:
-      "Book a free consultation with The Creative Current to discuss your website project. Durban-based web design and management.",
+      "Book a 15-minute discovery call about a website, a managed AI Team or both. We’ll recommend a package and tell you what it costs.",
   },
   "/contact": {
-    title: "Contact Us | The Creative Current",
+    title: "Contact | The Creative Current",
     description:
-      "Get in touch with The Creative Current for a new website, a redesign, or ongoing website management in Durban, KZN.",
+      "Book a call, submit a project brief or WhatsApp The Creative Current about a website, Managed AI Agents or ongoing care.",
   },
   "/about-us": {
-    title: "About Us | The Creative Current",
+    title: "About | The Creative Current",
     description:
-      "Meet The Creative Current — a Durban-based web design and management agency helping local businesses grow online.",
+      "A founder-led studio in Durban building websites and Managed AI Agents for businesses in South Africa, the UK and beyond.",
   },
   "/privacy": {
     title: "Privacy Policy | The Creative Current",
@@ -47,7 +49,7 @@ export const PAGE_SEO = {
   },
   "/terms": {
     title: "Terms of Service | The Creative Current",
-    description: "The terms governing your use of The Creative Current's website.",
+    description: "Terms for using The Creative Current's website, with a summary of website project and AI Team subscription terms.",
   },
 } as const satisfies Record<string, PageSeo>;
 

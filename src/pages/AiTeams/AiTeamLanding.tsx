@@ -1,122 +1,93 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
+import { AiTeamPricing } from "../../components/AiTeamPricing";
+import { ApprovalDemo } from "../../components/ApprovalDemo";
+import { BookCallLink, ProjectBriefLink } from "../../components/CtaLinks";
+import { CurrentRings } from "../../components/CurrentRings";
 import { LiveProofCards } from "../../components/LiveProofCards";
+import { WvcLogo } from "../../components/WvcLogo";
 import { siteInfo } from "../../data/nav";
-import { humanApprovedDrafts } from "../../data/siteCopy";
 import { useSEO } from "../../lib/seo";
 import { PAGE_SEO } from "../../lib/seoMeta";
+import { LegalBar } from "../../reusable_sections/Footer";
 import { trackAiTeamEvent } from "./analytics";
-import { aiTeamPages, aiTeamPlans, currencies, subscriptionTerms, type AiTeamMode, type Currency } from "./content";
+import { aiTeamPages, type AiTeamMode } from "./content";
 import { InstantEstimator } from "./InstantEstimator";
-
-const primaryButton = "inline-flex justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary";
 
 export function AiTeamLanding({ mode }: { mode: AiTeamMode }) {
   const page = aiTeamPages[mode];
-  const [currency, setCurrency] = useState<Currency>("ZAR");
   useSEO(PAGE_SEO[page.path]);
-
-  function changeCurrency(next: Currency) {
-    if (next === currency) return;
-    setCurrency(next);
-    trackAiTeamEvent(mode, { name: "ai_team_currency_toggle", currency: next });
-  }
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="mx-auto max-w-6xl px-6 py-6 sm:px-10">
-        <Link to="/" className="font-semibold tracking-tight hover:text-primary">{siteInfo.name}</Link>
+      <header className="px-6 sm:px-10">
+        <div className="mx-auto flex h-18 max-w-6xl items-center">
+          <Link to="/" className="flex items-center gap-3 rounded-full font-semibold hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+            <WvcLogo alt="" className="size-10 rounded-full" />
+            {siteInfo.name}
+          </Link>
+        </div>
       </header>
       <main>
-        <section className="border-y border-border bg-[radial-gradient(ellipse_at_top_left,#10282c,transparent_72%)]">
-          <div className="mx-auto max-w-6xl px-6 py-14 sm:px-10 sm:py-20">
-            <h1 className="max-w-4xl text-5xl font-semibold leading-none tracking-tight sm:text-7xl">{page.headline}</h1>
-            <p className="mt-5 max-w-2xl text-xl text-foreground">{page.introduction}</p>
-            <p className="mt-5 max-w-2xl text-muted-foreground">
-              We set up and run your all-inclusive AI Team. AI usage is included up to a monthly fair-use cap, with no API keys to set up or separate AI bills to pay.
-            </p>
-            <p className="mt-4 font-semibold text-primary">{humanApprovedDrafts}</p>
-            <p className="mt-2 max-w-2xl text-muted-foreground">
-              Your team approves every email and every one-click WhatsApp draft before sending. The WhatsApp link opens the approved message in wa.me for you to send.
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                to="/appointment-booking"
-                onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "hero" })}
-                className={primaryButton}
-              >
-                Book a discovery call
-              </Link>
-              <a href="#instant-estimator" className="inline-flex justify-center rounded-full border border-white/25 px-6 py-3 text-sm font-semibold hover:border-primary hover:text-primary">
-                Try the estimator
-              </a>
+        <section className="relative isolate overflow-hidden px-6 pt-12 pb-20 sm:px-10 md:pt-16 md:pb-28">
+          <CurrentRings />
+          <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
+            <div>
+              <h1 className="text-[2.5rem] leading-[1.04] font-semibold tracking-[-0.035em] text-balance sm:text-6xl">
+                {page.headline}
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed xl:max-w-[32rem] text-foreground/80">{page.introduction}</p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <BookCallLink
+                  placement="hero"
+                  onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "hero" })}
+                />
+                <ProjectBriefLink placement="hero" />
+              </div>
             </div>
+            <ApprovalDemo mode={mode} />
           </div>
         </section>
 
-        <div className="mx-auto max-w-6xl space-y-14 px-6 pt-14 sm:px-10 sm:pt-16">
-          <section aria-labelledby="ai-team-plans">
-            <div className="flex flex-wrap items-end justify-between gap-4">
-              <h2 id="ai-team-plans" className="text-3xl font-semibold tracking-tight sm:text-4xl">AI Team subscriptions</h2>
-              <div role="group" aria-label="Pricing currency" className="inline-flex gap-1 rounded-full border border-border bg-card p-1">
-                {currencies.map((option) => (
-                  <button
-                    key={option}
-                    type="button"
-                    aria-pressed={option === currency}
-                    onClick={() => changeCurrency(option)}
-                    className="rounded-full px-4 py-2 text-sm font-semibold hover:text-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
-                  >
-                    {option}
-                  </button>
-                ))}
-              </div>
-            </div>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              {aiTeamPlans.map(({ name, flagship, roles, prices }) => (
-                <article key={name} className={`rounded-2xl border bg-card p-6 sm:p-8 ${flagship ? "border-primary/60" : "border-border"}`}>
-                  <h3 className="text-2xl font-semibold">{name}</h3>
-                  <p className="mt-2 text-sm font-medium text-primary">{roles.length} roles{flagship && " · Flagship"}</p>
-                  <div aria-live="polite" className="mt-5">
-                    <p className="text-3xl font-semibold">{prices[currency].monthly}<span className="text-base font-normal text-muted-foreground">/mo</span></p>
-                    <p className="mt-1 text-sm text-muted-foreground">+ {prices[currency].setup} setup</p>
-                  </div>
-                  <ul className="mt-6 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground marker:text-primary">
-                    {roles.map((role) => <li key={role}>{role}</li>)}
-                  </ul>
-                </article>
-              ))}
-            </div>
-          </section>
-
-          <section aria-labelledby="ai-team-terms">
-            <h2 id="ai-team-terms" className="text-3xl font-semibold tracking-tight">Subscription terms</h2>
-            <dl className="mt-5 grid gap-4 sm:grid-cols-2">
-              {subscriptionTerms.map(({ title, detail }) => (
-                <div key={title} className="border-l-2 border-primary/60 pl-4">
-                  <dt className="font-semibold">{title}</dt>
-                  <dd className="mt-1 text-sm text-muted-foreground">{detail}</dd>
+        <section aria-labelledby="uses-title" className="bg-white px-6 py-16 text-black sm:px-10 md:py-24">
+          <div className="mx-auto max-w-6xl">
+            <h2 id="uses-title" className="text-4xl font-semibold tracking-tight sm:text-5xl">What it takes off your plate</h2>
+            <dl className="mt-10 grid gap-8 md:grid-cols-3">
+              {page.uses.map(({ title, detail }) => (
+                <div key={title} className="border-t-2 border-black pt-4">
+                  <dt className="text-xl font-semibold">{title}</dt>
+                  <dd className="mt-2 text-black/70">{detail}</dd>
                 </div>
               ))}
             </dl>
-          </section>
+          </div>
+        </section>
 
-          <InstantEstimator mode={mode} />
+        <div className="px-6 pt-20 sm:px-10 md:pt-28">
+          <div className="mx-auto max-w-6xl">
+            <InstantEstimator mode={mode} />
+          </div>
         </div>
 
+        <AiTeamPricing mode={mode} />
         <LiveProofCards />
 
-        <section className="border-t border-border bg-card px-6 py-12 text-center">
-          <h2 className="text-3xl font-semibold tracking-tight">Let’s talk about your workflow</h2>
-          <Link
-            to="/appointment-booking"
-            onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "footer" })}
-            className={`mt-5 ${primaryButton}`}
-          >
-            Book a discovery call
-          </Link>
+        <section aria-labelledby="landing-cta" className="border-t border-white/15 px-6 py-20 text-center sm:px-10">
+          <h2 id="landing-cta" className="mx-auto max-w-2xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+            Show us your last ten enquiries
+          </h2>
+          <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">
+            In 15 minutes we’ll tell you what an AI Team would have done with them.
+          </p>
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+            <BookCallLink
+              placement="footer"
+              onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "footer" })}
+            />
+            <ProjectBriefLink placement="footer" />
+          </div>
         </section>
       </main>
+      <footer className="px-6 sm:px-10"><LegalBar /></footer>
     </div>
   );
 }

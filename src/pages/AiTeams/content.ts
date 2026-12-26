@@ -2,14 +2,28 @@ export const aiTeamPages = {
   hospitality: {
     path: "/ai-teams/hospitality",
     label: "Hospitality",
-    headline: "An AI Team for hospitality",
-    introduction: "Qualify new enquiries around the clock, prepare booking estimates and keep guest follow-ups moving.",
+    headline: "Managed AI Agents for hospitality, built as your AI Team",
+    introduction:
+      "Guests enquire at 10pm and book with whoever answers first. Your AI Team qualifies every enquiry, prices the stay and has a reply ready for your approval.",
+    summary: "For guest houses, lodges, hotels and travel operators that lose bookings to slow replies.",
+    uses: [
+      { title: "Late-night enquiries", detail: "Dates, guest numbers and room needs are captured while your front desk is closed." },
+      { title: "Quotes and deposits", detail: "Room, nights and extras become a priced quote with the deposit amount worked out." },
+      { title: "Reviews and return stays", detail: "Past guests get a review request or a reason to come back, once you approve it." },
+    ],
   },
   trades: {
     path: "/ai-teams/trades",
-    label: "Trades",
-    headline: "An AI Team for trades",
-    introduction: "Qualify incoming jobs while you’re on site, prepare quotes and follow up with customers on your terms.",
+    label: "Trades & Solar",
+    headline: "Managed AI Agents for trades and solar, built as your AI Team",
+    introduction:
+      "You can’t quote from a roof. Your AI Team qualifies each job while you’re on site, prepares the quote and has the follow-up ready for your approval.",
+    summary: "For solar installers, plumbers, electricians and contractors who quote after hours.",
+    uses: [
+      { title: "Enquiries that land mid-job", detail: "Job type, location and urgency are captured, so you know which leads to ring first." },
+      { title: "Quotes that go out sooner", detail: "Labour, materials and call-out rates become a priced quote with a deposit request." },
+      { title: "Reviews and repeat work", detail: "Finished jobs prompt a review request, and past clients hear from you when a service is due." },
+    ],
   },
 } as const;
 
@@ -18,13 +32,23 @@ export type AiTeamMode = keyof typeof aiTeamPages;
 export const currencies = ["ZAR", "GBP", "USD"] as const;
 export type Currency = (typeof currencies)[number];
 
-const starterRoles = ["24/7 Lead Qualifier", "Human-Approved Follow-Up Drafter", "Friday Ops Digest"];
+export const zeroFee: Record<Currency, string> = { ZAR: "R0", GBP: "£0", USD: "$0" };
 
 export const aiTeamPlans = [
   {
     name: "Starter AI Team",
+    agentCount: 3,
     flagship: false,
-    roles: starterRoles,
+    summary: "Catch every lead and never forget a follow-up.",
+    includes: null,
+    agents: [
+      { name: "24/7 Lead Qualifier", detail: "Captures each enquiry and sorts the serious buyers from the rest." },
+      {
+        name: "Human-Approved Follow-Up Drafter",
+        detail: "Writes the email or 1-click WhatsApp (wa.me) message. You approve it, then send.",
+      },
+      { name: "Weekly Friday Ops Digest", detail: "One summary every Friday: what came in, what moved and what needs you." },
+    ],
     prices: {
       ZAR: { monthly: "R4,500", setup: "R2,500" },
       GBP: { monthly: "£500", setup: "£350" },
@@ -33,8 +57,20 @@ export const aiTeamPlans = [
   },
   {
     name: "Growth AI Team",
+    agentCount: 5,
     flagship: true,
-    roles: [...starterRoles, "Instant Quote & Deposit Collector (up to 10 variables)", "Google Review & Recall Loop"],
+    summary: "Turn enquiries into quotes and deposits, then bring past clients back.",
+    includes: "Everything in Starter, plus:",
+    agents: [
+      {
+        name: "Instant Quote & Deposit Collector",
+        detail: "Prices a job or stay from up to 10 variables and prepares the deposit request.",
+      },
+      {
+        name: "Google Review & Past-Client Recall Loop",
+        detail: "Drafts review requests and check-ins that bring previous clients back.",
+      },
+    ],
     prices: {
       ZAR: { monthly: "R7,500", setup: "R3,500" },
       GBP: { monthly: "£850", setup: "£500" },
@@ -43,9 +79,32 @@ export const aiTeamPlans = [
   },
 ];
 
-export const subscriptionTerms = [
-  { title: "R0 upgrade fee", detail: "Move from Starter to Growth with no upgrade fee." },
-  { title: "R0 setup with 3-month prepay", detail: "Prepay three months and we waive the setup fee." },
-  { title: "Month-to-month after Month 1", detail: "Your subscription clock starts on go-live day." },
-  { title: "10-business-day go-live guarantee", detail: "If we miss it, Month 2 is free." },
-];
+export function subscriptionTerms(currency: Currency) {
+  const zero = zeroFee[currency];
+  return [
+    {
+      title: "Nothing sends without your approval",
+      detail: "Every outbound email and WhatsApp is a draft until a person on your team approves it.",
+    },
+    {
+      title: "Live in 10 business days, or Month 2 is free",
+      detail: "Month 1 only starts on the day your AI Team goes live.",
+    },
+    {
+      title: "AI usage is included",
+      detail: "One monthly fee covers it under a fair-use cap. No API keys to supply and no technical setup on your side.",
+    },
+    {
+      title: "Month-to-month after Month 1",
+      detail: `No long contract. Move from Starter to Growth whenever you like for a ${zero} upgrade fee.`,
+    },
+    {
+      title: `${zero} setup on quarterly prepay`,
+      detail: "Pay three months upfront and we waive the setup fee.",
+    },
+    {
+      title: `${zero} setup for Founding Partners`,
+      detail: "We waive setup in return for a named case study and two warm introductions.",
+    },
+  ];
+}

@@ -3,87 +3,66 @@ import { websiteProjectTimeline } from "../../../data/siteCopy";
 
 const categories: { title: string; items: AccordionItem[] }[] = [
   {
-    title: "Web Development",
+    title: "AI Teams",
     items: [
       {
-        numeral: "I.",
-        question: "How do you approach the web development process?",
+        question: "What is the difference between an AI Agent and an AI Team?",
         answer:
-          "We follow a rigorous, agile methodology. Every project begins with a deep-dive discovery phase to map your business goals, followed by iterative design sprints, clean-code development, and comprehensive performance testing to ensure your site is fast, secure, and scalable.",
+          "An AI Agent does one job, such as qualifying a lead or drafting a follow-up. Your AI Team is the set of agents we build, connect and run for you. Starter has 3 agents and Growth has 5.",
       },
       {
-        numeral: "II.",
-        question: "Do you provide ongoing website management?",
+        question: "Will AI message my customers without me knowing?",
         answer:
-          "Yes. Monthly care plans cover updates, security monitoring, uptime checks, and backups, with Growth Care and Partner Retainer adding priority edits, reporting, and ongoing development. We keep your digital presence current and effective after launch.",
+          "No. Every outbound email and WhatsApp message is prepared as a draft. You approve it first. For WhatsApp, one click opens the approved message in wa.me, ready for you to send.",
       },
       {
-        numeral: "III.",
-        question: "What technologies do you specialize in?",
+        question: "Do I need my own AI account or API keys?",
         answer:
-          "Our stack is built for modern performance. We specialize in React, Next.js, and Tailwind CSS for high-speed, responsive front-end experiences, paired with robust headless CMS solutions to give you full control over your content.",
+          "No. AI usage is included in the monthly fee under a fair-use cap, and we handle all of the technical setup.",
+      },
+      {
+        question: "When do I start paying the monthly fee?",
+        answer:
+          "Month 1 starts on the day your AI Team goes live. We go live within 10 business days, or Month 2 is free.",
+      },
+      {
+        question: "Can I cancel or upgrade?",
+        answer:
+          "After Month 1 you are month-to-month. You can move from Starter to Growth at any time with no upgrade fee.",
+      },
+      {
+        question: "How do I avoid the setup fee?",
+        answer:
+          "Prepay three months, or join as a Founding Partner with a named case study and two warm introductions. If you are booking a website too, the Launch Bundle takes 25% off the AI setup fee.",
       },
     ],
   },
   {
-    title: "Strategy & Growth",
+    title: "Websites",
     items: [
       {
-        numeral: "IV.",
-        question: "How do you ensure my site ranks well?",
-        answer:
-          "SEO is baked into our development process from day one. We focus on semantic HTML, lightning-fast load times, mobile-first responsiveness, and structured data implementation to ensure search engines can easily crawl and index your content.",
+        question: "How long does a website take?",
+        answer: websiteProjectTimeline,
       },
       {
-        numeral: "V.",
-        question: "What if I need to scale my website later?",
+        question: "How do payments work?",
         answer:
-          "Our architecture is modular by design. Whether you need to add e-commerce functionality, integrate third-party APIs, or expand your content library, our systems are built to grow alongside your business without requiring a complete rebuild.",
-      },
-    ],
-  },
-  {
-    title: "Project Timeline",
-    items: [
-      {
-        numeral: "VI.",
-        question: "How long does a typical project take?",
-        answer: `${websiteProjectTimeline} We provide a detailed project roadmap at the start so you know what to expect at each milestone.`,
+          "Project fees are split 50/25/25: a 50% deposit to start, 25% at staging sign-off and 25% before launch. We confirm a fixed fee and scope in writing before any work begins.",
       },
       {
-        numeral: "VII.",
-        question: "Can you expedite a project?",
+        question: "What happens after launch?",
         answer:
-          "We prioritize quality and stability, but we understand that business needs can be urgent. We offer accelerated timelines for specific projects when capacity allows, ensuring we never compromise on the integrity of your site's performance.",
+          "Every site comes with 90 days of post-launch support. After that you can move onto a care plan from R950 a month for updates, security, uptime checks and backups.",
       },
       {
-        numeral: "VIII.",
-        question: "How do we communicate during the build?",
+        question: "Will my site rank on Google?",
         answer:
-          "Transparency is key. You will have access to a dedicated project dashboard where you can track progress, review design iterations, and provide feedback in real-time. We also hold weekly sync meetings to keep everyone aligned.",
-      },
-    ],
-  },
-  {
-    title: "Commercial",
-    items: [
-      {
-        numeral: "IX.",
-        question: "How is pricing structured?",
-        answer:
-          "Website packages start from R12,500 once-off for Basic, R28,000 for Advanced, and R55,000 for Premium. After an initial consultation, we confirm a fixed-fee proposal based on scope, with deliverables, timelines, and costs outlined so there are no surprises.",
+          "Nobody can promise a position. We build in what search engines reward: clean semantic HTML, fast load times, mobile-first layouts and structured data.",
       },
       {
-        numeral: "X.",
-        question: "Do you offer payment plans?",
+        question: "Do you work with clients outside South Africa?",
         answer:
-          "Project fees follow 50/25/25 milestone payments: a 50% deposit to kick off, 25% at staging sign-off, and 25% before launch. International projects are quoted in local currency on consultation.",
-      },
-      {
-        numeral: "XI.",
-        question: "What is your support guarantee?",
-        answer:
-          "Every site we build comes with a 90-day post-launch support period to ensure everything runs perfectly. We stand by our code and are committed to your long-term success as a digital partner.",
+          "Yes. We work remotely with UK and international businesses. AI Teams have set prices in rand, pounds and dollars, and international website projects are quoted in your currency.",
       },
     ],
   },
@@ -91,39 +70,16 @@ const categories: { title: string; items: AccordionItem[] }[] = [
 
 export function Faq() {
   return (
-    <section className="bg-black px-6 py-24 text-white md:px-10 md:py-32 lg:px-16">
-      <div className="mx-auto max-w-4xl">
-        <div className="mb-16 text-center md:mb-20">
-          <p className="mb-6 font-mono text-xs uppercase tracking-[0.25em] text-primary">— Frequently Asked</p>
-          <h2 className="font-sans text-4xl font-bold leading-[1.05] tracking-tight text-white md:text-5xl">
-            Questions, <span className="italic text-primary">answered</span> with clarity.
-          </h2>
-          <p className="mx-auto mt-6 max-w-2xl font-sans text-base leading-relaxed text-gray-400">
-            Common inquiries regarding our development process, management services, and project
-            timelines. If you have a specific question not covered here, our team is ready to
-            assist.
-          </p>
-        </div>
-
-        <div className="space-y-12">
+    <section aria-labelledby="faq-title" className="px-6 py-20 sm:px-10 md:py-28">
+      <div className="mx-auto max-w-6xl">
+        <h2 id="faq-title" className="text-4xl font-semibold tracking-tight sm:text-5xl">Questions we get asked</h2>
+        <div className="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
           {categories.map((category) => (
             <div key={category.title}>
-              <h3 className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">
-                {category.title}
-              </h3>
+              <h3 className="mb-4 text-2xl font-semibold">{category.title}</h3>
               <Accordion items={category.items} />
             </div>
           ))}
-        </div>
-
-        <div className="mt-16 text-center">
-          <p className="mb-4 font-sans text-lg text-gray-400">Still have questions?</p>
-          <a
-            href="#pricing-get-in-touch"
-            className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-primary transition-colors hover:opacity-80"
-          >
-            Contact Our Team →
-          </a>
         </div>
       </div>
     </section>

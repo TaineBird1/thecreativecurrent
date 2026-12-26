@@ -4,27 +4,32 @@ import { websiteProjectTimeline } from "../data/siteCopy";
 
 const quickReplies: { label: string; response: string }[] = [
   {
-    label: "Website Design",
+    label: "Websites",
     response:
-      "We build custom, mobile-first websites with modern UI/UX — responsive, intuitive, and built to convert.",
+      "We build custom, mobile-first websites that turn visitors into enquiries, then look after them on a care plan.",
+  },
+  {
+    label: "AI Teams",
+    response:
+      "A managed team of 3 or 5 AI Agents that qualifies leads and drafts your follow-ups. You approve every message before it reaches a customer.",
   },
   {
     label: "Pricing",
     response:
-      "Website packages start from R12,500 once-off, with monthly care from R950. Head to the Pricing page to compare packages and retainers, then Contact Now for a tailored quote.",
+      "Websites start from R12,500 once-off, with care plans from R950/mo. AI Teams start at R4,500/mo plus R2,500 setup. The Pricing page has every package, including GBP and USD for AI Teams.",
   },
   {
     label: "Time Frames",
-    response: websiteProjectTimeline,
+    response: `${websiteProjectTimeline} AI Teams go live in 10 business days, or Month 2 is free.`,
   },
   {
     label: "FAQs",
     response:
-      "Check the FAQ sections on the Appointment Booking and Pricing pages — most common questions are answered there.",
+      "Most common questions are answered at the bottom of the Pricing page.",
   },
   {
     label: "Get Quote",
-    response: `Head to the Contact page to start a project brief, or email us directly at ${siteInfo.email}.`,
+    response: `Book a 15-min discovery call from the top of the page, or email us at ${siteInfo.email}.`,
   },
 ];
 
@@ -35,7 +40,7 @@ export function TonyWidget() {
   const [messages, setMessages] = useState<Message[]>([
     {
       from: "tony",
-      text: "Hi! I'm Tony. Ask me about website design, branding, graphic design, or get a quote!",
+      text: "Hi, I'm Tony. Pick a topic for a quick answer on websites, AI Teams, pricing or timing.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -56,20 +61,20 @@ export function TonyWidget() {
       { from: "user", text },
       {
         from: "tony",
-        text: "Thanks! For a detailed answer, head to our Contact page and send through a project brief — we'll get back to you within 24 hours.",
+        text: "I only have answers for the topics above. For anything else, send us a message from the Contact page and we'll reply within one business day.",
       },
     ]);
     setInput("");
   }
 
   return (
-    <div className="fixed bottom-6 right-6 z-50">
+    <div className="fixed right-4 bottom-4 z-40 sm:right-6 sm:bottom-6">
       <div className="relative">
         <button
           type="button"
-          aria-label={open ? "Close Tony chat" : "Open Tony chat"}
+          aria-label={open ? "Close quick answers" : "Open quick answers"}
           onClick={() => setOpen((o) => !o)}
-          className="flex size-14 items-center justify-center rounded-lg bg-white text-black shadow-lg transition-transform duration-300 hover:scale-105"
+          className="flex size-14 items-center justify-center rounded-full bg-white text-black shadow-lg transition-transform duration-300 hover:scale-105"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -89,10 +94,10 @@ export function TonyWidget() {
         </button>
 
         {open && (
-          <div className="absolute bottom-20 right-0 w-80 animate-fade-up">
+          <div className="absolute bottom-20 right-0 w-80 max-w-[calc(100vw-2rem)]">
             <div className="flex flex-col overflow-hidden rounded-lg border border-white/10 bg-black shadow-2xl">
               <div className="flex flex-row items-center justify-between border-b border-white/10 bg-white/5 p-4">
-                <span className="text-sm font-bold">Tony AI Assistant</span>
+                <span className="text-sm font-bold">Quick answers from Tony</span>
                 <button
                   type="button"
                   aria-label="Close"
@@ -150,7 +155,8 @@ export function TonyWidget() {
                     onKeyDown={(e) => {
                       if (e.key === "Enter") handleSend();
                     }}
-                    placeholder="Type your message..."
+                    aria-label="Your question"
+                    placeholder="Type your question"
                     className="h-9 w-full rounded-md border border-white/10 bg-white/5 px-3 text-sm outline-none focus:border-primary"
                   />
                   <button
