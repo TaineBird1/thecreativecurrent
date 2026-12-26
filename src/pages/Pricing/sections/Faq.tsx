@@ -23,7 +23,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "When do I start paying the monthly fee?",
         answer:
-          "Month 1 starts on the day your AI Team goes live. We go live within 10 business days, or Month 2 is free.",
+          "Month 1 starts on the day your AI Team goes live. We go live within 10 business days of your kickoff call, or Month 2 is free.",
       },
       {
         question: "Can I cancel or upgrade?",

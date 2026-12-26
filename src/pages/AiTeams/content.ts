@@ -88,7 +88,7 @@ export function subscriptionTerms(currency: Currency) {
     },
     {
       title: "Live in 10 business days, or Month 2 is free",
-      detail: "Month 1 only starts on the day your AI Team goes live.",
+      detail: "The 10 days run from your kickoff call. Month 1 only starts on the day your AI Team goes live.",
     },
     {
       title: "AI usage is included",

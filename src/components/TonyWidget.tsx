@@ -20,7 +20,7 @@ const quickReplies: { label: string; response: string }[] = [
   },
   {
     label: "Time Frames",
-    response: `${websiteProjectTimeline} AI Teams go live in 10 business days, or Month 2 is free.`,
+    response: `${websiteProjectTimeline} AI Teams go live within 10 business days of your kickoff call, or Month 2 is free.`,
   },
   {
     label: "FAQs",

@@ -11,10 +11,10 @@ const tracks = [
   },
   {
     title: "Your AI Team",
-    duration: "Live in 10 business days",
+    duration: "Live within 10 business days of your kickoff call",
     steps: [
       { title: "Discovery call", detail: "In 15 minutes we find where leads go cold and which team fits." },
-      { title: "Setup", detail: "We load your services, prices, tone and rules. There is nothing technical for you to do." },
+      { title: "Setup", detail: "A 30-minute kickoff call starts the 10 days. We load your services, prices, tone and rules. There is nothing technical for you to do." },
       { title: "Your review", detail: "You check sample drafts and quotes, and we correct what isn’t right." },
       { title: "Go live", detail: "Month 1 starts today, not before. You approve drafts and get the digest every Friday." },
     ],

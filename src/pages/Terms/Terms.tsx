@@ -52,14 +52,14 @@ export function Terms() {
       <LegalSection heading="AI Team Subscriptions">
         <ul className="list-disc space-y-1.5 pl-5">
           <li>Month 1 starts on the day your AI Team goes live. After Month 1, the subscription runs month-to-month.</li>
-          <li>We go live within 10 business days, or Month 2 is free.</li>
+          <li>We go live within 10 business days of your kickoff call, or Month 2 is free.</li>
           <li>The monthly fee includes AI usage under a fair-use cap. You don't need your own API keys.</li>
           <li>Outbound emails and WhatsApp messages are prepared as drafts. You are responsible for reviewing each one before you approve and send it.</li>
           <li>There is no fee to upgrade from Starter to Growth.</li>
           <li>We waive the setup fee on a three-month quarterly prepayment, or on Founding Partner terms, which require a named case study and two warm introductions.</li>
           <li>Booking any website package with an AI Team takes 25% off the AI setup fee.</li>
         </ul>
-        <p>The fair-use cap and the start of the 10-day period are confirmed in your service agreement.</p>
+        <p>The fair-use cap is confirmed in your service agreement.</p>
       </LegalSection>
 
       <LegalSection heading="No Warranty">
