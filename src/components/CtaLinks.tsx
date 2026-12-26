@@ -23,7 +23,7 @@ export function BookCallLink({ placement, onClick, className = primaryButton }: 
       onClick={onClick ?? (() => trackSiteEvent("discovery_call_click", { placement }))}
       className={className}
     >
-      Book a 15-Min Discovery Call
+      Book a Free 15-Min Discovery Call
     </a>
   );
 }
@@ -32,8 +32,6 @@ export function ProjectBriefLink({ placement, onClick, className = secondaryButt
   return (
     <a
       href={projectBriefUrl}
-      target="_blank"
-      rel="noopener"
       onClick={onClick ?? (() => trackSiteEvent("project_brief_click", { placement }))}
       className={className}
     >

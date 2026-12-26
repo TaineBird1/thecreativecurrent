@@ -22,7 +22,7 @@ export const websitePackages = [
       "Content management system",
       "Performance optimisation",
       "Social media integration",
-      "Three months of maintenance",
+      "Ongoing care available separately",
       "Priority email support",
     ],
   },

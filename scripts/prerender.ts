@@ -98,4 +98,16 @@ for (const [route, seo] of Object.entries(PAGE_SEO)) {
   console.log(`prerendered ${route} -> ${path.relative(process.cwd(), file)}`);
 }
 
+// Overlay the approved Studio Edition on the existing Vite build. The original
+// SPA, customer portal, invoicing, APIs and other prerendered pages stay intact.
+for (const route of ["/", "/ai-teams/hospitality", "/ai-teams/trades"]) {
+  const source = route === "/" ? path.resolve("studio/index.html") : path.resolve("studio", route.slice(1), "index.html");
+  const studio = await readFile(source, "utf8");
+  if (!studio.includes("<!-- STUDIO_ANALYTICS_ENTRY -->")) throw new Error(`Studio analytics entry missing: ${route}`);
+  const output = studio.replace("<!-- STUDIO_ANALYTICS_ENTRY -->", '<script type="module" src="/assets/studio-analytics.js"></script>');
+  await readFile(path.join(DIST, "assets/studio-analytics.js"));
+  await writeFile(outputPath(route), output);
+  console.log(`studio edition applied: ${route}`);
+}
+
 await rm(path.resolve("dist-ssr"), { recursive: true, force: true });

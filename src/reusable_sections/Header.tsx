@@ -14,7 +14,7 @@ export function Header() {
     <header className="sticky inset-x-0 top-0 z-50 border-b border-white/15 bg-background text-foreground">
       <div className="px-6 sm:px-10">
         <div className="mx-auto flex h-18 max-w-6xl items-center justify-between gap-6">
-          <Link to="/" onClick={closeMenu} className={`flex items-center gap-3 rounded-full font-semibold ${focusRing}`}>
+          <Link reloadDocument to="/" onClick={closeMenu} className={`flex items-center gap-3 rounded-full font-semibold ${focusRing}`}>
             <WvcLogo alt="" className="size-10 rounded-full" />
             <span>{siteInfo.name}</span>
           </Link>
@@ -25,6 +25,7 @@ export function Header() {
                 <li key={link.to}>
                   <RouterNavLink
                     to={link.to}
+                    reloadDocument
                     className={({ isActive }) =>
                       `rounded-sm py-2 transition-colors hover:text-primary ${focusRing} ${isActive ? "text-primary" : ""}`
                     }
@@ -62,6 +63,7 @@ export function Header() {
               <li key={link.to}>
                 <RouterNavLink
                   to={link.to}
+                    reloadDocument
                   onClick={closeMenu}
                   className={({ isActive }) => `block py-3 text-lg font-medium ${isActive ? "text-primary" : ""}`}
                 >
