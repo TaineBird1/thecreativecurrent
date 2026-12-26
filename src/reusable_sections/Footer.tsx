@@ -14,7 +14,7 @@ function LinkColumn({ title, links }: { title: string; links: NavLink[] }) {
       <ul className="mt-3 space-y-1">
         {links.map((link) => (
           <li key={link.to}>
-            <Link to={link.to} className={linkClass}>{link.label}</Link>
+            <Link reloadDocument to={link.to} className={linkClass}>{link.label}</Link>
           </li>
         ))}
       </ul>
@@ -30,7 +30,7 @@ export function LegalBar() {
       <ul className="flex gap-6">
         {legalLinks.map((link) => (
           <li key={link.to}>
-            <Link to={link.to} className={linkClass}>{link.label}</Link>
+            <Link reloadDocument to={link.to} className={linkClass}>{link.label}</Link>
           </li>
         ))}
       </ul>

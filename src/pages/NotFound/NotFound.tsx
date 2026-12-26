@@ -18,7 +18,7 @@ export function NotFound() {
         The page you're looking for doesn't exist or may have moved.
       </p>
       <Link
-        to="/"
+        reloadDocument to="/"
         className="mt-8 inline-flex h-12 items-center justify-center rounded-lg bg-primary px-7 font-sans text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
       >
         Back to Home

@@ -1,0 +1,7 @@
+// Creative Current’s supplied booking and project brief URLs.
+window.CC_CONFIG = Object.freeze({
+  calUrl: "https://cal.com/the-creative-current-znp0aa/15min-discovery",
+  tallyUrl: "",
+  email: "thecreativecurrent01@gmail.com",
+  whatsapp: "https://wa.me/27614785459"
+});

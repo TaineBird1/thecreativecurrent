@@ -79,7 +79,7 @@ export function sanitizedPageUrl(): string {
  * no-op so local builds without the key still succeed. Also skipped off
  * the live production hostnames and in automated browsers.
  */
-export function initPostHog(): void {
+export function initPostHog(briefPrivacyMode = false): void {
   if (initialized) return;
   if (!shouldEnableProductionAnalytics()) return;
   if (!POSTHOG_KEY || !POSTHOG_HOST) return;
@@ -91,6 +91,7 @@ export function initPostHog(): void {
     // `?t=` tokens can be stripped the same way Ga4RouteTracker does.
     capture_pageview: false,
     capture_pageleave: true,
+    ...(briefPrivacyMode ? { autocapture: false, disable_session_recording: true } : {}),
     before_send: sanitizeCapture,
   });
   posthog.register({ site: "thecreativecurrent" });

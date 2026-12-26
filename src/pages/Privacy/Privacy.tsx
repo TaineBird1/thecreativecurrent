@@ -10,7 +10,7 @@ export function Privacy() {
     <LegalLayout
       title="Privacy Policy"
       lastUpdated="26 December 2026"
-      intro={`This policy explains what personal information ${siteInfo.name} collects through this website, why we collect it, and how it's handled. We process personal information in accordance with South Africa's Protection of Personal Information Act (POPIA).`}
+      intro={`This policy explains what personal information ${siteInfo.name} collects through this website, why we collect it, and how it's handled. For privacy requests, contact us using the details below.`}
     >
       <LegalSection heading="Information We Collect">
         <p>When you submit one of our contact or enquiry forms, we collect the information you provide, which may include:</p>
@@ -26,8 +26,7 @@ export function Privacy() {
           to delete them at any time.
         </p>
         <p>
-          When you book a call or submit a project brief, you give your details to us through Cal.com or Tally, which
-          pass them on to us.
+          When you book a call through Cal.com, that service handles your booking information. The homepage project brief is prepared in your browser; it is not submitted to us until you choose to send it through WhatsApp or email. The estimator uses example values in your browser and does not send a quote or collect payment.
         </p>
         <p>
           We also collect usage data, such as pages viewed, links clicked, approximate location, device and browser
@@ -65,7 +64,7 @@ export function Privacy() {
           <li><strong className="text-foreground">PostHog</strong>: product analytics</li>
           <li><strong className="text-foreground">VitalSentinel</strong>: website performance monitoring and analytics</li>
           <li><strong className="text-foreground">Cal.com</strong>: discovery call bookings</li>
-          <li><strong className="text-foreground">Tally</strong>: project brief forms</li>
+
           <li><strong className="text-foreground">WhatsApp</strong>: messages, if you choose to contact us there</li>
         </ul>
         <p>Each of these providers has its own privacy and security practices governing how they handle data on our behalf.</p>
