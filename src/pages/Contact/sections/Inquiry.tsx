@@ -195,7 +195,7 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    if (!step0Valid || !step2Valid) return;
+    if (step !== steps.length - 1 || !step0Valid || !step2Valid || isSubmitting) return;
     await submit({
       source,
       name: form.name,
@@ -492,8 +492,10 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
               Back
             </button>
 
+            {/* Keep the buttons distinct so a Continue tap cannot submit the form. */}
             {step < steps.length - 1 ? (
               <button
+                key="continue"
                 type="button"
                 onClick={goNext}
                 disabled={!stepValid[step]}
@@ -507,6 +509,7 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
               </button>
             ) : (
               <button
+                key="submit"
                 type="submit"
                 disabled={isSubmitting}
                 className="inline-flex h-11 items-center gap-2 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 px-8 text-sm font-medium text-primary-foreground shadow-xs transition-all hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-50"
