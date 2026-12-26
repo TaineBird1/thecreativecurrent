@@ -83,3 +83,11 @@ dialog.addEventListener('click',e=>{if(e.target===dialog){let r=dialog.getBoundi
 menu.addEventListener('click',()=>{let on=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(on));nav.classList.toggle('open',on);menu.textContent=on?'Close':'Menu'});
 nav.addEventListener('click',e=>{if(e.target.closest('a')){menu.setAttribute('aria-expanded','false');nav.classList.remove('open');menu.textContent='Menu'}});
 renderAi();
+
+// The sticky logo and footer return to the actual document start, even during smooth scrolling.
+document.querySelectorAll('a[href="#top"]').forEach(link=>link.addEventListener("click",event=>{
+ if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ history.replaceState(history.state,"",location.pathname+location.search);
+ window.scrollTo({top:0,left:0,behavior:"instant"});
+}));
