@@ -10,13 +10,11 @@ import { shouldEnableProductionAnalytics } from "../lib/productionAnalytics";
  */
 export function Ga4RouteTracker() {
   const location = useLocation();
-  const isFirstView = useRef(true);
+  const lastPath = useRef(location.pathname);
 
   useEffect(() => {
-    if (isFirstView.current) {
-      isFirstView.current = false;
-      return;
-    }
+    if (lastPath.current === location.pathname) return;
+    lastPath.current = location.pathname;
 
     if (!shouldEnableProductionAnalytics()) return;
 

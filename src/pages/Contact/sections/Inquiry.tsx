@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useLeadSubmit } from "../../../hooks/useLeadSubmit";
 import { SubmissionSuccessConfirmation } from "./SubmissionSuccessConfirmation";
-import { InquiryCalendar, formatDateValue, parseDateValue } from "./InquiryCalendar";
+import { InquiryCalendar } from "./InquiryCalendar";
 import type { LeadSource } from "../../../lib/leads";
 
 const steps = ["Service", "Schedule", "Details", "Confirm"];
@@ -10,7 +10,7 @@ const services = [
   {
     value: "Custom Web Design",
     title: "Custom Web Design",
-    description: "Bespoke, high-performance websites tailored to your brand identity.",
+    description: "A fast, mobile-first site built to turn visitors into enquiries.",
     icon: (
       <>
         <rect width="20" height="14" x="2" y="3" rx="2" />
@@ -21,7 +21,7 @@ const services = [
   {
     value: "Site Management",
     title: "Site Management",
-    description: "Ongoing maintenance, security updates, and performance optimization.",
+    description: "Updates, security, backups and performance after launch.",
     icon: (
       <>
         <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" />
@@ -32,11 +32,22 @@ const services = [
   {
     value: "Strategy Session",
     title: "Strategy Session",
-    description: "Private consultation to map out your digital growth roadmap.",
+    description: "Work out what to fix first and what it will cost.",
     icon: (
       <>
         <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
         <path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8" />
+      </>
+    ),
+  },
+  {
+    value: "AI Team Discovery Call",
+    title: "AI Team Discovery Call",
+    description: "Managed AI Agents for hospitality, trades and solar businesses.",
+    icon: (
+      <>
+        <path d="M4 5h16v11H9l-5 4z" />
+        <path d="M8 9h8M8 12h5" />
       </>
     ),
   },
@@ -66,6 +77,21 @@ const initialState: FormState = {
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_PATTERN = /^[0-9+\s()-]{7,20}$/;
+
+// Use local calendar dates to avoid shifts near midnight.
+function formatDateValue(date: Date): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function parseDateValue(value: string): Date | undefined {
+  if (!value) return undefined;
+  const [year, month, day] = value.split("-").map(Number);
+  if (!year || !month || !day) return undefined;
+  return new Date(year, month - 1, day);
+}
 
 export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
   const [step, setStep] = useState(0);
@@ -169,7 +195,7 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    if (!step0Valid || !step2Valid) return;
+    if (step !== steps.length - 1 || !step0Valid || !step2Valid || isSubmitting) return;
     await submit({
       source,
       name: form.name,
@@ -188,16 +214,14 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
   }
 
   return (
-    <section className="bg-background px-6 pb-40 pt-24 text-foreground">
+    <section className="bg-background px-6 pb-24 pt-20 text-foreground">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-16 max-w-2xl text-center">
-          <div className="mb-6 font-sans text-[11px] uppercase tracking-widest text-primary">Get Started</div>
-          <h1 className="font-sans text-4xl leading-[1.05] tracking-tight text-foreground md:text-6xl">
-            Let's build your digital future
-          </h1>
+          <h2 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+            Send us the details
+          </h2>
           <p className="mt-6 leading-relaxed text-muted-foreground">
-            A simple four-step process to start your project. Our team will review your request
-            and reach out within one business day.
+            Four short steps. We read every request ourselves and reply within one business day.
           </p>
         </div>
 
@@ -226,9 +250,6 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
                     {i + 1}
                   </div>
                   <div className="text-center">
-                    <div className={`font-sans text-[10px] tracking-widest ${i <= step ? "text-primary" : "text-muted-foreground"}`}>
-                      0{i + 1}
-                    </div>
                     <div className={`mt-1 font-sans text-sm ${i <= step ? "text-foreground" : "text-muted-foreground"}`}>
                       {label}
                     </div>
@@ -244,11 +265,11 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
           <div className="relative min-h-[420px]">
             {step === 0 && (
               <div>
-                <h2 className="mb-2 font-sans text-3xl tracking-tight text-foreground md:text-5xl">
+                <h3 className="mb-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
                   What are you looking for?
-                </h2>
+                </h3>
                 <p className="mb-10 text-muted-foreground">
-                  Select the services that align with your digital goals — choose as many as you like.
+                  Choose as many as you like.
                 </p>
                 <div className="space-y-4">
                   {services.map((service) => {
@@ -281,9 +302,9 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
                             {service.icon}
                           </svg>
                           <div className="min-w-0 flex-1">
-                            <h3 className="font-sans text-xl font-semibold text-foreground md:text-2xl">
+                            <h4 className="font-sans text-xl font-semibold text-foreground md:text-2xl">
                               {service.title}
-                            </h3>
+                            </h4>
                             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                               {service.description}
                             </p>
@@ -319,11 +340,11 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
 
             {step === 1 && (
               <div>
-                <h2 className="mb-2 font-sans text-3xl tracking-tight text-foreground md:text-5xl">
+                <h3 className="mb-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
                   When works best?
-                </h2>
+                </h3>
                 <p className="mb-10 text-muted-foreground">
-                  Give us a rough target date — this just helps us plan, it's not a hard deadline.
+                  A rough target date helps us plan. It isn’t a deadline.
                 </p>
                 <div className="grid gap-3">
                   <p className="font-sans text-sm text-muted-foreground">Target start date (optional)</p>
@@ -352,11 +373,11 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
 
             {step === 2 && (
               <div>
-                <h2 className="mb-2 font-sans text-3xl tracking-tight text-foreground md:text-5xl">
+                <h3 className="mb-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
                   Tell us about you
-                </h2>
+                </h3>
                 <p className="mb-10 text-muted-foreground">
-                  Your details so we can reach out and get the conversation started.
+                  So we know who to reply to. We save these details once you’ve entered them, even if you don’t finish the form, so we can follow up.
                 </p>
                 <div className="grid gap-6 sm:grid-cols-2">
                   <div className="grid gap-2">
@@ -428,9 +449,9 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
 
             {step === 3 && (
               <div>
-                <h2 className="mb-2 font-sans text-3xl tracking-tight text-foreground md:text-5xl">
+                <h3 className="mb-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
                   Review &amp; confirm
-                </h2>
+                </h3>
                 <p className="mb-10 text-muted-foreground">
                   Take a last look before you send it through.
                 </p>
@@ -444,7 +465,7 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
                   <p><span className="text-muted-foreground">Details:</span> {form.project_details}</p>
                 </div>
                 {error && (
-                  <p className="mt-4 font-sans text-sm text-red-500" role="alert">
+                  <p className="mt-4 font-sans text-sm text-red-400" role="alert">
                     {error}
                   </p>
                 )}
@@ -457,7 +478,7 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
               type="button"
               onClick={goBack}
               disabled={step === 0}
-              className="inline-flex items-center gap-1 font-sans text-[11px] uppercase tracking-widest text-muted-foreground transition-colors hover:text-foreground disabled:cursor-not-allowed disabled:opacity-30"
+              className="inline-flex items-center gap-1 font-medium text-muted-foreground transition-colors hover:text-foreground disabled:cursor-not-allowed disabled:opacity-30"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-3.5" aria-hidden="true">
                 <path d="m12 19-7-7 7-7" />
@@ -466,12 +487,14 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
               Back
             </button>
 
+            {/* Keep the buttons distinct so a Continue tap cannot submit the form. */}
             {step < steps.length - 1 ? (
               <button
+                key="continue"
                 type="button"
                 onClick={goNext}
                 disabled={!stepValid[step]}
-                className="group inline-flex h-11 items-center gap-2 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 px-8 text-sm font-medium text-primary-foreground shadow-xs transition-all hover:bg-primary/90 disabled:pointer-events-none disabled:opacity-50"
+                className="group inline-flex h-11 items-center gap-2 rounded-lg bg-primary px-8 text-sm font-medium text-primary-foreground shadow-xs transition-all hover:bg-white disabled:pointer-events-none disabled:opacity-50"
               >
                 Continue
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="ml-2 size-4 transition-transform group-hover:translate-x-1" aria-hidden="true">
@@ -481,9 +504,10 @@ export function Inquiry({ source = "contact" }: { source?: LeadSource }) {
               </button>
             ) : (
               <button
+                key="submit"
                 type="submit"
                 disabled={isSubmitting}
-                className="inline-flex h-11 items-center gap-2 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 px-8 text-sm font-medium text-primary-foreground shadow-xs transition-all hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-50"
+                className="inline-flex h-11 items-center gap-2 rounded-lg bg-primary px-8 text-sm font-medium text-primary-foreground shadow-xs transition-all hover:bg-white disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {isSubmitting ? "Submitting..." : "Submit"}
               </button>

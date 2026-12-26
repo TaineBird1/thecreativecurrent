@@ -1,23 +1,7 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
-import { supabase } from "./supabaseClient";
-
-export type Profile = {
-  id: string;
-  email: string;
-  role: "owner" | "admin" | "customer";
-  customer_id: number | null;
-};
-
-type AuthContextValue = {
-  session: Session | null;
-  profile: Profile | null;
-  loading: boolean;
-  passwordRecovery: boolean;
-  clearPasswordRecovery: () => void;
-};
-
-const AuthContext = createContext<AuthContextValue | undefined>(undefined);
+import { AuthContext, type Profile } from "../lib/auth";
+import { supabase } from "../lib/supabaseClient";
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
@@ -72,10 +56,4 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       {children}
     </AuthContext.Provider>
   );
-}
-
-export function useAuth() {
-  const ctx = useContext(AuthContext);
-  if (!ctx) throw new Error("useAuth must be used within AuthProvider");
-  return ctx;
 }

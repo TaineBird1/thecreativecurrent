@@ -61,7 +61,7 @@ export function ChangeRequestList({
       setLoading(false);
     }
     load();
-  }, [customerId, refreshKey]);
+  }, [customerId, refreshKey, showBusinessName]);
 
   async function updateStatus(id: number, status: ChangeRequestStatus) {
     await supabase.from("change_requests").update({ status, updated_at: new Date().toISOString() }).eq("id", id);

@@ -2,7 +2,7 @@
 
 ## Business
 
-The Creative Current — a web design and management agency based in Durban, KZN, South Africa.
+The Creative Current — a founder-led studio in Durban, KZN, South Africa, selling websites and Managed AI Agents (packaged as a dedicated "AI Team") to South African and UK/international businesses.
 
 - Email: thecreativecurrent01@gmail.com
 - Phone: +27 61 478 5459
@@ -23,20 +23,16 @@ The original live site ran on WordPress + WooCommerce (via 10Web) with an AI-gen
 
 ## Marketing Site
 
-Sections composed per page (`src/pages/<Page>/sections/*.tsx`), `Header`/`Footer` shared from `src/reusable_sections/`. Real product photos in `src/assets/site/`.
+Sections composed per page (`src/pages/<Page>/sections/*.tsx`), `Header`/`Footer` shared from `src/reusable_sections/`. Screenshots of live client sites are in `src/assets/work/`.
 
-```
-src/pages/
-├── Home/sections/          # Evolution (hero), Expertise (6 services), Process (6-step timeline),
-│                           # Current (CTA), Contact (intake form), Calendarbooking
-├── AppointmentBooking/sections/   # Appointment (hero), Booking (contact cards), Faq (7-item)
-├── Pricing/sections/       # Pricing (3 tiers, no public amounts -- each has a "Contact Now" CTA
-│                           # instead of a price, see note below), Faq (11-item), Contact
-├── Contact/sections/       # Hero, Inquiry (4-step form), SubmissionSuccessConfirmation
-└── AboutUs/sections/        # AboutHero (letter reveal), Mission
-```
+- `/` — Hero (with `ApprovalDemo`), Industries, `AiTeamPricing`, WebsiteSummary, `LiveProofCards`, Process, `LeadForm`.
+- `/pricing` — `AiTeamPricing`, website packages, care plans, FAQ, `LeadForm`.
+- `/ai-teams/hospitality`, `/ai-teams/trades` — nav-stripped landing pages from one component (`AiTeamLanding`), outside the marketing `Header`/`Footer`.
+- `/appointment-booking`, `/contact` — intro with CTAs, then the shared 4-step `Inquiry` form.
 
-**Pricing page has no public amounts**: `tiers` in `Pricing/sections/Pricing.tsx` only carries `name`/`audience`/`features`/`featured` — each card's price slot was replaced with a "Contact Now" button (`href="#pricing-get-in-touch"`, the anchor on `Pricing/sections/Contact.tsx`'s inline quote form) so nothing commits to a number publicly. When this changed, the same stale figures were scrubbed from everywhere else they'd been copied: `Pricing.tsx`'s SEO description, `TonyWidget.tsx`'s canned "Pricing" quick-reply, and `index.html`'s JSON-LD `priceRange` field (removed outright, not replaced — omitting it is valid schema.org and is what "not disclosed" actually means, unlike leaving a stale range for Google to show in search results).
+**Prices are public and approved.** Change them only in `src/pages/AiTeams/content.ts` (AI Teams, ZAR/GBP/USD) and `src/data/websitePricing.ts` (websites, care plans). Copies in prose live in `seoMeta.ts`, `index.html`, `TonyWidget.tsx`, the hero, the pricing FAQ and `Terms.tsx`. Never show a Founding Client percentage discount.
+
+**Conversion links** (Cal.com, Tally, packages PDF) live in `src/data/links.ts`; render them through `BookCallLink`/`ProjectBriefLink` in `src/components/CtaLinks.tsx` so clicks reach GA4 and PostHog.
 
 **Design tokens** (`src/index.css`, Tailwind v4 `@theme`): background `#000`, foreground `hsl(0 0% 95%)`, primary `#00D9FF`, accent `#D946EF`, chart-1/3/4 (cyan/pink/orange gradient). Fonts: Inter (substituted for the live site's "Google Sans", which isn't a real servable font), Georgia, JetBrains Mono.
 
@@ -46,7 +42,7 @@ src/pages/
 
 ## Lead-Capture Backend
 
-All 3 marketing-site forms (Home/Pricing/Contact) POST to a single `POST /api/leads` endpoint (`api/leads.ts`) — **not** `mailto:` links.
+All marketing-site forms (`LeadForm` on Home/Pricing, `Inquiry` on Contact/Booking) POST to a single `POST /api/leads` endpoint (`api/leads.ts`) — **not** `mailto:` links.
 
 - `src/lib/leads.ts` — `leadPayloadSchema` (Zod), shared between the API handler and the 3 forms. Includes an honeypot field (`honeypot`) — non-empty submissions return `201 {ok:true}` but are silently dropped (no insert, no email).
 - `api/_lib/db.ts` — singleton `postgres` npm package client, reads `POSTGRES_URL` (Supabase's pooled/pgbouncer connection, `prepare: false` for pgbouncer compat). This connection is privileged — it bypasses RLS entirely, which is why `leads` and `analytics_events` don't need INSERT policies.
@@ -196,5 +192,4 @@ Automated retainer billing, added alongside the admin visual rebuild — deliber
 - Supabase's free-tier auth email rate limit is low (a handful per hour) — heavy testing of the invite flow can trip it; real customer invites should be fine under normal usage.
 - No automated test suite. Every backend piece (leads API, tracking, RLS policies, storage policies, invite flow, admin checklist) was verified via one-off Node scripts run directly against the real Supabase project and, for critical paths, the deployed production API — not via a persisted test framework.
 - Google Business Profile setup still needs to be done manually (see SEO section above) — Search Console is already verified and the sitemap submitted.
-- `og:image`/`twitter:image` reuse an existing 1254×1254 square hero photo rather than a purpose-made 1200×630 social-preview image.
 - Google Places does not return email addresses — only phone/address/website. For no-website results (the actual leads), there's usually no public email in Google's data at all, so an email typically has to be found manually (search, Facebook page, or just call the number) and pasted into the prospect's card before it can be sent to.

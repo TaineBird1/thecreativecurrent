@@ -1,23 +1,25 @@
-import { Evolution } from "./sections/Evolution";
-import { Expertise } from "./sections/Expertise";
-import { Process } from "./sections/Process";
-import { Current } from "./sections/Current";
-import { Contact } from "./sections/Contact";
-import { Calendarbooking } from "./sections/Calendarbooking";
+import { AiTeamPricing } from "../../components/AiTeamPricing";
+import { LeadForm } from "../../components/LeadForm";
+import { LiveProofCards } from "../../components/LiveProofCards";
 import { useSEO } from "../../lib/seo";
 import { PAGE_SEO } from "../../lib/seoMeta";
+import { Hero } from "./sections/Hero";
+import { Industries } from "./sections/Industries";
+import { Process } from "./sections/Process";
+import { WebsiteSummary } from "./sections/WebsiteSummary";
 
 export function Home() {
   useSEO(PAGE_SEO["/"]);
 
   return (
     <>
-      <Evolution />
-      <Expertise />
+      <Hero />
+      <Industries />
+      <AiTeamPricing />
+      <WebsiteSummary />
+      <LiveProofCards />
       <Process />
-      <Current />
-      <Contact />
-      <Calendarbooking />
+      <LeadForm id="get-in-touch" source="home" />
     </>
   );
 }

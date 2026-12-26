@@ -9,11 +9,11 @@ export function Privacy() {
   return (
     <LegalLayout
       title="Privacy Policy"
-      lastUpdated="1 August 2026"
+      lastUpdated="26 December 2026"
       intro={`This policy explains what personal information ${siteInfo.name} collects through this website, why we collect it, and how it's handled. We process personal information in accordance with South Africa's Protection of Personal Information Act (POPIA).`}
     >
       <LegalSection heading="Information We Collect">
-        <p>When you submit one of our contact or inquiry forms, we collect the information you provide, which may include:</p>
+        <p>When you submit one of our contact or enquiry forms, we collect the information you provide, which may include:</p>
         <ul className="list-disc space-y-1.5 pl-5">
           <li>Your name, email address, and phone number</li>
           <li>Your company or business name</li>
@@ -21,21 +21,29 @@ export function Privacy() {
           <li>Any dates, files, or additional messages you choose to share</li>
         </ul>
         <p>
-          We also collect anonymous, aggregate traffic data (such as page views and approximate visit
-          times) via a first-party analytics script running on this site. This data is not linked to
-          your name or contact details and is used only to understand how our own site is performing.
+          On our multi-step enquiry form, we save your details once you have entered a valid name, email address and
+          phone number, even if you leave before pressing Submit. We use them only to follow up on that enquiry. Ask us
+          to delete them at any time.
+        </p>
+        <p>
+          When you book a call or submit a project brief, you give your details to us through Cal.com or Tally, which
+          pass them on to us.
+        </p>
+        <p>
+          We also collect usage data, such as pages viewed, links clicked, approximate location, device and browser
+          type, and how fast pages load. See "Cookies & Analytics" below.
         </p>
       </LegalSection>
 
       <LegalSection heading="How We Use Your Information">
         <ul className="list-disc space-y-1.5 pl-5">
-          <li>To respond to your inquiry and discuss your project</li>
+          <li>To respond to your enquiry and discuss your project</li>
           <li>To prepare quotes, proposals, and project timelines</li>
           <li>To deliver and manage services for existing clients</li>
           <li>To send you updates related to a project you've engaged us for</li>
           <li>To understand and improve traffic to our own website</li>
         </ul>
-        <p>We do not sell your information to third parties, and we do not use it for unsolicited marketing.</p>
+        <p>We do not sell your information to third parties, and we only email you newsletters if you have asked for them.</p>
       </LegalSection>
 
       <LegalSection heading="How We Store & Protect Your Information">
@@ -48,28 +56,51 @@ export function Privacy() {
       </LegalSection>
 
       <LegalSection heading="Third-Party Service Providers">
-        <p>We rely on the following service providers to operate this website and respond to inquiries:</p>
+        <p>We rely on the following service providers to operate this website and respond to enquiries:</p>
         <ul className="list-disc space-y-1.5 pl-5">
-          <li><strong className="text-foreground">Supabase</strong> — database storage</li>
-          <li><strong className="text-foreground">Resend</strong> — transactional email delivery</li>
-          <li><strong className="text-foreground">Vercel</strong> — website hosting</li>
+          <li><strong className="text-foreground">Supabase</strong>: database storage</li>
+          <li><strong className="text-foreground">Resend</strong>: transactional email delivery</li>
+          <li><strong className="text-foreground">Vercel</strong>: website hosting</li>
+          <li><strong className="text-foreground">Google</strong>: Google Analytics 4, web fonts and email</li>
+          <li><strong className="text-foreground">PostHog</strong>: product analytics</li>
+          <li><strong className="text-foreground">VitalSentinel</strong>: website performance monitoring and analytics</li>
+          <li><strong className="text-foreground">Cal.com</strong>: discovery call bookings</li>
+          <li><strong className="text-foreground">Tally</strong>: project brief forms</li>
+          <li><strong className="text-foreground">WhatsApp</strong>: messages, if you choose to contact us there</li>
         </ul>
         <p>Each of these providers has its own privacy and security practices governing how they handle data on our behalf.</p>
+        <p>
+          Some of these providers store or process information outside South Africa. Where that happens, we rely on the
+          grounds POPIA allows for cross-border transfers, including your consent and the provider's own data protection
+          commitments.
+        </p>
       </LegalSection>
 
-      <LegalSection heading="Cookies & Tracking">
+      <LegalSection heading="Cookies & Analytics">
         <p>
-          This site does not use advertising cookies or cross-site tracking. The analytics script
-          mentioned above records anonymous page-view data using a randomly generated identifier
-          stored in your browser — it is not tied to your identity and is not shared with advertisers.
+          We use Google Analytics 4, PostHog, VitalSentinel and our own analytics script to understand how people use
+          this site and to keep it fast. These tools may set cookies or store a randomly generated identifier in your
+          browser. We do not run advertising on this site.
+        </p>
+        <p>
+          You can block or delete cookies and site storage in your browser settings, or use Google's Analytics opt-out
+          browser add-on. The site still works without them.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="When We Run an AI Team for Your Business">
+        <p>
+          If you subscribe to an AI Team, we process your customers' enquiry details on your behalf and on your
+          instructions. You remain the responsible party under POPIA and we act as your operator. The details are set
+          out in your service agreement.
         </p>
       </LegalSection>
 
       <LegalSection heading="Data Retention">
         <p>
-          We keep information you submit for as long as necessary to respond to your inquiry or
+          We keep information you submit for as long as necessary to respond to your enquiry or
           deliver a service you've engaged us for. You may request that we delete your information
-          at any time — see "Your Rights" below.
+          at any time. See "Your Rights Under POPIA" below.
         </p>
       </LegalSection>
 
@@ -79,7 +110,7 @@ export function Privacy() {
           <li>Ask what personal information we hold about you</li>
           <li>Ask us to correct inaccurate information</li>
           <li>Ask us to delete your information</li>
-          <li>Object to how we're processing your information</li>
+          <li>Object to how we're processing your information, or withdraw your consent</li>
           <li>Lodge a complaint with South Africa's Information Regulator (inforegulator.org.za) if you believe your rights have been infringed</li>
         </ul>
         <p>To exercise any of these rights, contact us using the details below.</p>
@@ -96,11 +127,11 @@ export function Privacy() {
       <LegalSection heading="Contact Us">
         <p>
           Questions about this policy or your information? Reach us at{" "}
-          <a href={`mailto:${siteInfo.email}`} className="text-primary hover:underline">
+          <a href={`mailto:${siteInfo.email}`} className="text-primary underline underline-offset-4 hover:text-white">
             {siteInfo.email}
           </a>{" "}
           or{" "}
-          <a href={siteInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          <a href={siteInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-white">
             {siteInfo.phone}
           </a>
           .

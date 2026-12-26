@@ -13,6 +13,8 @@ import { NotFound } from "./pages/NotFound/NotFound";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { Ga4RouteTracker } from "./components/Ga4RouteTracker";
 import { PostHogRouteTracker } from "./components/PostHogRouteTracker";
+import { AiTeamLanding } from "./pages/AiTeams/AiTeamLanding";
+import { aiTeamPages } from "./pages/AiTeams/content";
 
 const AuthLayout = lazy(() => import("./AuthApp"));
 const PortalLogin = lazy(() => import("./portal/PortalLogin").then((m) => ({ default: m.PortalLogin })));
@@ -76,10 +78,10 @@ export function AppRoutes() {
   return (
     <>
       <ScrollToTop />
-      <Ga4RouteTracker />
-      <PostHogRouteTracker />
       <Suspense fallback={null}>
         <Routes>
+          <Route path={aiTeamPages.hospitality.path} element={<AiTeamLanding key="hospitality" mode="hospitality" />} />
+          <Route path={aiTeamPages.trades.path} element={<AiTeamLanding key="trades" mode="trades" />} />
           <Route element={<AuthLayout />}>
             <Route path="/login" element={<PortalLogin />} />
             <Route path="/portal" element={<PortalLayout />}>
@@ -109,6 +111,8 @@ export function AppRoutes() {
           <Route path="/*" element={<MarketingSite />} />
         </Routes>
       </Suspense>
+      <Ga4RouteTracker />
+      <PostHogRouteTracker />
     </>
   );
 }

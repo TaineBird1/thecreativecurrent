@@ -24,22 +24,6 @@ function CalendarDayButton({ day: _day, modifiers, className: _className, ...pro
   );
 }
 
-// "YYYY-MM-DD" using local date parts -- avoids the UTC-shift bug that
-// toISOString()/`new Date(dateString)` can introduce near midnight.
-export function formatDateValue(date: Date): string {
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
-}
-
-export function parseDateValue(value: string): Date | undefined {
-  if (!value) return undefined;
-  const [year, month, day] = value.split("-").map(Number);
-  if (!year || !month || !day) return undefined;
-  return new Date(year, month - 1, day);
-}
-
 type InquiryCalendarProps = {
   selected: Date | undefined;
   onSelect: (date: Date | undefined) => void;

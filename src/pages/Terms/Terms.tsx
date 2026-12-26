@@ -9,8 +9,8 @@ export function Terms() {
   return (
     <LegalLayout
       title="Terms of Service"
-      lastUpdated="1 August 2026"
-      intro={`These terms govern your use of this website (${siteInfo.name}). They don't cover the specific terms of any paid design, development, or management services — those are set out separately in a written quote or agreement between you and us.`}
+      lastUpdated="26 December 2026"
+      intro={`These terms govern your use of this website (${siteInfo.name}). They don't cover the specific terms of any paid design, development, or management services, or any AI Team subscription. Those are set out separately in a written quote or agreement between you and us.`}
     >
       <LegalSection heading="Acceptance of Terms">
         <p>By browsing or submitting a form on this website, you agree to these terms. If you don't agree with them, please don't use this site.</p>
@@ -36,10 +36,30 @@ export function Terms() {
 
       <LegalSection heading="Service Engagements">
         <p>
-          Nothing on this website constitutes a binding offer to provide services. Any actual project
-          — scope, pricing, timelines, and deliverables — is governed by a separate written agreement
-          or quote that both parties sign off on before work begins.
+          The prices and terms on this website describe our standard packages. Nothing on this website constitutes a
+          binding offer to provide services. Scope, pricing, timelines and deliverables are governed by a separate
+          written agreement or quote that both parties sign off on before work begins.
         </p>
+      </LegalSection>
+
+      <LegalSection heading="Website Projects">
+        <p>
+          Website packages are once-off fees paid in three milestones: 50% deposit to start, 25% at staging sign-off and
+          25% before launch. Care plans are billed monthly.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="AI Team Subscriptions">
+        <ul className="list-disc space-y-1.5 pl-5">
+          <li>Month 1 starts on the day your AI Team goes live. After Month 1, the subscription runs month-to-month.</li>
+          <li>We go live within 10 business days of your kickoff call, or Month 2 is free.</li>
+          <li>The monthly fee includes AI usage under a fair-use cap. You don't need your own API keys.</li>
+          <li>Outbound emails and WhatsApp messages are prepared as drafts. You are responsible for reviewing each one before you approve and send it.</li>
+          <li>There is no fee to upgrade from Starter to Growth.</li>
+          <li>We waive the setup fee on a three-month quarterly prepayment, or on Founding Partner terms, which require a named case study and two warm introductions.</li>
+          <li>Booking any website package with an AI Team takes 25% off the AI setup fee.</li>
+        </ul>
+        <p>The fair-use cap is confirmed in your service agreement.</p>
       </LegalSection>
 
       <LegalSection heading="No Warranty">
@@ -72,11 +92,11 @@ export function Terms() {
       <LegalSection heading="Contact Us">
         <p>
           Questions about these terms? Reach us at{" "}
-          <a href={`mailto:${siteInfo.email}`} className="text-primary hover:underline">
+          <a href={`mailto:${siteInfo.email}`} className="text-primary underline underline-offset-4 hover:text-white">
             {siteInfo.email}
           </a>{" "}
           or{" "}
-          <a href={siteInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          <a href={siteInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-white">
             {siteInfo.phone}
           </a>
           .

@@ -16,23 +16,28 @@ export type NavLink = {
 };
 
 export const headerNavLinks: NavLink[] = [
-  { label: "Appointment booking", to: "/appointment-booking" },
+  { label: "Hospitality", to: "/ai-teams/hospitality" },
+  { label: "Trades & Solar", to: "/ai-teams/trades" },
   { label: "Pricing", to: "/pricing" },
+  { label: "About", to: "/about-us" },
+  { label: "Contact", to: "/contact" },
 ];
 
-export const footerExploreLinks: NavLink[] = [
-  { label: "Home", to: "/" },
-  { label: "Our Services", to: "/pricing" },
-  { label: "Book a Consultation", to: "/appointment-booking" },
-  { label: "About Us", to: "/about-us" },
+export const footerServiceLinks: NavLink[] = [
+  { label: "AI Teams for Hospitality", to: "/ai-teams/hospitality" },
+  { label: "AI Teams for Trades & Solar", to: "/ai-teams/trades" },
+  { label: "AI Team pricing", to: "/pricing#ai-teams" },
+  { label: "Website packages", to: "/pricing#websites" },
+  { label: "Care plans", to: "/pricing#care" },
 ];
 
-export const footerPracticeLinks: NavLink[] = [{ label: "Pricing", to: "/pricing" }];
+export const footerStudioLinks: NavLink[] = [
+  { label: "About", to: "/about-us" },
+  { label: "Contact", to: "/contact" },
+  { label: "Book a call", to: "/appointment-booking" },
+];
 
-export const tickerItems: string[] = [
-  "WEB DESIGN",
-  "DIGITAL STRATEGY",
-  "MANAGEMENT",
-  "MODERN SOLUTIONS",
-  "THE CREATIVE CURRENT",
+export const legalLinks: NavLink[] = [
+  { label: "Privacy Policy", to: "/privacy" },
+  { label: "Terms", to: "/terms" },
 ];
