@@ -7,9 +7,9 @@ import { Faq } from "./sections/Faq";
 import { Pricing as WebsitePricing } from "./sections/Pricing";
 
 const sections = [
-  { href: "#ai-teams", label: "AI Teams" },
-  { href: "#websites", label: "Websites" },
   { href: "#personal-website", label: "Personal Website" },
+  { href: "#websites", label: "Websites" },
+  { href: "#ai-teams", label: "AI Teams" },
   { href: "#care", label: "Care plans" },
 ];
 
@@ -39,8 +39,8 @@ export function Pricing() {
           </nav>
         </div>
       </section>
-      <AiTeamPricing />
       <WebsitePricing />
+      <AiTeamPricing />
       <Care />
       <Faq />
       <LeadForm id="pricing-get-in-touch" source="pricing" />
