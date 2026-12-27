@@ -9,7 +9,7 @@ export function Terms() {
   return (
     <LegalLayout
       title="Terms of Service"
-      lastUpdated="26 December 2026"
+        lastUpdated="27 December 2026"
       intro={`These terms govern your use of this website (${siteInfo.name}). They don't cover the specific terms of any paid design, development, or management services, or any AI Team subscription. Those are set out separately in a written quote or agreement between you and us.`}
     >
       <LegalSection heading="Acceptance of Terms">
@@ -44,8 +44,8 @@ export function Terms() {
 
       <LegalSection heading="Website Projects">
         <p>
-          Website packages are once-off fees paid in three milestones: 50% deposit to start, 25% at staging sign-off and
-          25% before launch. Care plans are billed monthly.
+          Business website packages are once-off fees paid in three milestones, with 50% to start, 25% at staging sign-off and
+          25% before launch. The Personal Website package is paid 50% to start and 50% before launch. Care plans are billed monthly.
         </p>
       </LegalSection>
 
@@ -57,7 +57,7 @@ export function Terms() {
           <li>Outbound emails and WhatsApp messages are prepared as drafts. You are responsible for reviewing each one before you approve and send it.</li>
           <li>There is no fee to upgrade from Starter to Growth.</li>
           <li>We waive the setup fee on a three-month quarterly prepayment, or on Founding Partner terms, which require a named case study and two warm introductions.</li>
-          <li>Booking any website package with an AI Team takes 25% off the AI setup fee.</li>
+          <li>Booking a business website package with an AI Team takes 25% off the AI setup fee.</li>
         </ul>
         <p>The fair-use cap is confirmed in your service agreement.</p>
       </LegalSection>

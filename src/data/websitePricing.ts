@@ -1,3 +1,19 @@
+export const personalWebsitePackage = {
+  name: "Personal Website",
+  price: "R4,500",
+  instalment: "R2,250",
+  summary: "For individuals who want a simple, one-page website.",
+  included: [
+    "One mobile-friendly page with a short bio, photos and a few sections about your work.",
+    "Contact links for email, WhatsApp or your social profiles, and connection to the domain you already own.",
+    "One round of revisions. Extra changes are quoted separately.",
+  ],
+  content: "You supply your own text and photos.",
+  hosting: "We confirm hosting arrangements with you before work starts.",
+  exclusions: "Extra pages, online shops, booking systems, AI services and copywriting are outside this package.",
+  cta: "Discuss my personal website",
+};
+
 export const websitePackages = [
   {
     name: "Basic",

@@ -14,7 +14,7 @@ type CtaProps = {
   className?: string;
 };
 
-export function BookCallLink({ placement, onClick, className = primaryButton }: CtaProps) {
+export function BookCallLink({ placement, onClick, className = primaryButton, label = "Book a Free 15-Min Discovery Call" }: CtaProps & { label?: string }) {
   return (
     <a
       href={discoveryCallUrl}
@@ -23,7 +23,7 @@ export function BookCallLink({ placement, onClick, className = primaryButton }: 
       onClick={onClick ?? (() => trackSiteEvent("discovery_call_click", { placement }))}
       className={className}
     >
-      Book a Free 15-Min Discovery Call
+      {label}
     </a>
   );
 }

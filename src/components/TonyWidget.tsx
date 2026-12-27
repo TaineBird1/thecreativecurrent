@@ -16,7 +16,7 @@ const quickReplies: { label: string; response: string }[] = [
   {
     label: "Pricing",
     response:
-      "Websites start from R12,500 once-off, with care plans from R950/mo. AI Teams start at R4,500/mo plus R2,500 setup. The Pricing page has every package, including GBP and USD for AI Teams.",
+      "A Personal Website is R4,500 once-off. Business websites start from R12,500 once-off, with care plans from R950/mo. AI Teams start at R4,500/mo plus R2,500 setup. The Pricing page has every package, including GBP and USD for AI Teams.",
   },
   {
     label: "Time Frames",
