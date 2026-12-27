@@ -275,7 +275,7 @@ a.btn{text-decoration:none}
 .phone-device{position:absolute;bottom:7px;right:0;width:27%;max-width:160px;min-width:84px;background:#11131a;border:1px solid #777;padding:5px;border-radius:14px;box-shadow:0 9px 20px #0006;overflow:hidden}
 .phone-notch{position:absolute;top:4px;left:30%;width:40%;height:5px;background:#11131a;border-radius:6px;z-index:2}.phone-screen{background:#f8f7f0;color:#14324a;border-radius:9px;overflow:hidden;font-family:Arial,sans-serif}
 .phone-brand{font-size:clamp(7px,.75vw,11px);font-weight:600;padding:10px 6px 5px;line-height:1.05;position:relative}.phone-brand span{position:absolute;right:6px;top:12px}
-.phone-hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:5px;padding:13px 7px;background:linear-gradient(120deg,#183248ce,#172c3f45),url(champagne-holidays.webp) 18% 60%/400%;color:white;min-height:87px}
+.phone-hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:5px;padding:13px 7px;background:linear-gradient(120deg,#183248ce,#172c3f45),url(champagne-holidays.webp) 0% 72%/500%;color:white;min-height:87px}
 .phone-hero>span{font-size:6px;letter-spacing:.04em}.phone-hero strong{font-family:Georgia,serif;font-size:clamp(12px,1.55vw,22px);line-height:1.1}
 .phone-hero .phone-faux-button{background:#fff;color:#173754;padding:4px;font-size:6px;letter-spacing:0;border-radius:1px}
 .phone-bottom{display:flex;flex-direction:column;padding:8px 6px;gap:4px;font-size:7px;line-height:1.2}.phone-bottom b{font-size:9px}.phone-bottom i{height:4px;background:#dadfdc;width:100%}.phone-bottom i:last-child{width:65%}
