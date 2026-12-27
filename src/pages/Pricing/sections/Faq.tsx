@@ -8,7 +8,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "What is the difference between an AI Agent and an AI Team?",
         answer:
-          "An AI Agent does one job, such as qualifying a lead or drafting a follow-up. Your AI Team is the set of agents we build, connect and run for you. Starter has 3 agents and Growth has 5.",
+          "An AI Agent does one job, such as qualifying a lead or drafting a follow-up. Your AI Team is the set of agents we build, connect and run for you. Starter has 3 agents and Growth has 5. Managed Website Team adds website management, content and receptionist support.",
       },
       {
         question: "Will AI message my customers without me knowing?",
@@ -23,17 +23,17 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "When do I start paying the monthly fee?",
         answer:
-          "Month 1 starts on the day your AI Team goes live. We go live within 10 business days of your kickoff call, or Month 2 is free.",
+          "For Starter and Growth, Month 1 starts at go-live, within 10 business days of kickoff or Month 2 is free. Managed Website Team launch terms are agreed separately.",
       },
       {
         question: "Can I cancel or upgrade?",
         answer:
-          "After Month 1 you are month-to-month. You can move from Starter to Growth at any time with no upgrade fee.",
+          "Starter and Growth are month-to-month after Month 1. You can move from Starter to Growth with no upgrade fee. Managed Website Team terms are agreed separately.",
       },
       {
         question: "How do I avoid the setup fee?",
         answer:
-          "Prepay three months, or join as a Founding Partner with a named case study and two warm introductions. If you are booking a website too, the Launch Bundle takes 25% off the AI setup fee.",
+          "For Starter and Growth, prepay three months to waive the setup fee, or take the Website + AI Team Launch Bundle for 25% off setup. Managed Website Team has separate setup pricing. Offers do not stack.",
       },
     ],
   },
@@ -62,7 +62,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "Do you work with clients outside South Africa?",
         answer:
-          "Yes. We work remotely with UK and international businesses. AI Teams have set prices in rand, pounds and dollars, and international website projects are quoted in your currency.",
+          "Yes. We work remotely with UK and international businesses. Starter and Growth have prices in rand, pounds and dollars. Managed Website Team is priced in rand in South Africa and pounds internationally; website projects are quoted in your currency.",
       },
     ],
   },

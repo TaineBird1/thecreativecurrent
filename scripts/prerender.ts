@@ -1,4 +1,4 @@
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { canonicalUrl, PAGE_SEO, type PageSeo } from "../src/lib/seoMeta.ts";
@@ -96,6 +96,11 @@ for (const [route, seo] of Object.entries(PAGE_SEO)) {
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, html);
   console.log(`prerendered ${route} -> ${path.relative(process.cwd(), file)}`);
+}
+
+// Reuse the real portfolio screenshots already tracked in the React site.
+for (const name of ["champagne-holidays.webp", "cervinia-travel-services.webp", "biteza.webp"]) {
+  await copyFile(path.resolve("src/assets/work", name), path.join(DIST, "studio-assets", name));
 }
 
 // Overlay the approved Studio Edition on the existing Vite build. The original

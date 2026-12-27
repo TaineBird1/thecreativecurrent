@@ -8,24 +8,24 @@ export type PageSeo = {
 
 export const PAGE_SEO = {
   "/": {
-    title: "Websites & Managed AI Agents | The Creative Current",
+    title: "Custom Websites & Managed AI Teams | The Creative Current",
     description:
-      "High-converting websites and Managed AI Agents, built as your dedicated AI Team. For businesses in South Africa, the UK and beyond. AI Teams from R4,500/mo.",
+      "Custom website design and development, and human-approved managed AI teams for enquiries, follow-ups, SEO and website updates. Choose either service or both.",
   },
   "/pricing": {
-    title: "Pricing: AI Teams & Websites | The Creative Current",
+    title: "Pricing: Websites & AI Teams | The Creative Current",
     description:
-      "AI Teams from R4,500, £500 or $650 a month. Websites from R12,500 once-off, with care plans from R950/mo. Compare every package and its terms.",
+      "Websites from R12,500 once-off, with care plans from R950/mo. AI Teams from R4,500, £500 or $650 a month. Compare every package and its terms.",
   },
   "/ai-teams/hospitality": {
-    title: "AI Agents for Hospitality | The Creative Current",
+    title: "Custom Websites & AI Teams for Hospitality & Travel | The Creative Current",
     description:
-      "A managed AI Team for guest houses, lodges and travel operators. Qualify enquiries 24/7, prepare quotes and approve every email and WhatsApp before it sends.",
+      "Custom hospitality and travel websites, plus managed AI teams for enquiries, quotes, follow-ups, SEO and website care. Choose one or both.",
   },
   "/ai-teams/trades": {
-    title: "AI Agents for Trades & Solar | The Creative Current",
+    title: "Custom Websites & AI Teams for Trades & Solar | The Creative Current",
     description:
-      "A managed AI Team for solar installers, plumbers, electricians and contractors. Qualify jobs 24/7, prepare quotes and approve every follow-up before it sends.",
+      "Custom websites for trades and solar businesses, plus managed AI teams for enquiries, quotes, follow-ups, SEO and website care. Choose one or both.",
   },
   "/appointment-booking": {
     title: "Book a 15-Min Discovery Call | The Creative Current",

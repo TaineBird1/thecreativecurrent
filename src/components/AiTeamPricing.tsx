@@ -49,7 +49,7 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-[5fr_7fr]">
+        <div className="mt-10 grid gap-5 lg:grid-cols-3">
           {aiTeamPlans.map(({ name, agentCount, flagship, summary, includes, agents, prices }) => (
             <article
               key={name}
@@ -60,7 +60,7 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h3 className="text-2xl font-semibold">{name}</h3>
                 <p className="text-sm font-medium text-foreground/80">
-                  {agentCount} AI Agents{flagship && ", our flagship"}
+                  {flagship ? "Our flagship · Fully managed" : `${agentCount} AI Agents`}
                 </p>
               </div>
               <p className="mt-3 max-w-md text-foreground/75">{summary}</p>
@@ -68,6 +68,7 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
                 <span className="text-5xl font-semibold tracking-tight tabular-nums">{prices[currency].monthly}</span>
                 <span className="text-lg text-foreground/75">/mo</span>
                 <span className="mt-2 block text-foreground/75">+ {prices[currency].setup} setup</span>
+                {flagship && currency === "USD" && <span className="block text-sm text-muted-foreground">International price in GBP; no USD price set.</span>}
               </p>
               {includes && <p className="mt-8 font-semibold">{includes}</p>}
               <dl className={`mb-9 space-y-5 ${includes ? "mt-4" : "mt-8"}`}>
@@ -79,7 +80,8 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
                 ))}
               </dl>
               <BookCallLink
-                placement={`ai_pricing_${flagship ? "growth" : "starter"}`}
+                ai
+                placement={`ai_pricing_${flagship ? "managed" : agentCount === 5 ? "growth" : "starter"}`}
                 onClick={
                   mode
                     ? () => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "pricing" })
@@ -105,11 +107,12 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
             onClick={() => trackSiteEvent("ai_team_pdf_click")}
             className={`shrink-0 ${secondaryButton}`}
           >
-            Download AI Teams Packages PDF
+            Download Starter & Growth Packages PDF
           </a>
         </div>
 
-        <h3 className="mt-16 text-2xl font-semibold">What you can hold us to</h3>
+        <h3 className="mt-16 text-2xl font-semibold">Existing Starter &amp; Growth offers</h3>
+        <p className="mt-3 text-muted-foreground">Guarantees, setup waivers, bundle discounts and upgrade offers apply to Starter and Growth only. Managed Website Team terms are agreed separately. All plans require human approval of outbound messages.</p>
         <dl className="mt-6 grid gap-x-10 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
           {subscriptionTerms(currency).map(({ title, detail }) => (
             <div key={title} className="border-t border-white/20 pt-4">
