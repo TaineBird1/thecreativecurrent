@@ -19,7 +19,8 @@ export function Contact() {
           . We’re in Durban and work Monday to Friday, 9am to 6pm.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
-          <BookCallLink placement="contact" />
+          <BookCallLink ai placement="contact_ai" />
+          <BookCallLink placement="contact_website" />
           <ProjectBriefLink placement="contact" />
         </div>
       </PageIntro>

@@ -9,7 +9,7 @@ export function Privacy() {
   return (
     <LegalLayout
       title="Privacy Policy"
-      lastUpdated="26 December 2026"
+      lastUpdated="27 December 2026"
       intro={`This policy explains what personal information ${siteInfo.name} collects through this website, why we collect it, and how it's handled. For privacy requests, contact us using the details below.`}
     >
       <LegalSection heading="Information We Collect">
@@ -26,7 +26,7 @@ export function Privacy() {
           to delete them at any time.
         </p>
         <p>
-          When you book a call through Cal.com, that service handles your booking information. The homepage project brief is prepared in your browser; it is not submitted to us until you choose to send it through WhatsApp or email. The estimator uses example values in your browser and does not send a quote or collect payment.
+          When you book a call through Cal.com, that service handles your booking information. Project briefs are submitted through Tally, which processes the information you enter so we can respond to your enquiry. The estimator uses example values in your browser and does not send a quote or collect payment.
         </p>
         <p>
           We also collect usage data, such as pages viewed, links clicked, approximate location, device and browser
@@ -47,9 +47,9 @@ export function Privacy() {
 
       <LegalSection heading="How We Store & Protect Your Information">
         <p>
-          Information submitted through our forms is stored in a secure, access-controlled database
+          Information submitted through our website’s own forms is stored in a secure, access-controlled database
           (provided by Supabase) and email notifications are sent via a transactional email provider
-          (Resend). This website itself is hosted on Vercel. Access to your information is limited to
+          (Resend). Project briefs submitted through Tally are handled by Tally. This website itself is hosted on Vercel. Access to your information is limited to
           the people at {siteInfo.name} who need it to respond to you or deliver a service.
         </p>
       </LegalSection>
@@ -64,6 +64,7 @@ export function Privacy() {
           <li><strong className="text-foreground">PostHog</strong>: product analytics</li>
           <li><strong className="text-foreground">VitalSentinel</strong>: website performance monitoring and analytics</li>
           <li><strong className="text-foreground">Cal.com</strong>: discovery call bookings</li>
+          <li><strong className="text-foreground">Tally</strong>: project brief form submissions</li>
 
           <li><strong className="text-foreground">WhatsApp</strong>: messages, if you choose to contact us there</li>
         </ul>

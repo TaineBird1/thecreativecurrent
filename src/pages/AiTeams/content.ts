@@ -2,9 +2,9 @@ export const aiTeamPages = {
   hospitality: {
     path: "/ai-teams/hospitality",
     label: "Hospitality",
-    headline: "Managed AI Agents for hospitality, built as your AI Team",
+    headline: "Custom websites and managed AI teams for hospitality & travel",
     introduction:
-      "Guests enquire at 10pm and book with whoever answers first. Your AI Team qualifies every enquiry, prices the stay and has a reply ready for your approval.",
+      "We design beautiful travel websites and provide managed AI teams that capture guest enquiries, prepare quotes and replies for approval, and keep your site improving. Choose either service or both.",
     summary: "For guest houses, lodges, hotels and travel operators that lose bookings to slow replies.",
     uses: [
       { title: "Late-night enquiries", detail: "Dates, guest numbers and room needs are captured while your front desk is closed." },
@@ -15,9 +15,9 @@ export const aiTeamPages = {
   trades: {
     path: "/ai-teams/trades",
     label: "Trades & Solar",
-    headline: "Managed AI Agents for trades and solar, built as your AI Team",
+    headline: "Custom websites and managed AI teams for trades & solar",
     introduction:
-      "You can’t quote from a roof. Your AI Team qualifies each job while you’re on site, prepares the quote and has the follow-up ready for your approval.",
+      "We design custom trade and solar websites and provide managed AI teams that capture job enquiries, prepare quotes and follow-ups for approval, and keep your site improving. Choose either service or both.",
     summary: "For solar installers, plumbers, electricians and contractors who quote after hours.",
     uses: [
       { title: "Enquiries that land mid-job", detail: "Job type, location and urgency are captured, so you know which leads to ring first." },
@@ -58,7 +58,7 @@ export const aiTeamPlans = [
   {
     name: "Growth AI Team",
     agentCount: 5,
-    flagship: true,
+    flagship: false,
     summary: "Turn enquiries into quotes and deposits, then bring past clients back.",
     includes: "Everything in Starter, plus:",
     agents: [
@@ -75,6 +75,25 @@ export const aiTeamPlans = [
       ZAR: { monthly: "R7,500", setup: "R3,500" },
       GBP: { monthly: "£850", setup: "£500" },
       USD: { monthly: "$1,100", setup: "$650" },
+    },
+  },
+  {
+    name: "Managed Website Team",
+    agentCount: null,
+    flagship: true,
+    summary: "Your website and customer journey, managed every month.",
+    includes: "Everything in Growth, plus:",
+    agents: [
+      { name: "Receptionist", detail: "Answers questions and prepares bookings for human review." },
+      { name: "SEO & content", detail: "Two SEO content pieces each month." },
+      { name: "Website manager", detail: "Up to four routine website edits each month, website care, and website and enquiry-form monitoring." },
+      { name: "Conversion & reporting", detail: "One conversion improvement recommendation per month and one weekly report." },
+      { name: "AI usage included", detail: "Agreed fair-use cap; no client AI accounts or API keys required." },
+    ],
+    prices: {
+      ZAR: { monthly: "R12,500", setup: "R5,000" },
+      GBP: { monthly: "£1,350", setup: "£750" },
+      USD: { monthly: "£1,350", setup: "£750" },
     },
   },
 ];
@@ -102,9 +121,5 @@ export function subscriptionTerms(currency: Currency) {
       title: `${zero} setup on quarterly prepay`,
       detail: "Pay three months upfront and we waive the setup fee.",
     },
-    {
-      title: `${zero} setup for Founding Partners`,
-      detail: "We waive setup in return for a named case study and two warm introductions.",
-    },
-  ];
+   ];
 }
