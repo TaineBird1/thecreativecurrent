@@ -18,7 +18,8 @@ export function WebsiteSummary() {
           <Link to="/pricing#websites" className={`mt-8 ${secondaryButton}`}>Compare website packages</Link>
         </div>
         <div>
-          <ul className="border-b border-white/20">
+          <PersonalWebsitePackage summary />
+          <ul className="mt-8 border-b border-white/20">
             {websitePackages.map(({ name, summary, price }) => (
               <li key={name} className="grid gap-x-8 gap-y-2 border-t border-white/20 py-6 sm:grid-cols-[1fr_auto]">
                 <div>
@@ -41,7 +42,6 @@ export function WebsiteSummary() {
               </li>
             ))}
           </ul>
-          <PersonalWebsitePackage summary />
         </div>
       </div>
     </section>
