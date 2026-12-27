@@ -9,14 +9,13 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
         <div>
           <h1 className="text-[2.6rem] leading-[1.03] font-semibold tracking-[-0.035em] text-balance sm:text-6xl xl:text-7xl">
-            Websites & Managed AI Agents, built as your dedicated AI Team
+            We build your website. Then we run it.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed xl:max-w-[32rem] text-foreground/80">
-            We build the website that brings enquiries in, then run the AI Agents that qualify them, draft the
-            follow-ups and prepare the quotes. You approve every message.
+            A managed AI team answers enquiries, follows up with customers, improves your search visibility and keeps your website up to date. You get a weekly report and stay in control.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <BookCallLink placement="hero" />
+            <BookCallLink ai placement="hero" />
             <ProjectBriefLink placement="hero" />
           </div>
           <p className="mt-7 text-foreground/70">

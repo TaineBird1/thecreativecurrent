@@ -1,4 +1,4 @@
-import { discoveryCallUrl, projectBriefUrl } from "../data/links";
+import { aiDiscoveryCallUrl, discoveryCallUrl, projectBriefUrl } from "../data/links";
 import { trackSiteEvent } from "../lib/siteEvents";
 
 const base =
@@ -9,21 +9,22 @@ export const secondaryButton = `${base} border border-white/35 text-foreground h
 type CtaProps = {
   /** Where on the page the link sits, for analytics. */
   placement: string;
+  ai?: boolean;
   /** Overrides the default analytics event. */
   onClick?: () => void;
   className?: string;
 };
 
-export function BookCallLink({ placement, onClick, className = primaryButton }: CtaProps) {
+export function BookCallLink({ placement, onClick, className = primaryButton, ai = false }: CtaProps) {
   return (
     <a
-      href={discoveryCallUrl}
+      href={ai ? aiDiscoveryCallUrl : discoveryCallUrl}
       target="_blank"
       rel="noopener"
-      onClick={onClick ?? (() => trackSiteEvent("discovery_call_click", { placement }))}
+      onClick={onClick ?? (() => trackSiteEvent(ai ? "ai_team_discovery_call_click" : "discovery_call_click", { placement }))}
       className={className}
     >
-      Book a Free 15-Min Discovery Call
+      {ai ? "Book a free 15-min AI call" : "Book a free 15-min website call"}
     </a>
   );
 }
