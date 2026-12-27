@@ -47,7 +47,8 @@ export function LeadForm({ id, source }: LeadFormProps) {
             In 15 minutes we’ll tell you whether you need a website, an AI Team or both, and what it will cost.
           </p>
           <div className="mt-8 flex flex-col items-stretch gap-3 sm:items-start">
-            <BookCallLink placement={`${source}_form`} />
+            <BookCallLink ai placement={`${source}_form_ai`} />
+            <BookCallLink placement={`${source}_form_website`} />
             <ProjectBriefLink placement={`${source}_form`} />
           </div>
           <p className="mt-8 text-muted-foreground">

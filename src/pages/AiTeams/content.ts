@@ -58,7 +58,7 @@ export const aiTeamPlans = [
   {
     name: "Growth AI Team",
     agentCount: 5,
-    flagship: true,
+    flagship: false,
     summary: "Turn enquiries into quotes and deposits, then bring past clients back.",
     includes: "Everything in Starter, plus:",
     agents: [
@@ -75,6 +75,25 @@ export const aiTeamPlans = [
       ZAR: { monthly: "R7,500", setup: "R3,500" },
       GBP: { monthly: "£850", setup: "£500" },
       USD: { monthly: "$1,100", setup: "$650" },
+    },
+  },
+  {
+    name: "Managed Website Team",
+    agentCount: null,
+    flagship: true,
+    summary: "Your website and customer journey, managed every month.",
+    includes: "Everything in Growth, plus:",
+    agents: [
+      { name: "Receptionist", detail: "Answers questions and prepares bookings for human review." },
+      { name: "SEO & content", detail: "Two SEO content pieces each month." },
+      { name: "Website manager", detail: "Up to four routine website edits each month, website care, and website and enquiry-form monitoring." },
+      { name: "Conversion & reporting", detail: "One conversion improvement recommendation per month and one weekly report." },
+      { name: "AI usage included", detail: "Agreed fair-use cap; no client AI accounts or API keys required." },
+    ],
+    prices: {
+      ZAR: { monthly: "R12,500", setup: "R5,000" },
+      GBP: { monthly: "£1,350", setup: "£750" },
+      USD: { monthly: "£1,350", setup: "£750" },
     },
   },
 ];
@@ -102,9 +121,5 @@ export function subscriptionTerms(currency: Currency) {
       title: `${zero} setup on quarterly prepay`,
       detail: "Pay three months upfront and we waive the setup fee.",
     },
-    {
-      title: `${zero} setup for Founding Partners`,
-      detail: "We waive setup in return for a named case study and two warm introductions.",
-    },
-  ];
+   ];
 }

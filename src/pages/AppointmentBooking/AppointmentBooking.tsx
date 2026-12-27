@@ -16,7 +16,8 @@ export function AppointmentBooking() {
           fits. If none does, we’ll say so.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
-          <BookCallLink placement="booking" />
+          <BookCallLink ai placement="booking_ai" />
+          <BookCallLink placement="booking_website" />
           <ProjectBriefLink placement="booking" />
         </div>
       </PageIntro>

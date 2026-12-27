@@ -8,9 +8,9 @@ export type PageSeo = {
 
 export const PAGE_SEO = {
   "/": {
-    title: "Websites & Managed AI Agents | The Creative Current",
+    title: "We build your website. Then we run it. | The Creative Current",
     description:
-      "High-converting websites and Managed AI Agents, built as your dedicated AI Team. For businesses in South Africa, the UK and beyond. AI Teams from R4,500/mo.",
+      "The Creative Current builds and manages websites with a human-approved AI team for enquiries, follow-ups, SEO, updates and weekly reports.",
   },
   "/pricing": {
     title: "Pricing: AI Teams & Websites | The Creative Current",
@@ -18,14 +18,14 @@ export const PAGE_SEO = {
       "AI Teams from R4,500, £500 or $650 a month. Websites from R12,500 once-off, with care plans from R950/mo. Compare every package and its terms.",
   },
   "/ai-teams/hospitality": {
-    title: "AI Agents for Hospitality | The Creative Current",
+    title: "Managed websites for hospitality & travel | The Creative Current",
     description:
-      "A managed AI Team for guest houses, lodges and travel operators. Qualify enquiries 24/7, prepare quotes and approve every email and WhatsApp before it sends.",
+      "We build or take over hospitality websites and manage enquiries, quotes, follow-ups, SEO, updates and weekly reports.",
   },
   "/ai-teams/trades": {
-    title: "AI Agents for Trades & Solar | The Creative Current",
+    title: "Managed websites for trades & solar | The Creative Current",
     description:
-      "A managed AI Team for solar installers, plumbers, electricians and contractors. Qualify jobs 24/7, prepare quotes and approve every follow-up before it sends.",
+      "We build or take over trades and solar websites and manage enquiries, quotes, follow-ups, SEO, updates and weekly reports.",
   },
   "/appointment-booking": {
     title: "Book a 15-Min Discovery Call | The Creative Current",

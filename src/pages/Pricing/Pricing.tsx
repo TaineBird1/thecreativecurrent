@@ -23,7 +23,7 @@ export function Pricing() {
             Every price, before you call us
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-foreground/80">
-            Managed AI Agents on a monthly fee. Websites on a once-off fee. Take both and the AI setup costs 25% less.
+            Managed AI Agents on a monthly fee. Websites on a once-off fee. Pair a website package with Starter or Growth and the AI setup costs 25% less. Managed Website Team has separate setup pricing.
           </p>
           <nav aria-label="On this page" className="mt-8">
             <ul className="flex flex-wrap gap-x-8 gap-y-2">
