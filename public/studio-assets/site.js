@@ -26,7 +26,7 @@ function renderAi(){
 // Do not attach unverified hidden-field parameters or personal information to a Tally URL.
 function project(){window.location.assign(config.tallyUrl);}
 function discovery(service="",tier=""){
- const ai=Boolean(tier)||/ai|automation|bundle/i.test(service);
+ const ai=/^(starter|growth)$/i.test(tier)||/\b(ai|automation|bundle)\b/i.test(service);
  window.location.assign(ai?config.aiCalUrl:config.calUrl);
 }
 document.querySelectorAll('a[data-booking]').forEach(link=>{
