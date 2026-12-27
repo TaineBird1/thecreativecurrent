@@ -9,6 +9,7 @@ import { Pricing as WebsitePricing } from "./sections/Pricing";
 const sections = [
   { href: "#ai-teams", label: "AI Teams" },
   { href: "#websites", label: "Websites" },
+  { href: "#personal-website", label: "Personal Website" },
   { href: "#care", label: "Care plans" },
 ];
 
@@ -23,7 +24,7 @@ export function Pricing() {
             Every price, before you call us
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-foreground/80">
-            Managed AI Agents on a monthly fee. Websites on a once-off fee. Take both and the AI setup costs 25% less.
+            Managed AI Agents on a monthly fee. Websites on a once-off fee. Pair a business website package with an AI Team and the AI setup costs 25% less.
           </p>
           <nav aria-label="On this page" className="mt-8">
             <ul className="flex flex-wrap gap-x-8 gap-y-2">

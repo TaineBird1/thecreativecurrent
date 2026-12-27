@@ -160,3 +160,20 @@ a.btn{text-decoration:none}
 @media(max-width:600px){.legal-content{padding-block:34px}.legal-content .legal-intro{font-size:18px}.legal-content section p{font-size:16px}.legal-header{padding-block:13px}}
 
 .anchor-alias{display:block;scroll-margin-top:100px}.industry-links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.7rem;font-size:.9rem}.industry-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.care a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+.personal-website {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(18px, 4vw, 48px);
+  margin-top: 32px;
+  scroll-margin-top: 24px;
+}
+.personal-website h3 { margin-bottom: 8px; }
+.personal-website .price-amount { margin-block: 16px 4px; }
+.personal-website-details { display: grid; gap: 12px; }
+.personal-website-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+@media (max-width: 780px) {
+  .personal-website { grid-template-columns: 1fr; }
+  .personal-website-actions .btn { width: 100%; }
+}

@@ -1,11 +1,12 @@
 import { websitePackages, websitePaymentTerms } from "../../../data/websitePricing";
 import { secondaryButton } from "../../../components/CtaLinks";
+import { PersonalWebsitePackage } from "../../../components/PersonalWebsitePackage";
 
 export function Pricing() {
   return (
     <section id="websites" aria-labelledby="websites-title" className="scroll-mt-20 border-t border-white/15 px-6 py-20 sm:px-10 md:py-28">
       <div className="mx-auto max-w-6xl">
-        <h2 id="websites-title" className="text-4xl font-semibold tracking-tight sm:text-5xl">Website packages</h2>
+        <h2 id="websites-title" className="text-4xl font-semibold tracking-tight sm:text-5xl">Business website packages</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
           Once-off project fees in rand. International projects are quoted in your currency on the discovery call.
         </p>
@@ -36,6 +37,7 @@ export function Pricing() {
             </li>
           ))}
         </ol>
+        <PersonalWebsitePackage />
       </div>
     </section>
   );
