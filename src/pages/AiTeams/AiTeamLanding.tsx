@@ -38,6 +38,7 @@ export function AiTeamLanding({ mode }: { mode: AiTeamMode }) {
               <p className="mt-6 max-w-xl text-lg leading-relaxed xl:max-w-[32rem] text-foreground/80">{page.introduction}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <BookCallLink
+                  ai
                   placement="hero"
                   onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "hero" })}
                 />
@@ -80,6 +81,7 @@ export function AiTeamLanding({ mode }: { mode: AiTeamMode }) {
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <BookCallLink
+              ai
               placement="footer"
               onClick={() => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "footer" })}
             />

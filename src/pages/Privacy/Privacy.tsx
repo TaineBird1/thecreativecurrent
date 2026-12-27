@@ -9,7 +9,7 @@ export function Privacy() {
   return (
     <LegalLayout
       title="Privacy Policy"
-      lastUpdated="26 December 2026"
+      lastUpdated="27 December 2026"
       intro={`This policy explains what personal information ${siteInfo.name} collects through this website, why we collect it, and how it's handled. For privacy requests, contact us using the details below.`}
     >
       <LegalSection heading="Information We Collect">
@@ -21,12 +21,7 @@ export function Privacy() {
           <li>Any dates, files, or additional messages you choose to share</li>
         </ul>
         <p>
-          On our multi-step enquiry form, we save your details once you have entered a valid name, email address and
-          phone number, even if you leave before pressing Submit. We use them only to follow up on that enquiry. Ask us
-          to delete them at any time.
-        </p>
-        <p>
-          When you book a call through Cal.com, that service handles your booking information. The homepage project brief is prepared in your browser; it is not submitted to us until you choose to send it through WhatsApp or email. The estimator uses example values in your browser and does not send a quote or collect payment.
+          When you book a call through Cal.com, that service handles your booking information. Enquiries and project briefs are submitted through Tally, which processes the information you provide so we can respond. The estimator uses example values in your browser and does not send a quote or collect payment.
         </p>
         <p>
           We also collect usage data, such as pages viewed, links clicked, approximate location, device and browser
@@ -47,9 +42,9 @@ export function Privacy() {
 
       <LegalSection heading="How We Store & Protect Your Information">
         <p>
-          Information submitted through our forms is stored in a secure, access-controlled database
+          Information previously submitted through our own website forms is stored in a secure, access-controlled database
           (provided by Supabase) and email notifications are sent via a transactional email provider
-          (Resend). This website itself is hosted on Vercel. Access to your information is limited to
+          (Resend). New public enquiry form submissions are collected through Tally. This website itself is hosted on Vercel. Access to your information is limited to
           the people at {siteInfo.name} who need it to respond to you or deliver a service.
         </p>
       </LegalSection>
@@ -64,6 +59,7 @@ export function Privacy() {
           <li><strong className="text-foreground">PostHog</strong>: product analytics</li>
           <li><strong className="text-foreground">VitalSentinel</strong>: website performance monitoring and analytics</li>
           <li><strong className="text-foreground">Cal.com</strong>: discovery call bookings</li>
+          <li><strong className="text-foreground">Tally</strong>: enquiry form submissions</li>
 
           <li><strong className="text-foreground">WhatsApp</strong>: messages, if you choose to contact us there</li>
         </ul>

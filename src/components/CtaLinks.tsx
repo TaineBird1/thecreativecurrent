@@ -1,4 +1,4 @@
-import { discoveryCallUrl, projectBriefUrl } from "../data/links";
+import { aiDiscoveryCallUrl, discoveryCallUrl, projectBriefUrl } from "../data/links";
 import { trackSiteEvent } from "../lib/siteEvents";
 
 const base =
@@ -14,13 +14,14 @@ type CtaProps = {
   className?: string;
 };
 
-export function BookCallLink({ placement, onClick, className = primaryButton, label = "Book a Free 15-Min Discovery Call" }: CtaProps & { label?: string }) {
+export function BookCallLink({ placement, onClick, className = primaryButton, ai = false, label = ai ? "Book an AI team call" : "Book a website call" }: CtaProps & { label?: string; ai?: boolean }) {
   return (
     <a
-      href={discoveryCallUrl}
+      href={ai ? aiDiscoveryCallUrl : discoveryCallUrl}
+      data-booking={ai ? "ai" : "website"}
       target="_blank"
       rel="noopener"
-      onClick={onClick ?? (() => trackSiteEvent("discovery_call_click", { placement }))}
+      onClick={onClick ?? (() => trackSiteEvent(ai ? "ai_team_discovery_call_click" : "discovery_call_click", { placement }))}
       className={className}
     >
       {label}
@@ -28,14 +29,15 @@ export function BookCallLink({ placement, onClick, className = primaryButton, la
   );
 }
 
-export function ProjectBriefLink({ placement, onClick, className = secondaryButton }: CtaProps) {
+export function ProjectBriefLink({ placement, onClick, className = secondaryButton, label = "Send an enquiry" }: CtaProps & { label?: string }) {
   return (
     <a
       href={projectBriefUrl}
+      data-brief=""
       onClick={onClick ?? (() => trackSiteEvent("project_brief_click", { placement }))}
       className={className}
     >
-      Submit Project Brief
+      {label}
     </a>
   );
 }

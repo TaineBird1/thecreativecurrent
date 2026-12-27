@@ -1,3 +1,4 @@
+import { ProjectBriefLink } from "../../../components/CtaLinks";
 import { carePlans } from "../../../data/websitePricing";
 
 export function Care() {
@@ -25,12 +26,11 @@ export function Care() {
             </li>
           ))}
         </ul>
-        <a
-          href="#pricing-get-in-touch"
+        <ProjectBriefLink
+          placement="care_pricing"
+          label="Ask about a care plan"
           className="mt-8 inline-flex min-h-12 items-center rounded-full bg-black px-6 font-semibold text-white transition-colors hover:bg-[#00546a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
-        >
-          Ask about a care plan
-        </a>
+        />
       </div>
     </section>
   );

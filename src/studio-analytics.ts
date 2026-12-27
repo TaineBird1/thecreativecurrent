@@ -27,9 +27,9 @@ if (shouldEnableProductionAnalytics()) {
     if (link?.href.startsWith("https://cal.com/")) {
       const placement = link.closest("header") ? "header" : link.closest(".hero,.landing-hero") ? "hero" : link.closest("footer,.closing,.landing-cta") ? "footer" : "content";
       trackSiteEvent("discovery_call_click", { placement });
-      if (industry) trackSiteEvent("ai_team_discovery_call_click", { industry, placement });
+      if (link.dataset.booking === "ai") trackSiteEvent("ai_team_discovery_call_click", { ...(industry ? { industry } : {}), placement });
     }
-    if (button?.dataset.goal) trackSiteEvent("project_brief_click", { placement: "goal_picker", goal: button.dataset.goal });
+    if (link?.hasAttribute("data-brief")) trackSiteEvent("project_brief_click", { placement: link.dataset.goal ? "goal_picker" : "content", ...(link.dataset.goal ? { goal: link.dataset.goal } : {}) });
     if (button?.dataset.market) trackSiteEvent("ai_team_currency_toggle", { currency: ({ za: "ZAR", uk: "GBP", us: "USD" } as Record<string, string>)[button.dataset.market] ?? "ZAR", ...(industry ? { industry } : {}) });
   });
   document.querySelectorAll<HTMLFormElement>("[data-estimator] form").forEach((form) => {

@@ -9,7 +9,7 @@ import {
   type AiTeamMode,
   type Currency,
 } from "../pages/AiTeams/content";
-import { BookCallLink, primaryButton, secondaryButton } from "./CtaLinks";
+import { BookCallLink, ProjectBriefLink, primaryButton, secondaryButton } from "./CtaLinks";
 
 /** AI Team plans, terms and currency toggle. `mode` tags analytics with the industry page. */
 export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
@@ -78,18 +78,16 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
                   </div>
                 ))}
               </dl>
-              <BookCallLink
+              <ProjectBriefLink
                 placement={`ai_pricing_${flagship ? "growth" : "starter"}`}
-                onClick={
-                  mode
-                    ? () => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "pricing" })
-                    : undefined
-                }
+                label={`Enquire about ${name}`}
                 className={`mt-auto ${flagship ? primaryButton : secondaryButton}`}
               />
             </article>
           ))}
         </div>
+
+        <div className="mt-5 flex flex-wrap gap-3"><BookCallLink ai placement="ai_pricing" onClick={mode ? () => trackAiTeamEvent(mode, { name: "ai_team_discovery_call_click", placement: "pricing" }) : undefined} /></div>
 
         <div className="mt-5 flex flex-col gap-5 rounded-3xl border border-border bg-card p-7 sm:p-9 md:flex-row md:items-center md:justify-between">
           <div className="max-w-2xl">
@@ -98,15 +96,19 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
               Pair a business website package with a Starter or Growth AI Team for 25% off the AI setup fee.
             </p>
           </div>
-          <a
-            href={aiTeamsPdfPath}
-            target="_blank"
-            rel="noopener"
-            onClick={() => trackSiteEvent("ai_team_pdf_click")}
-            className={`shrink-0 ${secondaryButton}`}
-          >
-            Download AI Teams Packages PDF
-          </a>
+          <div className="flex min-w-0 flex-col gap-3">
+            <ProjectBriefLink placement="ai_launch_bundle" label="Enquire about the bundle" />
+            <BookCallLink ai placement="ai_bundle_booking" className={secondaryButton} />
+            <a
+              href={aiTeamsPdfPath}
+              target="_blank"
+              rel="noopener"
+              onClick={() => trackSiteEvent("ai_team_pdf_click")}
+              className={`shrink-0 ${secondaryButton}`}
+            >
+              Download AI Teams Packages PDF
+            </a>
+          </div>
         </div>
 
         <h3 className="mt-16 text-2xl font-semibold">What you can hold us to</h3>
