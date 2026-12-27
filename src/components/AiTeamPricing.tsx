@@ -97,7 +97,7 @@ export function AiTeamPricing({ mode }: { mode?: AiTeamMode }) {
           <div className="max-w-2xl">
             <h3 className="text-2xl font-semibold">Website + AI Team Launch Bundle: 25% off AI setup</h3>
             <p className="mt-2 text-muted-foreground">
-              Take any website package with a Starter or Growth AI Team and we take 25% off the AI setup fee.
+              Pair a business website package with a Starter or Growth AI Team for 25% off the AI setup fee.
             </p>
           </div>
           <a

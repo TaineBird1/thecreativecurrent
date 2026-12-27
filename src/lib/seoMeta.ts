@@ -15,7 +15,7 @@ export const PAGE_SEO = {
   "/pricing": {
     title: "Pricing: Websites & AI Teams | The Creative Current",
     description:
-      "Websites from R12,500 once-off, with care plans from R950/mo. AI Teams from R4,500, £500 or $650 a month. Compare every package and its terms.",
+      "Personal websites at R4,500 once-off, business websites from R12,500 and care from R950/mo. AI Teams from R4,500, £500 or $650 a month.",
   },
   "/ai-teams/hospitality": {
     title: "Custom Websites & AI Teams for Hospitality & Travel | The Creative Current",

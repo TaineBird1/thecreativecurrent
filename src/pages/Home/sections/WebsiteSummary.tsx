@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { secondaryButton } from "../../../components/CtaLinks";
+import { PersonalWebsitePackage } from "../../../components/PersonalWebsitePackage";
 import { carePlans, websitePackages } from "../../../data/websitePricing";
 
 export function WebsiteSummary() {
@@ -11,7 +12,7 @@ export function WebsiteSummary() {
             Websites priced once, not forever
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            Fast, mobile-first sites built to turn visitors into enquiries. You pay once-off in three milestones: a 50%
+            Fast, mobile-first business sites built to turn visitors into enquiries. You pay once-off in three milestones: a 50%
             deposit, 25% at staging sign-off and 25% before launch.
           </p>
           <Link to="/pricing#websites" className={`mt-8 ${secondaryButton}`}>Compare website packages</Link>
@@ -40,6 +41,7 @@ export function WebsiteSummary() {
               </li>
             ))}
           </ul>
+          <PersonalWebsitePackage summary />
         </div>
       </div>
     </section>

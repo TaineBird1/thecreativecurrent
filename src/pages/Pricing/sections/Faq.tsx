@@ -33,7 +33,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "How do I avoid the setup fee?",
         answer:
-          "For Starter and Growth, prepay three months to waive the setup fee, or take the Website + AI Team Launch Bundle for 25% off setup. Managed Website Team has separate setup pricing. Offers do not stack.",
+          "For Starter and Growth, prepay three months to waive the setup fee, or pair one with a business website package for 25% off AI setup. Managed Website Team has separate setup pricing. Offers do not stack.",
       },
     ],
   },
@@ -47,12 +47,12 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "How do payments work?",
         answer:
-          "Project fees are split 50/25/25: a 50% deposit to start, 25% at staging sign-off and 25% before launch. We confirm a fixed fee and scope in writing before any work begins.",
+          "Business website fees are split 50/25/25, with 50% to start, 25% at staging sign-off and 25% before launch. The Personal Website is paid in two halves, 50% to start and 50% before launch. We confirm the fee and scope in writing before work begins.",
       },
       {
         question: "What happens after launch?",
         answer:
-          "Every site comes with 90 days of post-launch support. After that you can move onto a care plan from R950 a month for updates, security, uptime checks and backups.",
+          "Business websites come with 90 days of post-launch support. After that you can move onto a care plan from R950 a month for updates, security, uptime checks and backups.",
       },
       {
         question: "Will my site rank on Google?",
@@ -62,7 +62,7 @@ const categories: { title: string; items: AccordionItem[] }[] = [
       {
         question: "Do you work with clients outside South Africa?",
         answer:
-          "Yes. We work remotely with UK and international businesses. Starter and Growth have prices in rand, pounds and dollars. Managed Website Team is priced in rand in South Africa and pounds internationally; website projects are quoted in your currency.",
+          "Yes. We work remotely with UK and international businesses. Starter and Growth have prices in rand, pounds and dollars. Managed Website Team is priced in rand in South Africa and pounds internationally. Business website projects can be quoted in your currency. The Personal Website package is priced in rand.",
       },
     ],
   },
