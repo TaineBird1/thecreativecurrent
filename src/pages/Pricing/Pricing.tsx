@@ -1,3 +1,4 @@
+import { ProjectBriefLink, primaryButton } from "../../components/CtaLinks";
 import { AiTeamPricing } from "../../components/AiTeamPricing";
 import { LeadForm } from "../../components/LeadForm";
 import { useSEO } from "../../lib/seo";
@@ -26,6 +27,7 @@ export function Pricing() {
           <p className="mt-6 max-w-2xl text-lg text-foreground/80">
             Managed AI Agents on a monthly fee. Websites on a once-off fee. Pair a business website package with an AI Team and the AI setup costs 25% less.
           </p>
+          <div className="mt-6"><ProjectBriefLink placement="pricing_intro" className={primaryButton} /></div>
           <nav aria-label="On this page" className="mt-8">
             <ul className="flex flex-wrap gap-x-8 gap-y-2">
               {sections.map(({ href, label }) => (

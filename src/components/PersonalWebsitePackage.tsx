@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { personalWebsitePackage as plan } from "../data/websitePricing";
-import { BookCallLink, secondaryButton } from "./CtaLinks";
+import { BookCallLink, ProjectBriefLink, secondaryButton } from "./CtaLinks";
 
 export function PersonalWebsitePackage({ summary = false }: { summary?: boolean }) {
   return (
@@ -30,7 +30,8 @@ export function PersonalWebsitePackage({ summary = false }: { summary?: boolean 
         )}
       </div>
       <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-        <BookCallLink placement={summary ? "home_personal_website" : "pricing_personal_website"} label={plan.cta} className={secondaryButton} />
+        <ProjectBriefLink placement={summary ? "home_personal_website" : "pricing_personal_website"} label="Enquire about Personal Website" className={secondaryButton} />
+        <BookCallLink placement="personal_website_booking" className="font-semibold text-primary underline underline-offset-4" />
         {summary && (
           <Link to="/pricing#personal-website" className="font-semibold text-primary underline underline-offset-4">
             See Personal Website details

@@ -1,5 +1,5 @@
 import { websitePackages, websitePaymentTerms } from "../../../data/websitePricing";
-import { secondaryButton } from "../../../components/CtaLinks";
+import { ProjectBriefLink, secondaryButton } from "../../../components/CtaLinks";
 import { PersonalWebsitePackage } from "../../../components/PersonalWebsitePackage";
 
 export function Pricing() {
@@ -25,7 +25,7 @@ export function Pricing() {
               <ul className="mt-6 mb-8 list-disc space-y-2 pl-5 text-foreground/80 marker:text-primary">
                 {tier.features.map((feature) => <li key={feature}>{feature}</li>)}
               </ul>
-              <a href="#pricing-get-in-touch" className={`mt-auto ${secondaryButton}`}>Enquire about {tier.name}</a>
+              <ProjectBriefLink placement={`website_pricing_${tier.name.toLowerCase()}`} label={`Enquire about ${tier.name}`} className={`mt-auto ${secondaryButton}`} />
             </article>
           ))}
         </div>
