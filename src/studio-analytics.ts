@@ -7,10 +7,8 @@ if (shouldEnableProductionAnalytics()) {
   initGa4();
   initPostHog(true);
   capturePostHogPageview(location.pathname);
-  // Retain the existing public website's monitoring and first-party activity tracking.
+  // Retain the existing public website's first-party activity tracking.
   for (const [src, attribute, value] of [
-    ["https://tr.vitalsentinel.com/rum.js", "data-key", "c5d842aa-7efd-4db1-948e-d838e7019227"],
-    ["https://tr.vitalsentinel.com/analytics.js", "data-key", "c5d842aa-7efd-4db1-948e-d838e7019227"],
     ["/track.js", "data-site", "fb09d46b-37be-4fa3-a580-f95f2c61798b"],
   ]) {
     const trackingScript = document.createElement("script");
